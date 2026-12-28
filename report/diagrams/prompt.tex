@@ -1,0 +1,8 @@
+\begin{tikzpicture}[node distance=10mm and 11mm]
+\node[box] (role) {Role-specific contract\\\footnotesize Task / language / constraints};
+\node[box,right=of role] (ctx) {Compact reference data\\\footnotesize TOON evidence + prior outputs};
+\node[box,right=of ctx] (sch) {Output schema\\\footnotesize Retrieved-ID enumerations};
+\node[ai,below=15mm of ctx] (gen) {Local structured generation\\\footnotesize Ollama / temperature 0};
+\node[dark,right=of gen] (out) {JSON object\\\footnotesize Validate before state update};
+\draw[arr] (role)--(gen);\draw[arr] (ctx)--(gen);\draw[arr] (sch)--(gen);\draw[arr] (gen)--(out);
+\end{tikzpicture}

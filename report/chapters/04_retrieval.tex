@@ -1,0 +1,32 @@
+\page\section{AI techniques: embeddings and hybrid RAG}
+\subsection{Multilingual embedding representations}
+E5 represents a text by a dense vector learned through multilingual retrieval training~\cite{e5,e5card}. PedagoAI uses the existing \texttt{intfloat/multilingual-e5-small} model on CPU with a pinned revision, 384 dimensions and explicit query/passage prefixes. The input is text plus the appropriate prefix; the output is a finite, L2-normalized vector. Chroma receives these vectors directly, with no implicit embedding function.
+\fig{embedding}{Embedding and semantic retrieval paths. Passage vectors are prepared during indexing; the query vector is computed or reused at request time.}{fig:embedding}{A shared encoder places query and passage representations in compatible space. The model's role is retrieval representation, distinct from Qwen's generative role. Similarity ranks candidates but cannot establish official relevance by itself.}
+For token states $h_i\in\mathbb R^{384}$ and attention mask $m_i\in\{0,1\}$, the implemented masked mean and normalization are
+\begin{equation}\label{eq:embedding}
+u_j=\frac{\sum_i m_i h_i}{\sum_i m_i},\qquad
+v_j=\frac{u_j}{\|u_j\|_2},\qquad
+e_x=\frac{\sum_j w_jv_j}{\|\sum_j w_jv_j\|_2}.
+\end{equation}
+Here $j$ indexes token windows, $w_j$ is the number of content tokens in window $j$, and $e_x$ is the final vector for text $x$. Windows fit the 512-token limit including prefix and special tokens, with 32 content tokens of overlap. Pooling window vectors permits longer chunks; it also compresses their internal structure and reweights overlapping content.
+\begin{equation}\label{eq:cosine}
+s(q,d)=\frac{e_q^\top e_d}{\|e_q\|_2\|e_d\|_2},\qquad
+\delta(q,d)=1-s(q,d).
+\end{equation}
+$q$ denotes a query, $d$ a chunk, $s$ cosine similarity and $\delta$ the Chroma cosine distance. Unit vectors simplify the similarity to a dot product. Multilingual representations support Arabic/French matching, but task-specific retrieval quality has not been measured.
+\src{backend/rag/embeddings.py; backend/rag/vector_store.py; config/vector_index.toon}
+
+\page\subsection{RAG, lexical retrieval and rank fusion}
+RAG conditions generation on retrieved external information~\cite{rag}. In PedagoAI, retrieval is deterministic and precedes generation; there is no joint retriever-generator training. Input queries and scope produce documentary records, scores and graph context; these become the LLM's supplied evidence.
+\fig{retrieval}{Hybrid retrieval and evidence preparation. The acceptance stage includes different checks for official objectives and pedagogical candidates.}{fig:retrieval}{Lexical and semantic ranks are combined before evidence is selected. Official objectives require lexical support or a sufficiently close vector result, followed by a topic-anchor check. Pedagogical candidates are screened for scope and resources. Graph context supplements accepted source evidence.}
+BM25 applies term rarity, saturation and length normalization~\cite{bm25}:
+\begin{equation}\label{eq:bm25}
+B(q,d)=\sum_{t\in T_q}\log\!\left(1+\frac{N-n_t+0.5}{n_t+0.5}\right)
+\frac{f_{t,d}(k_1+1)}{f_{t,d}+k_1(1-b+b|d|/\bar\ell)}.
+\end{equation}
+$T_q$ is the set of normalized query terms, $N$ the scoped corpus size, $n_t$ the number of chunks containing $t$, $f_{t,d}$ its frequency, $|d|$ chunk length and $\bar\ell$ mean length. The code uses $k_1=1.2$ and $b=0.75$. Unicode normalization and configured bilingual topic aliases aid matching; they do not implement general translation or Arabic morphological analysis.
+\begin{equation}\label{eq:rrf}
+F(d)=\sum_{r:\,d\in r}\frac{1}{60+\operatorname{rank}_r(d)}.
+\end{equation}
+In reciprocal rank fusion~\cite{rrf}, $r$ is a lexical or vector ranking and ranks start at one. Fusion avoids comparing incompatible raw score scales. It is not a calibrated relevance probability. Pedagogical sorting uses $-F(d)-p(d)$ in ascending order, with $p=0.02$ for a matching class profile and another $0.01$ for a compatible suggested duration. These are hand-set preferences, not learned weights.
+\src{backend/rag/lexical.py; backend/rag/retrieval.py; config/knowledge_agent.toon}

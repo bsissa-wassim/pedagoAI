@@ -1,0 +1,742 @@
+id: TN_PRIMARY_G1_ARABIC
+country: TN
+degree: 1
+grade: 1
+subject: arabic
+language: ar
+domain_competency: يتواصل المتعلم باستعمال اللغة العربية مشافهة وكتابة
+terminal_competency: null
+terminal_competencies[4]{description,source{document,pdf_page,printed_page}}:
+  يحاور الآخر منجزا أعمالا لغوية محترما السلوكات التواصلية,official_program_degree_1.pdf,36,37
+  يقرأ نصوصا سردية متنوعة موظفا قدراته في بناء المعنى,official_program_degree_1.pdf,41,42
+  ينتج كتابيا نصوصا سردية متنوعة,official_program_degree_1.pdf,43,44
+  يوظف التواصل للعيش مع الآخرين والعمل معهم,official_program_degree_1.pdf,44,45
+source:
+  document: official_program_degree_1.pdf
+  pdf_page: 36
+  printed_page: 37
+learning_units[14]:
+  - id: G1_AR_ORAL_RECEPTION
+    title: التواصل الشفوي - تقبل خطاب
+    competency_component: يتقبل خطابا
+    objectives[3]:
+      - description: ينصت باهتمام لخطاب الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+      - description: يؤول الخطاب استنادا إلى فرضيات
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+      - description: يبني معنى للخطاب
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 36
+      printed_page: 37
+    terminal_competency: يحاور الآخر منجزا أعمالا لغوية محترما السلوكات التواصلية
+    source_pages[1]: 36
+  - id: G1_AR_ORAL_PRODUCTION
+    title: التواصل الشفوي - إنتاج خطاب
+    competency_component: ينتج خطابا
+    objectives[23]:
+      - description: ينادي من أجل الإخبار
+        contents[1]: النداء بدون أداة / يا / أيها / أيتها + المنادى + إثبات / نفي
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+      - description: ينادي لطلب القيام بعمل
+        contents[1]: النداء بدون أداة / يا / أيها / أيتها + المنادى + استفهام / أمر / نهي
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+      - description: يطلب تعيين الذوات ويعينها
+        contents[4]: من هذا؟ / من هذه؟,هذا... / هذه...,من + فعل؟ / من + الذي... / التي... / الذين...؟,هو الذي... / هي التي... / هم الذين...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+      - description: يطلب تعيين المكان ويعينه
+        contents[2]: أين + مبتدأ / نواة إسنادية فعلية؟,هنا / هناك - قدام / وراء - فوق / تحت - في - بجانب - على اليمين / على اليسار
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+      - description: يطلب تعيين الحدث المنقضي ويعينه
+        contents[3]: هل + جملة فعلية (فعلها ماض)؟,جملة فعلية (فعلها ماض) - استعمال نعم,ما النافية + جملة فعلية - استعمال لا
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 36
+          printed_page: 37
+      - description: يطلب تعيين الحدث غير المنقضي (في الحاضر أو المستقبل) ويعينه
+        contents[2]: ماذا + نواة إسنادية فعلها مضارع؟,جملة فعلية
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 37
+          printed_page: 38
+      - description: يطلب تعيين الحدث في الزمان ويعينه
+        contents[5]: متى + نواة إسنادية فعلية؟,الآن / أمس / غدا / اليوم / الأسبوع الفارط,قبل / بعد (التعاقب),وقت / عند (المصاحبة),حرف الاستقبال سـ + بعد حين / بعد قليل
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 37
+          printed_page: 38
+      - description: يعبر عن الانقضاء / الاستمرار
+        contents[1]: كان... / مازال...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 37
+          printed_page: 38
+      - description: يطلب تعيين الابتداء والانتهاء في الزمان ويعينهما
+        contents[2]: متى بدأ / أخذ + نواة اسمية خبرها مركب إسنادي فعله مضارع,من ... إلى / حتى ...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 37
+          printed_page: 38
+      - description: يطلب تعيين الابتداء والانتهاء في الفضاء ويعينهما
+        contents[4]: من أين + نواة إسنادية فعلية؟,نواة إسنادية فعلية + من...,إلى أين + نواة إسنادية فعلية؟,نواة إسنادية فعلية + إلى...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 38
+          printed_page: 39
+      - description: يطلب تعيين الصفة ويعينها
+        contents[3]: كيف + ضمير؟,كيف حال...؟,جملة اسمية
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 38
+          printed_page: 39
+      - description: يطلب تعيين كيفية وقوع الحدث ويعينها
+        contents[2]: كيف + نواة إسنادية فعلية (فعل + فاعل)؟,نواة إسنادية فعلية + حال
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 38
+          printed_page: 39
+      - description: يطلب التقدير ويقدر
+        contents[2]: كم...؟,قليل من / كثير من...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 38
+          printed_page: 39
+      - description: يطلب المقارنة ويقارن للتعبير عن المفاضلة / التماثل / التشبيه
+        contents[5]: أي + اسم في صيغة المثنى أو الجمع + اسم تفضيل؟,صيغة التفضيل,هل + جملة؟,أيضا,مثل / كأن...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 38
+          printed_page: 39
+      - description: يطلب تعداد الأشياء أو الأحداث ويعددها
+        contents[3]: ماذا + نواة فعلية؟,نواة فعلية + مفعول به مركبا بالعطف,"نص قصير - أدوات الاستئناف: و / ف / ثم"
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: يطلب تعيين السبب / الغاية ويعينهما
+        contents[2]: لماذا + نواة إسنادية؟,نواة إسنادية + لأن... / لـ...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: ينهى
+        contents[1]: الصيغة الفعلية القياسية (لا تفعل)
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: يطلب القيام بالفعل على وجه العرض والحث والتحضيض
+        contents[2]: هيا + فعل مضارع مجزوم,أتريد أن...؟ / أتحب أن...؟
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: يطلب القيام بالفعل على وجه الالتماس
+        contents[2]: صيغة الأمر,أرجوك / من فضلك + الأمر
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: يطلب المستحيل أو ما يعسر نيله
+        contents[1]: ليت / ليتني... / ليته... / ليتها... / ليتك...
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: يعبر عن موقفه الوجداني إزاء الأشياء أو الأحداث متعجبا
+        contents[1]: أفعال التعجب (ما + أفعل)
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: يعبر عن موقفه الوجداني إزاء الأشياء أو الأحداث مستنكرا
+        contents[1]: ما هكذا... / أهكذا...؟
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+      - description: يعبر باستعمال عبارات تسمح بربط علاقات اجتماعية
+        contents[1]: حسنا / أهلا وسهلا / عفوا / معذرة / هنيئا
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 39
+          printed_page: 40
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 36
+      printed_page: 37
+    terminal_competency: يحاور الآخر منجزا أعمالا لغوية محترما السلوكات التواصلية
+    source_pages[4]: 36,37,38,39
+  - id: G1_AR_ORAL_EVALUATION
+    title: التواصل الشفوي - تقييم خطاب
+    competency_component: يقيم خطابا
+    objectives[5]:
+      - description: يعبر عن موقفه الوجداني إزاء خطاب الآخر متعجبا
+        contents[1]: أفعال التعجب (ما + أفعل)
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 40
+          printed_page: 41
+      - description: يعبر عن موقفه الوجداني إزاء خطاب الآخر مستحسنا
+        contents[1]: عبارات استحسان (أحسنت / أصبت)
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 40
+          printed_page: 41
+      - description: يعبر عن موقفه الوجداني إزاء خطاب الآخر مستنكرا
+        contents[1]: ما هكذا... / أهكذا...؟
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 40
+          printed_page: 41
+      - description: يناقش فكرة الآخر (يبدي مواطن النقص / المبالغة / الخطأ)
+        contents[1]: خطابات الأتراب
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 40
+          printed_page: 41
+      - description: يعدل فكرته (يستدرك - يعرض عن رأي - يدقق...)
+        contents[1]: خطاب المتكلم
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 40
+          printed_page: 41
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 40
+      printed_page: 41
+    terminal_competency: يحاور الآخر منجزا أعمالا لغوية محترما السلوكات التواصلية
+    source_pages[1]: 40
+  - id: G1_AR_READING_GLOBAL
+    title: القراءة - بناء المعنى الإجمالي
+    competency_component: يقرأ نصا سرديا يحصل له من خلال بنيته الكلية معنى إجمالي
+    objectives[5]:
+      - description: يكون نصا / جملة انطلاقا من سند بصري
+        contents[1]: جمل / نصوص
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يعبر عن فهمه لمضمون جملة / نص
+        contents[1]: جمل / نصوص
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يعيد تنظيم المفردات المكونة لجملة / نص
+        contents[1]: الرصيد المكتسب
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يصوغ نصا / جملة
+        contents[1]: الرصيد المكتسب
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يرسم خطوطا وأشكالا
+        contents[1]: الخطوط والأشكال الممهدة لكتابة الحروف العربية
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 41
+      printed_page: 42
+    terminal_competency: يقرأ نصوصا سردية متنوعة موظفا قدراته في بناء المعنى
+    source_pages[1]: 41
+  - id: G1_AR_READING_TEXT
+    title: القراءة - التصرف في النص
+    competency_component: يتصرف في النص تصرفا يدل على الفهم
+    objectives[5]:
+      - description: يقرأ المقطع منفردا وداخل المفردة
+        contents[5]: المقطع المنفتح القصير,المقطع المنفتح الطويل,المقطع المنغلق,التنوين / التضعيف,أداة التعريف المتصلة بالحروف القمرية / الشمسية
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يكتب المقطع منفردا وداخل المفردة
+        contents[5]: المقطع المنفتح القصير,المقطع المنفتح الطويل,المقطع المنغلق,التنوين / التضعيف,أداة التعريف المتصلة بالحروف القمرية / الشمسية
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يقرأ الجملة قراءة مسترسلة منغمة باعتبار علامات التنقيط
+        contents[1]: جمل في آخرها النقطة أو نقطة الاستفهام أو نقطة التعجب
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يلقي نصا شعريا إلقاء يدل على الفهم
+        contents[1]: نصوص شعرية
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+      - description: يعيد كتابة الجملة بالإبدال / الزيادة / الحذف / التعويض
+        contents[1]: جمل تتألف مفرداتها من مقاطع مدروسة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 41
+          printed_page: 42
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 41
+      printed_page: 42
+    terminal_competency: يقرأ نصوصا سردية متنوعة موظفا قدراته في بناء المعنى
+    source_pages[1]: 41
+  - id: G1_AR_READING_NARRATIVE
+    title: القراءة - تحليل البنية السردية
+    competency_component: يحلل البنية السردية إلى مكوناتها ويتبين دلالات كل منها
+    objectives[3]:
+      - description: يقرأ نصا قراءة صحيحة مسترسلة منغمة
+        contents[3]: نصوص سردية متنوعة متدرجة من حيث حجمها,نصوص شعرية,قصة في حلقات
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+      - description: يحدد أحداث النص وشخصياته والأزمنة والأمكنة
+        contents[3]: نصوص سردية متنوعة متدرجة من حيث حجمها,نصوص شعرية,قصة في حلقات
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+      - description: يعيد كتابة النص بالإبدال / الزيادة / الحذف / التعويض
+        contents[1]: مكونات السرد (الشخصيات / الأحداث / الزمان / المكان)
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 42
+      printed_page: 43
+    terminal_competency: يقرأ نصوصا سردية متنوعة موظفا قدراته في بناء المعنى
+    source_pages[1]: 42
+  - id: G1_AR_READING_CRITICAL
+    title: القراءة - اتخاذ موقف نقدي
+    competency_component: يتخذ موقفا نقديا من النص
+    objectives[3]:
+      - description: يبدي الرأي في حدث من أحداث النص
+        contents[2]: نصوص سردية متنوعة,قصة في حلقات
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+      - description: يبدي الرأي في شخصية من شخصيات النص
+        contents[2]: نصوص سردية متنوعة,قصة في حلقات
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+      - description: يعلل إجابة
+        contents[2]: نصوص سردية متنوعة,قصة في حلقات
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 42
+      printed_page: 43
+    terminal_competency: يقرأ نصوصا سردية متنوعة موظفا قدراته في بناء المعنى
+    source_pages[1]: 42
+  - id: G1_AR_READING_ICT
+    title: القراءة - تكنولوجيات المعلومات والاتصال
+    competency_component: يستعمل تكنولوجيات المعلومات والاتصال
+    objectives[2]:
+      - description: يقرأ نصا
+        contents[1]: نصوص متنوعة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+      - description: يبحث عن معلومة
+        contents[1]: نصوص متنوعة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 42
+          printed_page: 43
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 42
+      printed_page: 43
+    terminal_competency: يقرأ نصوصا سردية متنوعة موظفا قدراته في بناء المعنى
+    source_pages[1]: 42
+  - id: G1_AR_WRITING_REWRITE
+    title: الإنتاج الكتابي - إعادة كتابة نص
+    competency_component: يعيد كتابة نص
+    objectives[2]:
+      - description: يرتب جملا بسيطة يكون بها نصا
+        contents[1]: جمل تتألف من الرصيد المكتسب في نشاط القراءة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+      - description: يتصرف في النص دون إخلال بالمعنى للحصول على شكل مغاير
+        contents[5]: نص (حكاية...),تنظيم جديد لعناصره,حذف بعض عناصره,إضافة عناصر جديدة,تعويض عنصر من عناصره
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 43
+      printed_page: 44
+    terminal_competency: ينتج كتابيا نصوصا سردية متنوعة
+    source_pages[1]: 43
+  - id: G1_AR_WRITING_NARRATIVE
+    title: الإنتاج الكتابي - إنتاج نص سردي
+    competency_component: ينتج نصا سرديا
+    objectives[5]:
+      - description: ينتج نصا بترتيب جمل بسيطة
+        contents[2]: جمل منفصلة تؤلف وحدة معنوية,أدوات الاستئناف وضمائر الإحالة المناسبة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+      - description: ينتج نصا سرديا انطلاقا من أحداث مقدمة له
+        contents[1]: أحداث يمكن أن تتآلف في نص
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+      - description: يغني نصا سرديا بقول فأكثر
+        contents[1]: علامات التنقيط الخاصة بالقول
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+      - description: يغني نصا سرديا بحوار
+        contents[1]: علامات التنقيط الخاصة بالحوار
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+      - description: ينتج نصا يتألف من جمل بسيطة
+        contents[1]: الرصيد المكتسب
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 43
+      printed_page: 44
+    terminal_competency: ينتج كتابيا نصوصا سردية متنوعة
+    source_pages[1]: 43
+  - id: G1_AR_WRITING_ICT
+    title: الإنتاج الكتابي - تكنولوجيات المعلومات والاتصال
+    competency_component: يستعمل تكنولوجيات المعلومات والاتصال
+    objectives[2]:
+      - description: يعالج نصا
+        contents[1]: نصوص قصيرة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+      - description: يرسل خطابا
+        contents[1]: رسالة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 43
+          printed_page: 44
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 43
+      printed_page: 44
+    terminal_competency: ينتج كتابيا نصوصا سردية متنوعة
+    source_pages[1]: 43
+  - id: G1_AR_DIALOG_ACCEPT
+    title: الحوار المنظم - تقبل الآخر
+    competency_component: يتقبل الآخر
+    objectives[5]:
+      - description: ينصت إلى الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يقبل رأي الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يقبل العمل مع الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يحترم اختلاف الآراء
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يلتزم بما تم الاتفاق عليه
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 44
+      printed_page: 45
+    terminal_competency: يوظف التواصل للعيش مع الآخرين والعمل معهم
+    shared_contents[10]: ملف التعلم,مشروع القسم,الأبحاث المنجزة في إطار المدارات,ميثاق القسم,حقوق الطفل وواجباته داخل المدرسة ومظاهر تفعيلها,الاحتفال باليوم الوطني للتضامن,تجميل المدرسة ونظافتها,مشروع تأليف قصة,أحداث طارئة,تهيئة الفضاء التربوي (مكتبة القسم / متحف القسم)
+    source_pages[1]: 44
+  - id: G1_AR_DIALOG_INTERACT
+    title: الحوار المنظم - التفاعل مع الآخر
+    competency_component: يتفاعل مع الآخر
+    objectives[9]:
+      - description: يهتم بعمل الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يشارك في التخطيط لعمل
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: ينجز عملا مع الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يستوضح الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يتبادل المعلومات
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يناقش الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يغني فكرة الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يعدل فكرة الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يفاوض الآخر
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 44
+      printed_page: 45
+    terminal_competency: يوظف التواصل للعيش مع الآخرين والعمل معهم
+    shared_contents[10]: ملف التعلم,مشروع القسم,الأبحاث المنجزة في إطار المدارات,ميثاق القسم,حقوق الطفل وواجباته داخل المدرسة ومظاهر تفعيلها,الاحتفال باليوم الوطني للتضامن,تجميل المدرسة ونظافتها,مشروع تأليف قصة,أحداث طارئة,تهيئة الفضاء التربوي (مكتبة القسم / متحف القسم)
+    source_pages[1]: 44
+  - id: G1_AR_DIALOG_SELF
+    title: الحوار المنظم - تجاوز الذات
+    competency_component: يتجاوز ذاته
+    objectives[3]:
+      - description: يقبل النقد
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يقيم عمله
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+      - description: يتبنى موقفا جديدا أو أسلوب عمل جديدا
+        contents: []
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 44
+          printed_page: 45
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 44
+      printed_page: 45
+    terminal_competency: يوظف التواصل للعيش مع الآخرين والعمل معهم
+    shared_contents[10]: ملف التعلم,مشروع القسم,الأبحاث المنجزة في إطار المدارات,ميثاق القسم,حقوق الطفل وواجباته داخل المدرسة ومظاهر تفعيلها,الاحتفال باليوم الوطني للتضامن,تجميل المدرسة ونظافتها,مشروع تأليف قصة,أحداث طارئة,تهيئة الفضاء التربوي (مكتبة القسم / متحف القسم)
+    source_pages[1]: 44
+assessment[3]:
+  - area: التواصل الشفوي
+    expected_performance: ينتج المتعلم شفويا مقطعا من نص سردي يعبر فيه عن مقام تواصل.
+    criteria[5]:
+      - criterion: الملاءمة
+        indicators[3]: احترام التعليمة عند الإنجاز,إنتاج الحد الأدنى المطلوب من حيث حجم الخطاب,استعمال الرصيد اللغوي المطابق للمقام
+      - criterion: التنغيم
+        indicators[3]: النطق السليم,احترام التنغيم المناسب للمقام,الاسترسال في الأداء
+      - criterion: الانسجام
+        indicators[2]: إنجاز العمل اللغوي الموافق للمقام,ترتيب الأحداث وفق تعاقب زمني للقصة أو السرد
+      - criterion: الاتساق
+        indicators[3]: اجتناب التكرار,استعمال أدوات الربط استعمالا سليما,استعمال سليم للأبنية اللغوية
+      - criterion: الثراء
+        indicators[3]: استعمال معجم متنوع,استعمال الوصف والتنويع فيه,إبداء الرأي
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 45
+      printed_page: 46
+  - area: القراءة
+    expected_performance: يقرأ المتعلم نصا قصيرا قراءة صحيحة مسترسلة منغمة ويجيب عن سؤال يتعلق به.
+    criteria[3]:
+      - criterion: القراءة الجهرية
+        indicators[3]: النطق السليم,الاسترسال,الأداء المنغم المناسب للمقام
+      - criterion: معالجة النص
+        indicators[3]: الإجابة شفويا أو كتابيا عن أسئلة تتعلق بمكونات السرد (الفاعلون - الأحداث - الإطاران الزماني والمكاني),تعرف مرادف مفردة أو ذكره,استخراج قرائن من النص للاستدلال
+      - criterion: إبداء الرأي
+        indicators[2]: الاستناد إلى تجربة ذاتية,استنتاج قيمة من النص
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 46
+      printed_page: 47
+  - area: الإنتاج الكتابي
+    expected_performance: ينتج المتعلم كتابيا مقطعا سرديا.
+    criteria[4]:
+      - criterion: المقروئية
+        indicators[2]: وضوح الكتابة,الاسترسال في الكتابة
+      - criterion: الملاءمة
+        indicators[2]: توافق المنتوج مع السند,توافق المنتوج مع التعليمة
+      - criterion: سلامة بناء النص
+        indicators[5]: اكتمال البنية السردية,ترتيب الأحداث,استعمال الروابط استعمالا سليما,استعمال الأبنية اللغوية استعمالا سليما,احترام قواعد الرسم (حسب المستوى)
+      - criterion: ثراء اللغة والطرافة
+        indicators[4]: استعمال معجم فصيح,استعمال تراكيب متنوعة غنية بالمتممات,ظهور فكرة متميزة,تصرف طريف في حبكة النص
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 47
+      printed_page: 48
+pedagogical_guidelines[4]{area,description,source{document,pdf_page,printed_page},note}:
+  التواصل الشفوي,اختيار وضعيات تثير الرغبة في التواصل وتنويع المقامات والتراكيب وتوظيف التجارب الشخصية.,official_program_degree_1.pdf,34,35,تلخيص
+  القراءة,التدرج من الشمول إلى التحليل فالتركيب، مع تخصيص وقت للفهم والقراءة الصامتة وتنويع الأسئلة واستثمار التعثرات في العلاج.,official_program_degree_1.pdf,34,35,تلخيص
+  الإنتاج الكتابي,التدرج في إنتاج النصوص وتوفير مقامات أصيلة ومتنوعة وممارسة التقويم الذاتي والمتبادل.,official_program_degree_1.pdf,34,35,تلخيص
+  الحوار المنظم,إشراك جميع المتعلمين وتقبل الآراء المختلفة وربط الحوار بمشاريع وأوضاع واقعية.,official_program_degree_1.pdf,35,36,تلخيص
+extraction_notes:
+  grade_filter: أدرجت الأهداف التي تحمل علامة × في عمود السنة الأولى من جداول التعلم. الهدف «يأمر» في صفحة PDF 39 لا يحمل علامة في العمودين، لذا لم يدرج كسطر مستقل؛ وردت صيغة الأمر ضمن الالتماس.
+  empty_contents: المصفوفة الفارغة تعني أن الجدول لا يورد محتوى مستقلا لهذا الهدف؛ الحقول shared_contents تمثل خلايا مشتركة.
+  terminal_competencies: توجد أربع كفايات للمادة لذلك حفظت في terminal_competencies وفي كل وحدة، بدلا من اختراع كفاية نهائية واحدة.
+  scope: جداول التعلم والتقييم وبعض التوصيات المنهجية من الوثيقة المرفقة؛ بعض الأمثلة والعبارات الطويلة مختصرة أو موحدة إملائيا.

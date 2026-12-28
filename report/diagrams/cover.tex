@@ -1,0 +1,6 @@
+\begin{tikzpicture}[node distance=9mm]
+\node[box,text width=35mm] (a) {Curriculum evidence\\\footnotesize TOON + provenance};
+\node[ai,right=of a,text width=35mm] (b) {Structured generation\\\footnotesize Local Ollama};
+\node[dark,right=of b,text width=35mm] (c) {Reviewable lesson\\\footnotesize Deterministic checks};
+\draw[arr] (a)--(b);\draw[arr] (b)--(c);
+\end{tikzpicture}

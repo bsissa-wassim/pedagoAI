@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+\begin{axis}[width=.92\linewidth,height=65mm,xbar,
+  xmin=0,xmax=80,bar width=8pt,
+  symbolic y coords={Validation,Assessment,Visual,Content,Pedagogy,Knowledge},
+  ytick=data,xlabel={Agent elapsed time (seconds)},
+  axis line style={draw=line},tick label style={font=\sffamily\small},
+  label style={font=\sffamily\small},xmajorgrids=true,grid style={line},
+  nodes near coords,nodes near coords style={font=\sffamily\scriptsize},
+  point meta=explicit symbolic]
+\addplot[fill=teal,draw=none] coordinates {
+(7.886438,Knowledge) [7.886]
+(64.893424,Pedagogy) [64.893]
+(68.454792,Content) [68.455]
+(67.577068,Visual) [67.577]
+(56.325734,Assessment) [56.326]
+(0.008115,Validation) [0.008]
+};
+\end{axis}
+\end{tikzpicture}

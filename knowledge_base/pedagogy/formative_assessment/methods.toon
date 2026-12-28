@@ -1,0 +1,354 @@
+schema_version: 1.0.0
+id: PEDAGOGY_FORMATIVE_ASSESSMENT
+title_fr: Évaluation formative — première année primaire
+title_ar: التقييم التكويني — السنة الأولى ابتدائي
+scope:
+  country: TN
+  education_level: primary
+  grade: 1
+  subjects[3]: mathematics,science,arabic
+  language: ar
+definition_fr: "Recueillir et interpréter des preuves d'apprentissage pendant une séance afin de donner un feedback utile et d'ajuster les prochaines activités. La finalité est la progression, non l'attribution systématique d'une note."
+definition_ar: جمع شواهد التعلم وتأويلها أثناء الحصة لتقديم تغذية راجعة مفيدة وتعديل الأنشطة اللاحقة بهدف تنمية مكتسبات المتعلم، لا إسناد عدد بصفة آلية.
+sources[4]:
+  - id: TN_OFFICIAL_DEGREE_1
+    type: user_provided_official_curriculum
+    title: البرامج الرسمية للدرجة الأولى من التعليم الأساسي
+    document: official_program_degree_1.pdf
+    note_fr: "Mathématiques : outils de suivi pendant et après l'apprentissage pour le soutien et la remédiation, PDF 52 / imprimée 53. Critères de matière : références par exemple."
+  - id: CAMBRIDGE_AFL
+    type: pedagogical_reference
+    organization: Cambridge International Education
+    title: Education brief — Assessment for learning
+    url: "https://www.cambridgeinternational.org/images/271179-assessment-for-learning.pdf"
+    note_fr: "Objectifs explicites, collecte d'indices, feedback, implication de l'élève et décisions pédagogiques."
+  - id: EEF_FEEDBACK_GUIDANCE
+    type: evidence_based_guidance
+    organization: Education Endowment Foundation
+    title: Teacher Feedback to Improve Pupil Learning
+    url: "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback"
+    note_fr: Feedback ciblé sur les écarts observés et utilisé pour améliorer le travail.
+  - id: EEF_FEEDBACK_TOOLKIT
+    type: evidence_synthesis
+    organization: Education Endowment Foundation
+    title: Feedback — Teaching and Learning Toolkit
+    url: "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback"
+    note_fr: "Variété des modalités et nécessité de feedback de qualité, suivi d'une action."
+local_refs[7]{id,path}:
+  PEDAGOGY_BLOOM_REVISED_COGNITIVE,pedagogy/bloom_taxonomy/taxonomy.toon
+  PEDAGOGY_COMPETENCY_BASED,pedagogy/competency_based/framework.toon
+  PEDAGOGY_DIFFERENTIATED_LEARNING,pedagogy/differentiated_learning/strategies.toon
+  PEDAGOGY_ACTIVE_LEARNING,pedagogy/active_learning/strategies.toon
+  TN_PRIMARY_G1_MATH,tunisia/primary/grade_1/mathematics/curriculum.toon
+  TN_PRIMARY_G1_SCIENCE,tunisia/primary/grade_1/science/curriculum.toon
+  TN_PRIMARY_G1_ARABIC,tunisia/primary/grade_1/arabic/curriculum.toon
+assessment_purposes[3]{id,label_fr,label_ar,purpose_ar}:
+  DIAGNOSTIC,Diagnostique,التقييم التشخيصي,رصد المكتسبات والحاجات قبل التعلم أو في بدايته لتكييف الحصة.
+  FORMATIVE,Formative,التقييم التكويني,ملاحظة التعلم وتعديل التمشي والتغذية الراجعة خلال التعلم.
+  SUMMATIVE,Sommative,التقييم الإجمالي,تقدير المكتسبات عند نهاية مرحلة محددة وفق الإطار المعمول به؛ لا يولد هذا المرجع أعدادا رسمية.
+assessment_cycle[6]{order,id,label_fr,label_ar,action_ar}:
+  1,ALIGN,Objectif et critères,الهدف ومعايير النجاح,تحديد الهدف القابل للملاحظة ومعيار ملائم وصياغة المطلوب بلغة بسيطة.
+  2,ELICIT,Collecte des traces,جمع الشواهد,طرح مهمة قصيرة أو ملاحظة أداء يسمح بإظهار المكتسب المقصود لدى كل متعلم.
+  3,INTERPRET,Interprétation,تأويل الشواهد,مقارنة الإنجاز بالمعيار وتحديد خطوة ناجحة وصعوبة محتملة مع تسجيل الدعم المستعمل.
+  4,FEEDBACK,Feedback ciblé,التغذية الراجعة الموجهة,بيان ما تحقق وتقديم خطوة واحدة قابلة للتنفيذ لتحسين العمل.
+  5,ADJUST,Adaptation pédagogique,تعديل التعلم,اختيار دعم أو علاج أو إثراء حسب الحاجة الملاحظة دون تصنيف دائم.
+  6,RECHECK,Nouvelle vérification,إعادة التحقق,إتاحة محاولة جديدة أو مهمة مماثلة وجمع شاهد فردي قبل تحيين التقدير.
+phases[4]{id,label_fr,label_ar,purpose_ar}:
+  BEGINNING,Début de séance,بداية الحصة,تشخيص مكتسب سابق ضروري وتوضيح الهدف.
+  DURING,Pendant la séance,أثناء الحصة,رصد الفهم وتصحيح الصعوبة فور ظهورها.
+  END,Fin de séance,نهاية الحصة,التحقق المختصر من الهدف وتحديد النشاط اللاحق.
+  FOLLOW_UP,Après remédiation,بعد الدعم والعلاج,التحقق من تقدم المتعلم بمهمة مماثلة.
+methods[10]:
+  - id: FA_ORAL_QUESTION
+    label_fr: Questionnement oral
+    label_ar: الأسئلة الشفوية
+    phase_ids[2]: BEGINNING,DURING
+    suggested_minutes: 3
+    implementation_ar: طرح سؤال قصير مرتبط بالهدف وإتاحة وقت للتفكير وإشراك متعلمين مختلفين.
+    evidence_ar: إجابة أو تفسير شفهي مناسب.
+    decision_ar: ضبط المكتسب أو إعادة توضيح العلاقة.
+    caution_ar: عدم اعتبار إجابات المتطوعين وحدها ممثلة لكل القسم.
+  - id: FA_OBSERVATION
+    label_fr: Observation avec grille
+    label_ar: الملاحظة بشبكة مؤشرات
+    phase_ids[1]: DURING
+    suggested_minutes: 5
+    implementation_ar: ملاحظة الإنجاز أثناء المناولة أو العمل الفردي باستعمال مؤشرين أو ثلاثة.
+    evidence_ar: أثر عملي محدد لكل مؤشر مع تسجيل المساعدة.
+    decision_ar: تحديد خطوة ناجحة وصعوبة تستوجب معالجة.
+    caution_ar: النظر إلى تعلم الطفل لا سلوكه العام أو شخصيته.
+  - id: FA_ALL_RESPONSES
+    label_fr: Réponse simultanée
+    label_ar: الإجابة المتزامنة
+    phase_ids[3]: BEGINNING,DURING,END
+    suggested_minutes: 3
+    implementation_ar: يجيب كل متعلم ببطاقة أو رسم أو كتابة قصيرة ثم يعرض الإجابة في الوقت المناسب.
+    evidence_ar: مجموعة من الإجابات الفردية الظاهرة.
+    decision_ar: تحديد الحاجة إلى إعادة شرح أو دعم موجه.
+    caution_ar: إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا.
+  - id: FA_PICTURE_MATCH
+    label_fr: Association et tri d'images
+    label_ar: مطابقة الصور وتصنيفها
+    phase_ids[2]: DURING,END
+    suggested_minutes: 4
+    implementation_ar: عرض صور أو بطاقات متمايزة وطلب ربطها حسب المفهوم مع تعليل مناسب.
+    evidence_ar: اختيارات فعلية وتفسير علاقة واحدة على الأقل عند الحاجة.
+    decision_ar: معالجة العلاقة التي وقع فيها الخلط.
+    caution_ar: عدم وضع قرائن شكلية أو نصية تكشف الإجابة دون فهم.
+  - id: FA_HINGE
+    label_fr: Question charnière
+    label_ar: سؤال مفصلي
+    phase_ids[1]: DURING
+    suggested_minutes: 3
+    implementation_ar: طرح مهمة قصيرة تميز بين الفهم الصحيح وأخطاء شائعة مع جمع استجابات الجميع.
+    evidence_ar: إجابة فردية وتعليل مناسب أو تمثيل.
+    decision_ar: المتابعة إذا ظهرت شواهد كافية أو تعديل الشرح عند صعوبة مشتركة.
+    caution_ar: لا يعتمد النجاح على التخمين؛ يتحقق من طريقة التفكير أيضا.
+  - id: FA_SHORT_TASK
+    label_fr: Exercice bref ciblé
+    label_ar: تمرين تطبيقي قصير
+    phase_ids[3]: DURING,END,FOLLOW_UP
+    suggested_minutes: 5
+    implementation_ar: طلب أداء صغير مطابق للهدف والمحتوى المدروس مع معيار معلن.
+    evidence_ar: منتج فردي قصير أو أداء عملي.
+    decision_ar: تحديد مستوى الإنجاز في هذه المهمة فقط.
+    caution_ar: عدم تحويل التمرين إلى اختبار طويل أو فرض الكتابة إذا لم تكن هدفا.
+  - id: FA_EXIT_TICKET
+    label_fr: Ticket de sortie
+    label_ar: بطاقة الخروج
+    phase_ids[1]: END
+    suggested_minutes: 3
+    implementation_ar: مهمة واحدة قصيرة في آخر الحصة، كتابية أو مصورة أو شفهية حسب الهدف.
+    evidence_ar: إجابة فردية قابلة للتحليل قبل التخطيط للحصة الموالية.
+    decision_ar: اقتراح مراجعة قصيرة أو إثراء لاحق.
+    caution_ar: اختيار مهمة مناسبة لسن المتعلمين ووقت الحصة.
+  - id: FA_SELF
+    label_fr: Autoévaluation guidée
+    label_ar: التقييم الذاتي الموجه
+    phase_ids[2]: DURING,END
+    suggested_minutes: 2
+    implementation_ar: يختار المتعلم علامة رمزية تدل على حاجته إلى المساعدة ويذكر خطوة نجحت عند الإمكان.
+    evidence_ar: تقدير ذاتي مع مثال من العمل.
+    decision_ar: مقارنة تقديره بملاحظة المعلم وتعزيز الاستقلالية.
+    caution_ar: الإحساس بالنجاح ليس دليلا كافيا على تحقق الهدف.
+  - id: FA_PEER
+    label_fr: Retour entre pairs
+    label_ar: التغذية الراجعة بين الأقران
+    phase_ids[2]: DURING,END
+    suggested_minutes: 4
+    implementation_ar: يتبادل المتعلمان ملاحظة قصيرة وفق معيار مبسط ثم يحسن كل منهما عمله.
+    evidence_ar: ملاحظة مرتبطة بالمعيار وتعديل في الإنتاج.
+    decision_ar: تنمية فهم المعيار وتوجيه المساعدة.
+    caution_ar: لا يعطي طفل عددا لزميله ولا يقارنه بالآخرين؛ المعلم يتحقق من دقة الملاحظة.
+  - id: FA_RETRY
+    label_fr: Correction avec nouvelle tentative
+    label_ar: تصحيح ومحاولة جديدة
+    phase_ids[2]: DURING,FOLLOW_UP
+    suggested_minutes: 5
+    implementation_ar: عرض خطإ بشكل غير محرج وتقديم تلميح محدد ثم طرح مهمة مماثلة مستقلة.
+    evidence_ar: فرق بين المحاولتين مع بيان مقدار الدعم.
+    decision_ar: الاستمرار في العلاج أو الانتقال إلى توظيف جديد.
+    caution_ar: لا تعتبر الإجابة المصححة مع إعطاء الحل وحدها شاهدا على الاستقلالية.
+assessment_scale:
+  note_fr: "Même échelle qualitative que le référentiel APC. Appréciation par objectif et critère, jamais un niveau permanent d'élève ni un barème officiel."
+  levels[4]{id,label_fr,label_ar,description_ar}:
+    NOT_OBSERVED,Non observé,لم يلاحظ,لا تتوافر شواهد كافية؛ لا يستنتج منه فشل.
+    NEEDS_SUPPORT,À renforcer,يحتاج إلى دعم,الإنجاز غير مكتمل أو يحتاج إلى مساعدة متكررة.
+    DEVELOPING,En cours d'acquisition,في طور الاكتساب,إنجاز جزئي أو نجاح بدعم محدود؛ يحتاج إلى متابعة.
+    ACQUIRED,Acquis dans cette tâche,مكتسب في هذه المهمة,إنجاز مطابق للمعيار دون مساعدة مؤثرة؛ لا يكفي للحكم على اكتساب دائم.
+support_scale[4]{id,label_fr,label_ar,description_ar}:
+  NONE,Sans aide cognitive,دون مساعدة في الحل,الوسائل المسموح بها والتيسيرات التي لا تكشف الإجابة لا تعد مساعدة معرفية.
+  HINT,Indice ciblé,تلميح موجه,تلميح إلى خطوة أو علاقة دون إعطاء الإجابة.
+  GUIDED,Guidage,إنجاز موجه,مساعدة متكررة أو مشاركة المعلم في خطوات الحل.
+  ANSWER_GIVEN,Réponse fournie,تقديم الإجابة,لا يمكن اعتبار الإنجاز دليلا على اكتساب مستقل؛ يلزم اختبار جديد.
+feedback_protocol:
+  template_ar: "نجحت في [إنجاز محدد]. جرّب الآن [خطوة عملية قصيرة]. ثم أعد المحاولة في [مهمة مماثلة]."
+  template_fr: "Tu as réussi [réussite précise]. Essaie maintenant [action concrète]. Puis réalise [tâche comparable]."
+  principles_ar[5]: وصف الأداء لا شخصية المتعلم,تقديم تغذية راجعة دقيقة وملائمة للسن,اختيار خطوة تحسين قابلة للتنفيذ,إتاحة فرصة لاستعمال التغذية الراجعة,التحقق من أثرها بمهمة مماثلة
+  avoid_ar[4]: أنت ضعيف,أنت أفضل من زملائك,خطأ دون تفسير أو توجيه,تقديم الحل الكامل ثم اعتبار الهدف مكتسبا
+decision_rules[4]{id,evidence,action_ar,differentiation_profile_id}:
+  FA_DECISION_UNKNOWN,NOT_OBSERVED,جمع شاهد فردي إضافي دون تخمين مستوى المتعلم.,UNDETERMINED
+  FA_DECISION_TARGETED,NEEDS_SUPPORT,تحديد الصعوبة المحتملة بمهمة تشخيصية قصيرة وتقديم علاج موجه ثم إعادة التحقق.,SUPPORT
+  FA_DECISION_PRACTICE,DEVELOPING,إتاحة تدريب إضافي وتخفيف المساعدة تدريجيا ثم محاولة مستقلة.,CORE
+  FA_DECISION_TRANSFER,ACQUIRED,اقتراح وضعية مماثلة أو إثراء ضمن البرنامج عند ملاءمة تقدم المتعلم.,EXTEND
+examples[6]:
+  - id: FA_G1_MATH_COMPARE
+    subject: mathematics
+    curriculum_id: TN_PRIMARY_G1_MATH
+    curriculum_unit_id: G1_MATH_SETS
+    official_objective_ar: مقارنة مجموعتين عنصرا بعنصر باستعمال (أكثر، أقل، على قدر)
+    objective_pdf_page: 56
+    objective_printed_page: 57
+    official_criterion_ar: التأويل الملائم
+    criterion_pdf_page: 62
+    criterion_printed_page: 63
+    bloom_level_id: BLOOM_UNDERSTAND
+    method_id: FA_ALL_RESPONSES
+    session_objective_ar: أن يقارن المتعلم مجموعتين عنصرا بعنصر باستعمال أكثر وأقل أو على قدر.
+    assessment_task_ar: اعرض مجموعة من 4 دوائر ومجموعة من 3 مربعات؛ يربط المتعلم العناصر واحدا بواحد ويحدد المجموعة الأكثر عناصر.
+    expected_evidence_ar: مجموعة الدوائر أكثر عناصر، بعد تقابل صحيح يبقى عنصر واحد دون مقابل.
+    proposed_success_indicators_ar[2]: إنشاء تقابل عنصر بعنصر,تحديد الأكثر عناصر مع تعليل أو إظهار العنصر المتبقي
+    possible_errors[2]{observed_response_ar,possible_learning_need_ar,feedback_ar,remediation_ar}:
+      اختيار المجموعة ذات الرسم الأكبر مساحة,احتمال الخلط بين الحجم والعدد,قارن العناصر عنصرا بعنصر؛ هل بقي عنصر؟,استعمال بطاقات متساوية الحجم ثم تغيير ترتيبها دون تغيير عددها.
+      ربط عنصر واحد بعنصرين,احتمال عدم ضبط التقابل الأحادي,اجعل لكل دائرة مربعا واحدا.,مناولة مجموعتين صغيرتين مع سحب التلميح تدريجيا.
+    recheck_task_ar: قارن مجموعة من مثلثين مع مجموعة من 5 دوائر عنصرا بعنصر.
+    recheck_expected_evidence_ar: مجموعة الدوائر أكثر عناصر بعد التقابل؛ تبقى 3 دوائر.
+    accessibility_and_support_ar: يقبل التعليل بالإشارة أو الرسم. توفير أشكال واضحة ومعدودات.
+    provenance: pedagoai_original_example
+  - id: FA_G1_MATH_ADD
+    subject: mathematics
+    curriculum_id: TN_PRIMARY_G1_MATH
+    curriculum_unit_id: G1_MATH_ADDITION
+    official_objective_ar: إجراء عمليات جمع
+    objective_pdf_page: 58
+    objective_printed_page: 59
+    official_criterion_ar: صحة الحساب
+    criterion_pdf_page: 62
+    criterion_printed_page: 63
+    bloom_level_id: BLOOM_APPLY
+    method_id: FA_HINGE
+    session_objective_ar: أن يحسب المتعلم مجموع عددين دون احتفاظ ضمن الأعداد المدروسة.
+    assessment_task_ar: لدينا 4 كرات ثم أضفنا 3 كرات. كم أصبح لدينا؟ يبين المتعلم طريقة الحساب.
+    expected_evidence_ar: 7 كرات مع تمثيل صحيح للجمع أو طريقة حساب ملائمة.
+    proposed_success_indicators_ar[2]: اختيار الجمع لا العد الناقص,الحصول على المجموع 7 وبيان التمشي
+    possible_errors[2]{observed_response_ar,possible_learning_need_ar,feedback_ar,remediation_ar}:
+      نتيجة 6 بعد العد,احتمال إسقاط عنصر أو إعادة استعمال عدد,رتب الكرات وعد كل كرة مرة واحدة.,استعمال معدودات مرتبة ثم إعادة العد بصورة مستقلة.
+      نتيجة 1 باستعمال الفرق,احتمال الخلط بين الجمع والطرح,هل أضفنا كرات أم أزلناها؟,تجسيم ضم مجموعتين صغيرتين دون تقديم نتيجة المهمة الجديدة.
+    recheck_task_ar: 5 أقلام وأضفنا 3 أقلام؛ كم أصبح لدينا؟
+    recheck_expected_evidence_ar: 8 أقلام مع تمش مناسب.
+    accessibility_and_support_ar: تقبل الإجابة الشفهية أو المعدودات إذا سمح الهدف؛ يسجل التلميح إن قدم.
+    provenance: pedagoai_original_example
+  - id: FA_G1_SCI_SENSE
+    subject: science
+    curriculum_id: TN_PRIMARY_G1_SCIENCE
+    curriculum_unit_id: G1_SCI_BODY
+    official_objective_ar: ربط عضو الحس بوظيفته
+    objective_pdf_page: 74
+    objective_printed_page: 75
+    official_criterion_ar: تعليل إجابة
+    criterion_pdf_page: 80
+    criterion_printed_page: 81
+    bloom_level_id: BLOOM_UNDERSTAND
+    method_id: FA_PICTURE_MATCH
+    session_objective_ar: أن يربط المتعلم العضو الحسي بوظيفته ويشرح علاقة واحدة.
+    assessment_task_ar: اعرض صور العين والأذن والأنف مع بطاقات الرؤية والسمع والشم. يربط كل عضو بوظيفته ثم يفسر اختيارا.
+    expected_evidence_ar: العين للرؤية والأذن للسمع والأنف للشم مع تفسير مناسب لإحدى العلاقات.
+    proposed_success_indicators_ar[2]: ثلاث مطابقات صحيحة,تعليل علاقة واحدة على الأقل
+    possible_errors[1]{observed_response_ar,possible_learning_need_ar,feedback_ar,remediation_ar}:
+      ربط العين بالسمع,احتمال الخلط بين الوظائف أو سوء تمييز الصورة,بأي عضو نرى لون هذا الشيء؟,عرض صور واضحة لوضعيات حسية مألوفة ومناقشة العضو المستعمل.
+    recheck_task_ar: اربط صورتين جديدتين للعين والأذن بوظيفتيهما دون تلميح.
+    recheck_expected_evidence_ar: عين–رؤية وأذن–سمع.
+    accessibility_and_support_ar: استخدام صور واضحة أو وصف شفهي ملائم؛ لا تجارب تؤذي الحواس.
+    provenance: pedagoai_original_example
+  - id: FA_G1_SCI_MOVEMENT
+    subject: science
+    curriculum_id: TN_PRIMARY_G1_SCIENCE
+    curriculum_unit_id: G1_SCI_MOVEMENT
+    official_objective_ar: ربط العلاقة بين كيفية التنقل والأعضاء المستعملة في ذلك
+    objective_pdf_page: 75
+    objective_printed_page: 76
+    official_criterion_ar: تحليل وضعية
+    criterion_pdf_page: 80
+    criterion_printed_page: 81
+    bloom_level_id: BLOOM_ANALYZE
+    method_id: FA_OBSERVATION
+    session_objective_ar: أن يربط المتعلم عضو التنقل بنمط الحركة في مثالين مألوفين.
+    assessment_task_ar: لاحظ صورة سمكة تسبح وطائر يطير. اختر العضو المستعمل في كل حركة واشرح العلاقة.
+    expected_evidence_ar: ربط السباحة بالزعانف والطيران بالأجنحة مع وصف العلاقة.
+    proposed_success_indicators_ar[2]: الربطان صحيحان,يبين وظيفة العضو في حركة واحدة على الأقل
+    possible_errors[1]{observed_response_ar,possible_learning_need_ar,feedback_ar,remediation_ar}:
+      اختيار الأجنحة للسمكة,احتمال عدم تعرف العضو أو الخلط بين نمطي التنقل,انظر إلى العضو الذي تستعمله السمكة وهي تسبح.,مقارنة صورتين تبينان العضوين ثم إعادة المحاولة بصورة أخرى.
+    recheck_task_ar: اعرض صور سمكة أخرى وطائر آخر واطلب الربط بين كل حركة وعضوها.
+    recheck_expected_evidence_ar: الربط الصحيح للزعانف بالسباحة والأجنحة بالطيران.
+    accessibility_and_support_ar: لا يشترط الرسم الجميل ولا الكتابة؛ تقبل المطابقة المعللة شفهيا.
+    provenance: pedagoai_original_example
+  - id: FA_G1_AR_ORAL
+    subject: arabic
+    curriculum_id: TN_PRIMARY_G1_ARABIC
+    curriculum_unit_id: G1_AR_ORAL_PRODUCTION
+    official_objective_ar: ينادي لطلب القيام بعمل
+    objective_pdf_page: 36
+    objective_printed_page: 37
+    official_criterion_ar: الملاءمة
+    criterion_pdf_page: 45
+    criterion_printed_page: 46
+    bloom_level_id: BLOOM_APPLY
+    method_id: FA_ORAL_QUESTION
+    session_objective_ar: أن ينادي المتعلم مخاطبا ويطلب منه القيام بعمل مألوف بعبارة مناسبة.
+    assessment_task_ar: "في موقف ثنائي: تحتاج إلى كتاب من زميلك. ناده واطلب منه أن يعطيك الكتاب."
+    expected_evidence_ar: نداء وطلب واضحان يناسبان السياق مثل يا سامي، أعطني الكتاب من فضلك. تقبل الصيغ الملائمة من المكتسبات.
+    proposed_success_indicators_ar[2]: تعيين المخاطب بالنداء,طلب عمل مفهوم وملائم للموقف
+    possible_errors[1]{observed_response_ar,possible_learning_need_ar,feedback_ar,remediation_ar}:
+      يذكر اسم الزميل دون طلب,احتمال عدم استكمال الوظيفة التواصلية,ناديت زميلك؛ ماذا تريد منه أن يفعل؟,تدريب على موقف مختلف مع بطاقة عبارة مساعدة ثم سحبها.
+    recheck_task_ar: اطلب من زميل آخر أن يفتح الباب في موقف تمثيلي سهل.
+    recheck_expected_evidence_ar: نداء وطلب مناسب لفتح الباب.
+    accessibility_and_support_ar: التقييم في ثنائي؛ لا يشترط الجرأة أمام الجميع. لا يلقن المتعلم العبارة المقيسة.
+    provenance: pedagoai_original_example
+  - id: FA_G1_AR_READING
+    subject: arabic
+    curriculum_id: TN_PRIMARY_G1_ARABIC
+    curriculum_unit_id: G1_AR_READING_GLOBAL
+    official_objective_ar: يعبر عن فهمه لمضمون جملة / نص
+    objective_pdf_page: 41
+    objective_printed_page: 42
+    official_criterion_ar: معالجة النص
+    criterion_pdf_page: 46
+    criterion_printed_page: 47
+    bloom_level_id: BLOOM_UNDERSTAND
+    method_id: FA_EXIT_TICKET
+    session_objective_ar: أن يقرأ المتعلم جملة قصيرة من الرصيد المدروس ويختار صورة موافقة لمعناها ويبين المعنى.
+    assessment_task_ar: اعرض جملة من الكلمات المدروسة وثلاث صور تظهر أحداثا مختلفة. يقرأ المتعلم الجملة ويختار الصورة ويشرح اختياره.
+    expected_evidence_ar: اختيار الصورة المطابقة لفعل الجملة وشخصيتها أو معناها العام؛ تفسير مناسب.
+    proposed_success_indicators_ar[2]: مطابقة دلالية لا شكلية,بيان معنى الجملة وفق ما قرأه المتعلم
+    possible_errors[2]{observed_response_ar,possible_learning_need_ar,feedback_ar,remediation_ar}:
+      اختيار صورة تتضمن الشخصية نفسها وفعل مختلف,احتمال فهم المفردة دون المعنى الإجمالي,ما الذي قامت به الشخصية في الجملة؟,التدرب على جملة أخرى ومقارنة صورتين تختلفان في الفعل.
+      عدم القدرة على قراءة كلمة ضرورية,احتمال صعوبة في فك الرمز لا في الفهم وحده,لنراجع المقطع الذي تحتاجه ثم نجرب جملة أخرى.,تدريب قصير على المقاطع أو الكلمات المدروسة ثم اختبار مماثل.
+    recheck_task_ar: اعرض جملة جديدة من الرصيد نفسه وثلاث صور، واطلب اختيار الصورة وشرح المعنى.
+    recheck_expected_evidence_ar: مطابقة صحيحة وتعليل مرتبط بالجملة الجديدة.
+    accessibility_and_support_ar: خط واضح وصور مناسبة؛ لا يقرأ المعلم الجملة المقيسة بدلا من المتعلم إذا كان فهم المقروء هو الهدف.
+    provenance: pedagoai_original_example
+observation_record_contract:
+  note_fr: Schéma proposé pour une grille générée et éventuellement remplie par l'enseignant; les valeurs d'observation sont absentes tant qu'aucune trace réelle n'a été recueillie. Pas de données nominatives nécessaires au prototype.
+  fields[12]: session_id,learner_reference_optional,curriculum_unit_id,objective_id,criterion_id,method_id,observed_evidence,acquisition_status,support_level,feedback,next_action,recheck_evidence
+  allowed_status_ids[4]: NOT_OBSERVED,NEEDS_SUPPORT,DEVELOPING,ACQUIRED
+  no_observation_status: NOT_OBSERVED
+  record_example:
+    session_id: DEMO_SESSION
+    learner_reference_optional: null
+    curriculum_unit_id: G1_MATH_ADDITION
+    objective_id: DEMO_OBJ_ADD
+    criterion_id: DEMO_CRIT_ADD
+    method_id: FA_HINGE
+    observed_evidence: null
+    acquisition_status: NOT_OBSERVED
+    support_level: null
+    feedback: null
+    next_action: Collecter une trace individuelle.
+    recheck_evidence: null
+agent_rules[11]{id,rule_fr,rule_ar}:
+  FA_RULE_01,Distinguer les critères officiels des indicateurs de réussite proposés pour la séance.,التمييز بين المعايير الرسمية ومؤشرات النجاح المقترحة للحصة.
+  FA_RULE_02,"Aligner chaque tâche avec l'objectif officiel, la compétence et le niveau Bloom visé; ne pas évaluer une autre compétence par inadvertance.",مواءمة كل مهمة مع الهدف الرسمي والكفاية والمستوى المعرفي المقصود دون تقييم مهارة أخرى عن غير قصد.
+  FA_RULE_03,Préférer une ou deux vérifications brèves et pertinentes à un questionnaire long; respecter le temps et les ressources.,تفضيل تحقق قصير أو اثنين مرتبطين بالهدف واحترام الزمن والوسائل.
+  FA_RULE_04,"Recueillir des traces individuelles, même après une activité collective; ne pas extrapoler à toute la classe depuis quelques réponses.",جمع شواهد فردية حتى بعد العمل الجماعي وعدم التعميم بناء على إجابات قليلة.
+  FA_RULE_05,Une erreur peut avoir plusieurs causes. Traiter le besoin supposé comme une hypothèse à vérifier et non comme un diagnostic définitif.,قد يكون للخطإ أسباب متعددة؛ تعد الصعوبة المحتملة فرضية تستوجب التحقق لا تشخيصا نهائيا.
+  FA_RULE_06,"Proposer une rétroaction spécifique et réalisable puis une nouvelle tâche de difficulté comparable, sans fournir directement sa réponse.",اقتراح تغذية راجعة دقيقة وقابلة للتنفيذ ثم مهمة مماثلة دون تقديم إجابتها.
+  FA_RULE_07,Séparer les preuves indépendantes des réponses obtenues avec une aide qui dévoile la solution; consigner le degré de guidage.,التمييز بين الإنجاز المستقل والجواب الذي حصل بمساعدة تكشف الحل وتسجيل درجة الدعم.
+  FA_RULE_08,Utiliser l'échelle qualitative APC par critère et indiquer l'absence de données; ne pas générer de note officielle ni inventer un résultat.,استعمال سلم التقدير النوعي لكل معيار والتصريح بغياب البيانات وعدم اختلاق نتائج أو أعداد رسمية.
+  FA_RULE_09,"Adapter le support de réponse sans remplacer le processus cible, et protéger la dignité des élèves.",تكييف طريقة الإجابة دون تعويض العملية المقيسة مع احترام كرامة المتعلمين.
+  FA_RULE_10,"Réutiliser les besoins réellement observés pour proposer soutien, parcours standard ou approfondissement, sans étiquette permanente.",توظيف الحاجة الملاحظة لاقتراح الدعم أو المسار الأساسي أو التعميق دون تصنيف دائم.
+  FA_RULE_11,"Les exemples de feedback, de tâches et d'indicateurs restent des propositions à valider par l'enseignant; ne pas les présenter comme des barèmes nationaux.",تبقى أمثلة التغذية الراجعة والمهام والمؤشرات مقترحات يراجعها المعلم وليست مقاييس وطنية.
+graph_relations[9]{from,type,to}:
+  AssessmentTask,USES_METHOD,FormativeAssessmentMethod
+  AssessmentTask,EVALUATES,LearningObjective
+  AssessmentCriterion,MEASURES,LearningObjective
+  AssessmentCriterion,HAS_INDICATOR,ObservableIndicator
+  AssessmentEvidence,EVIDENCE_FOR,AssessmentCriterion
+  AssessmentEvidence,INFORMS,TemporaryLearningNeed
+  Feedback,ADDRESSES,ObservedDifficulty
+  RemediationActivity,ADDRESSES,ObservedDifficulty
+  AssessmentTask,RECHECKS,LearningObjective
+output_contract:
+  generation_fields[15]: curriculum_unit_id,official_objective,session_objective,bloom_level_id,method_id,phase_id,duration_minutes,assessment_task,official_criterion,success_indicators,expected_evidence,possible_errors,feedback,remediation,recheck_task
+  note_fr: "Pour le MVP, générer une grille vierge et un corrigé attendu, jamais des observations fictives. Distinguer les réponses attendues des observations effectives."
+provenance_note_fr: "Principes adaptés des références générales et du programme fourni. Exemples, échelle qualitative, indicateurs, questions, hypothèses d'erreur et relations GraphRAG sont des propositions PedagoAI, non des normes officielles. Les objectifs et critères signalés officiels sont repris des fichiers curriculum extraits."
+paths_note_fr: Chemins .toon supposés après conversion par l'utilisateur; identifiants contrôlés contre les anciens fichiers JSON disponibles.

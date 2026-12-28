@@ -1,0 +1,13 @@
+\begin{tikzpicture}[node distance=8mm and 10mm]
+\node[box] (s) {Registered TOON files\\\footnotesize Curriculum / pedagogy};
+\node[box,right=of s] (l) {Parse + validate\\\footnotesize Load errors isolated};
+\node[ai,right=of l] (c) {Semantic chunking\\\footnotesize Structure-aware recursion};
+\node[ai,below=of c] (m) {Metadata enrichment\\\footnotesize Extraction / rules / annotation};
+\node[box,left=of m] (h) {Hashes + signatures\\\footnotesize Content / model / metadata};
+\node[box,left=of h] (e) {E5 passage encoding\\\footnotesize Changed text only};
+\node[store,below=of e] (v) {Chroma collections\\\footnotesize Verify writes + membership};
+\node[store,below=of h] (g) {SQLite graph build\\\footnotesize Same prepared chunks};
+\node[box,below=of m] (f) {Source snapshot\\\footnotesize Block stale retrieval};
+\draw[arr] (s)--(l);\draw[arr] (l)--(c);\draw[arr] (c)--(m);\draw[arr] (m)--(h);\draw[arr] (h)--(e);\draw[arr] (e)--(v);
+\draw[arr] (h)--(g);\draw[arr] (m)--(f);
+\end{tikzpicture}

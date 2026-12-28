@@ -1,0 +1,183 @@
+schema_version: 1.0.0
+id: PEDAGOGY_BLOOM_REVISED_COGNITIVE
+title:
+  fr: Taxonomie révisée de Bloom — domaine cognitif
+  ar: تصنيف بلوم المنقح للمجال المعرفي
+framework: Anderson and Krathwohl (2001)
+scope:
+  country: TN
+  education_level: primary
+  grades[1]: 1
+  subjects[3]: mathematics,science,arabic
+  pedagogical_language: ar
+  reference_language: fr
+  domain: cognitive
+description:
+  fr: "Référentiel de formulation d'objectifs observables et d'alignement entre objectifs, activités et évaluations, adapté au prototype PedagoAI."
+  ar: مرجع يساعد على صياغة أهداف تعلم قابلة للملاحظة وربطها بالأنشطة والتقييم، مع تكييفها للسنة الأولى ابتدائي.
+sources[4]:
+  - id: BLOOM_BOOK_2001
+    type: bibliographic_reference
+    authors[2]: Lorin W. Anderson,David R. Krathwohl
+    year: 2001
+    title: "A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives"
+    note_fr: Référence théorique originale de la version révisée. Le livre intégral n'a pas été consulté.
+  - id: BLOOM_WATERLOO
+    type: university_teaching_resource
+    organization: "University of Waterloo, Centre for Teaching Excellence"
+    title: Bloom's Taxonomy
+    url: "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy"
+    supports[2]: revision_2001,cognitive_levels
+  - id: BLOOM_UWMADISON
+    type: university_teaching_resource
+    organization: University of Wisconsin–Madison
+    title: Writing Student Learning Outcomes
+    url: "https://assessment.wisc.edu/student-learning-outcomes/writing-student-learning-outcomes/"
+    supports[3]: measurable_objectives,action_verbs,cognitive_levels
+  - id: BLOOM_GEORGIA_SOUTHERN
+    type: university_teaching_resource
+    organization: "Georgia Southern University, Faculty Center"
+    title: Bloom's Taxonomy
+    url: "https://www.georgiasouthern.edu/faculty-staff/faculty-center/teaching-resources/blooms-taxonomy"
+    supports[1]: objective_activity_assessment_alignment
+curriculum_refs[3]{subject,id,path}:
+  mathematics,TN_PRIMARY_G1_MATH,tunisia/primary/grade_1/mathematics/curriculum.json
+  science,TN_PRIMARY_G1_SCIENCE,tunisia/primary/grade_1/science/curriculum.json
+  arabic,TN_PRIMARY_G1_ARABIC,tunisia/primary/grade_1/arabic/curriculum.json
+levels[6]:
+  - id: BLOOM_REMEMBER
+    order: 1
+    key: remember
+    label:
+      fr: Mémoriser
+      ar: التذكر
+    definition:
+      fr: Retrouver une connaissance déjà rencontrée.
+      ar: استرجاع معلومة أو مفهوم سبق تعلمه.
+    action_verbs:
+      fr[5]: nommer,identifier,reconnaître,réciter,énumérer
+      ar[5]: يسمي,يتعرف,يذكر,يعدد,يسترجع
+    question_stems_ar[3]: ما اسم هذا؟,أشر إلى ...,اذكر ...
+    assessment_methods_ar[3]: تسمية شفهية,مطابقة صورة مع اسم محفوظ,اختيار بطاقة
+    examples[3]{subject,curriculum_unit_id,learning_objective_ar,activity_ar,observable_evidence_ar,success_criterion_ar,support_ar,provenance}:
+      mathematics,G1_MATH_NUMBERS,أن يسمي المتعلم أربعة أعداد على الأقل من بين خمس بطاقات أعداد من 0 إلى 9.,عرض خمس بطاقات أعداد وطلب تسميتها.,تسمية الأعداد شفهيا.,4 إجابات صحيحة من 5.,عرض بطاقات ذات أرقام كبيرة واضحة.,pedagoai_original_example
+      science,G1_SCI_BODY,أن يذكر المتعلم اسم أربعة أعضاء حس على الأقل من بين خمس صور.,عرض صور لأعضاء الحس.,يشير إلى العضو ويسميه.,4 تسميات صحيحة من 5.,صور واضحة مع إمكانية الإجابة شفهيا.,pedagoai_original_example
+      arabic,G1_AR_READING_TEXT,أن يتعرف المتعلم إلى أربعة مقاطع سبق تعلمها من بين خمسة مقاطع معروضة.,قراءة أو اختيار بطاقات المقاطع المدروسة.,يتعرف إلى المقطع المطلوب.,4 مقاطع صحيحة من 5.,اختيار مقاطع سبق تدريسها فعليا.,pedagoai_original_example
+  - id: BLOOM_UNDERSTAND
+    order: 2
+    key: understand
+    label:
+      fr: Comprendre
+      ar: الفهم
+    definition:
+      fr: "Construire le sens, expliquer, illustrer ou classer un concept dans un contexte accessible."
+      ar: بناء معنى لما تعلمه وتفسيره أو تصنيفه أو تمثيله.
+    action_verbs:
+      fr[5]: expliquer,classer,reformuler,illustrer,associer
+      ar[5]: يفسر,يصنف,يعيد الصياغة,يمثل,يربط
+    question_stems_ar[3]: لماذا وضعت هذا هنا؟,ماذا تعني هذه الصورة؟,اشرح بطريقتك.
+    assessment_methods_ar[3]: تصنيف صور أو أشياء,تفسير شفهي بسيط,تمثيل مفهوم بالرسم
+    examples[3]{subject,curriculum_unit_id,learning_objective_ar,activity_ar,observable_evidence_ar,success_criterion_ar,support_ar,provenance}:
+      mathematics,G1_MATH_SETS,أن يصنف المتعلم ست قطع وفق خاصية اللون ويبين سبب التصنيف.,فرز قطع مختلفة الألوان في مجموعتين.,يضع القطع في مجموعاتها ويذكر الخاصية المشتركة.,تصنيف 5 قطع من 6 على الأقل وذكر اللون كمعيار.,استعمال قطع محسوسة مع مثال واحد.,pedagoai_original_example
+      science,G1_SCI_MOVEMENT,أن يصنف المتعلم أربع صور لحيوانات حسب نمط تنقلها.,توزيع صور حيوان يسبح وآخر يطير وآخر يزحف وآخر يقفز.,يصنف الصور ويبين كيفية تنقل كل حيوان.,3 تصنيفات صحيحة من 4 مع تفسير واحد مناسب.,اختيار حيوانات مألوفة وصور تظهر الحركة.,pedagoai_original_example
+      arabic,G1_AR_READING_GLOBAL,أن يربط المتعلم ثلاث جمل بسيطة مدروسة بالصور الدالة على معناها.,عرض جمل قصيرة وثلاث صور مختلفة.,يختار الصورة الموافقة لكل جملة ويبين المعنى شفهيا.,مطابقة جملتين من 3 على الأقل مع تفسير مناسب لإحداهما.,قراءة الجمل وفق المستوى الفعلي للمتعلم.,pedagoai_original_example
+  - id: BLOOM_APPLY
+    order: 3
+    key: apply
+    label:
+      fr: Appliquer
+      ar: التطبيق
+    definition:
+      fr: Utiliser une connaissance ou une procédure connue pour accomplir une tâche.
+      ar: توظيف معرفة أو إجراء مكتسب لإنجاز مهمة.
+    action_verbs:
+      fr[5]: utiliser,calculer,résoudre,exécuter,démontrer
+      ar[5]: يستعمل,يحسب,يحل,ينجز,يطبق
+    question_stems_ar[3]: استعمل ما تعلمته لإنجاز المهمة.,كيف تجد النتيجة؟,نفذ هذه التعليمة.
+    assessment_methods_ar[3]: تمرين تطبيقي,مناولة أدوات,حل وضعية قصيرة
+    examples[3]{subject,curriculum_unit_id,learning_objective_ar,activity_ar,observable_evidence_ar,success_criterion_ar,support_ar,provenance}:
+      mathematics,G1_MATH_ADDITION,أن يحل المتعلم ثلاث عمليات جمع دون احتفاظ من بين أربع عمليات في نطاق الأعداد المدروسة.,عرض وضعيات قصيرة باستعمال مكعبات أو رسوم.,يحسب ويكتب أو يقول المجموع.,3 عمليات صحيحة من 4.,مكعبات وأعداد ضمن المجال الذي تم تدريسه.,pedagoai_original_example
+      science,G1_SCI_SPACE,أن يضع المتعلم جسما بالنسبة إلى جسم آخر وفق ثلاث تعليمات مكانية صحيحة من أربع.,طلب وضع قلم فوق كتاب وتحته وأمامه ووراءه.,يغير موقع القلم وفق التعليمة.,3 وضعيات صحيحة من 4.,عرض الأشياء بصورة محسوسة وإعادة التعليمة عند الحاجة.,pedagoai_original_example
+      arabic,G1_AR_READING_TEXT,أن يقرأ المتعلم أربع كلمات من خمس تتضمن مقاطع سبق تعلمها.,عرض كلمات مناسبة تتضمن المقاطع المدروسة.,يقرأ الكلمات باستعمال مهارة فك الرموز المكتسبة.,4 كلمات صحيحة من 5.,تدرج في طول الكلمات حسب المكتسبات.,pedagoai_original_example
+  - id: BLOOM_ANALYZE
+    order: 4
+    key: analyze
+    label:
+      fr: Analyser
+      ar: التحليل
+    definition:
+      fr: Distinguer des éléments et repérer les relations qui organisent une situation.
+      ar: تمييز عناصر وضعية واكتشاف العلاقات التي تربط بينها.
+    action_verbs:
+      fr[5]: comparer,distinguer,décomposer,repérer,organiser
+      ar[5]: يقارن,يميز,يفكك,يحدد العلاقة,يرتب
+    question_stems_ar[3]: ما أوجه الاختلاف؟,ما الأجزاء التي تكون هذا؟,ما العلاقة بينهما؟
+    assessment_methods_ar[3]: مقارنة مع تعليل,تحديد أجزاء كل,ترتيب عناصر وشرح الروابط
+    examples[3]{subject,curriculum_unit_id,learning_objective_ar,activity_ar,observable_evidence_ar,success_criterion_ar,support_ar,provenance}:
+      mathematics,G1_MATH_NUMBERS,أن يفكك المتعلم ثلاثة أعداد من أربعة إلى عشرات وآحاد ويبين العلاقة بين الرقم والمنزلة.,تمثيل أعداد ذات رقمين بحزم عشرية ووحدات منفردة.,يفصل العشرات والآحاد ويبين مدلول كل رقم.,3 تفكيكات صحيحة من 4 مع تفسير واحد لمدلول المنزلة.,لا ينفذ قبل تعلم الأعداد ذات الرقمين والتجميع العشري.,pedagoai_original_example
+      science,G1_SCI_MOVEMENT,أن يميز المتعلم بين نمطي تنقل حيوانين في صور ويبين العلاقة بين العضو والحركة.,مقارنة سمكة وطائر من صور تظهر الزعانف والأجنحة.,يحدد العضوين ويربط كل عضو بنمط الحركة.,ربط صحيح لكل حيوان مع ذكر فرق واحد بين النمطين.,صور مركزة على الأعضاء المستعملة في التنقل.,pedagoai_original_example
+      arabic,G1_AR_READING_NARRATIVE,أن يحدد المتعلم في قصة مصورة قصيرة شخصيتها وحدثين متتابعين ويبين العلاقة الزمنية بينهما.,عرض قصة مألوفة في ثلاث صور وطرح أسئلة عن الأحداث.,يسمي الشخصية ويرتب الحدثين ويبرر الترتيب.,تحديد الشخصية وترتيب الحدثين مع تعليل مناسب.,يمكن سرد القصة شفهيا مع صور حسب مستوى القراءة.,pedagoai_original_example
+  - id: BLOOM_EVALUATE
+    order: 5
+    key: evaluate
+    label:
+      fr: Évaluer
+      ar: التقييم
+    definition:
+      fr: Porter un jugement simple à partir d'un critère explicite et le justifier.
+      ar: إصدار حكم بسيط وفق معيار واضح مع تعليله.
+    action_verbs:
+      fr[5]: vérifier,justifier,choisir selon un critère,corriger,juger
+      ar[5]: يتحقق,يعلل,يختار وفق معيار,يصحح,يبدي رأيا معللا
+    question_stems_ar[3]: هل هذه الإجابة صحيحة؟ لماذا؟,أي اختيار أنسب حسب القاعدة؟,كيف تتحقق؟
+    assessment_methods_ar[3]: تصحيح حل مع تفسير,اختيار معلل,مراجعة عمل باستعمال معيار واحد
+    examples[3]{subject,curriculum_unit_id,learning_objective_ar,activity_ar,observable_evidence_ar,success_criterion_ar,support_ar,provenance}:
+      mathematics,G1_MATH_ADDITION,أن يتحقق المتعلم من صحة نتيجتي جمع دون احتفاظ ويصحح النتيجة الخاطئة مع تعليل بسيط.,عرض عمليتي جمع مثل 3 + 2 = 5 و4 + 3 = 8 باستعمال أعداد مدروسة.,يعيد العد أو يمثل الجمع ويصحح الخطأ.,يحدد النتيجتين ويصحح الخاطئة ويبين طريقة التحقق.,توفير معدودات وقاعدة التحقق من المجموع.,pedagoai_original_example
+      science,G1_SCI_BODY,أن يختار المتعلم في وضعيتين مصورتين السلوك الأكثر أمانا لحماية الجسم ويبرر اختياره.,عرض مواقف يومية مصورة آمنة للمناقشة دون تنفيذ سلوك خطر.,يختار السلوك بناء على قاعدة السلامة التي تعلمها.,اختياران مناسبان مع تعليل واحد على الأقل.,تقديم قاعدة السلامة بصياغة بسيطة.,pedagoai_original_example
+      arabic,G1_AR_READING_CRITICAL,أن يبدي المتعلم رأيا في تصرف شخصية من قصة قصيرة ويعلله بحدث من القصة أو معيار واضح.,قراءة قصة مناسبة وسؤال المتعلم عن تصرف الشخصية.,يقول رأيه ويذكر سببا مرتبطا بالنص.,رأي واضح وتعليل مرتبط بحدث أو معيار.,قبول الإجابة الشفهية وعدم فرض رأي وحيد.,pedagoai_original_example
+  - id: BLOOM_CREATE
+    order: 6
+    key: create
+    label:
+      fr: Créer
+      ar: الإبداع
+    definition:
+      fr: Assembler des connaissances pour produire une réponse ou une réalisation personnelle adaptée à l'âge.
+      ar: تأليف عناصر مكتسبة لإنتاج إجابة أو عمل شخصي مناسب لسن المتعلم.
+    action_verbs:
+      fr[5]: inventer,composer,construire,produire,concevoir
+      ar[5]: يبتكر,يؤلف,يبني,ينتج,يصمم
+    question_stems_ar[3]: ابتكر مثالا جديدا.,كوّن قصة أو وضعية من اختيارك.,كيف تصنع تمثيلا جديدا؟
+    assessment_methods_ar[3]: إنتاج شخصي قصير,رسم أو نموذج,وضعية من إنشاء المتعلم
+    examples[3]{subject,curriculum_unit_id,learning_objective_ar,activity_ar,observable_evidence_ar,success_criterion_ar,support_ar,provenance}:
+      mathematics,G1_MATH_ADDITION,أن يؤلف المتعلم وضعية جمع بسيطة من اختياره ويمثلها برسم ويعطي مجموعها.,اختيار مجموعتين صغيرتين وتأليف قصة قصيرة عن جمعهما.,يقدم وضعية جديدة ورسمها والنتيجة.,وضعية ذات معنى وتمثيل مناسب ومجموع صحيح ضمن الأعداد المدروسة.,قبول التعبير الشفهي أو الرسم بدلا من الكتابة المطولة.,pedagoai_original_example
+      science,G1_SCI_MOVEMENT,أن ينتج المتعلم رسما شخصيا يربط ثلاثة حيوانات على الأقل بأعضاء تنقلها وأنماط حركتها.,اختيار حيوانات مألوفة وإعداد بطاقة مصورة من رسومات أو قصاصات.,ينجز بطاقة منظمة ويشرح اختياراته.,ثلاث علاقات صحيحة بين الحيوان وعضو التنقل ونمطه.,لا يقيم جمال الرسم بل صحة العلاقات؛ توفير صور جاهزة عند الحاجة.,pedagoai_original_example
+      arabic,G1_AR_WRITING_NARRATIVE,أن ينتج المتعلم قصة قصيرة من جمل بسيطة مترابطة انطلاقا من صور مناسبة.,اختيار صورتين أو ثلاث وترتيبها وتكوين قصة شخصية.,ينتج جملا شفهية أو كتابية وفق الهدف المدروس.,يتضمن الإنتاج حدثين مترابطين وتسلسلا مفهوما؛ إذا كان الهدف كتابيا فتقيّم الكتابة وفق المكتسبات.,استعمال صور وحصيلة لغوية معروفة، والتدرج من الشفهي إلى الكتابي.,pedagoai_original_example
+objective_template:
+  fr: "À la fin de la séance, l'élève sera capable de [action observable] + [contenu] + [condition de réalisation] + [critère de réussite adapté]."
+  ar: "في نهاية الحصة يكون المتعلم قادرا على [فعل قابل للملاحظة] + [المحتوى] + [شرط الإنجاز] + [معيار النجاح الملائم]."
+  fields[6]: bloom_level_id,curriculum_unit_id,objective_ar,task_conditions_ar,success_criterion_ar,assessment_evidence_ar
+agent_rules[10]{id,rule_fr,rule_ar}:
+  BLOOM_RULE_01,Sélectionner l'objectif officiel et les contenus de première année avant de choisir un niveau cognitif.,اختيار الهدف الرسمي ومحتويات السنة الأولى قبل تعيين المستوى المعرفي.
+  BLOOM_RULE_02,"Pour une séance ordinaire, proposer par défaut un à trois objectifs réalisables. Ne jamais imposer les six niveaux dans chaque séance.",اقتراح هدف إلى ثلاثة أهداف قابلة للإنجاز افتراضيا، دون فرض المستويات الستة في كل حصة.
+  BLOOM_RULE_03,"Le niveau dépend de l'opération cognitive réellement exigée par la tâche, pas uniquement du verbe. Un même verbe peut correspondre à plusieurs niveaux.",يحدد المستوى وفق العملية المعرفية المطلوبة فعليا لا وفق الفعل وحده، إذ قد يدل الفعل نفسه على مستويات مختلفة.
+  BLOOM_RULE_04,"Éviter les objectifs vagues sans manifestation observable (savoir, comprendre, connaître). Les remplacer par une action et un indice de réussite.",تجنب الأهداف العامة التي لا يظهر إنجازها، وصغ فعلا قابلا للملاحظة ومؤشرا للنجاح.
+  BLOOM_RULE_05,"Aligner l'activité, l'évaluation formative et le critère sur le même objectif cognitif ; une question de rappel ne suffit pas pour évaluer une création.",ربط النشاط والتقييم التكويني ومعيار النجاح بالهدف المعرفي نفسه؛ لا يكفي سؤال تذكر لتقييم إنتاج إبداعي.
+  BLOOM_RULE_06,"Adapter les activités au niveau réel de la classe et aux prérequis. Autoriser la manipulation, l'image et l'oral lorsque la compétence visée le permet.",تكييف الأنشطة حسب مكتسبات القسم واستعمال المناولة والصور والتعبير الشفهي متى سمح الهدف بذلك.
+  BLOOM_RULE_07,"Ne pas exclure l'analyse, l'évaluation ou la création au primaire; les concrétiser en tâches brèves, simples et étayées.",عدم استبعاد التحليل والتقييم والإبداع لصغر السن، بل توظيفها في مهام بسيطة قصيرة ومدعومة.
+  BLOOM_RULE_08,"Ne pas confondre le niveau cognitif et la difficulté. Différencier les supports, la quantité de travail et l'étayage en conservant la compétence cible si possible.",عدم الخلط بين المستوى المعرفي وصعوبة المهمة، وتنويع الدعم والوسائل وكم العمل مع الحفاظ على الكفاية المستهدفة قدر الإمكان.
+  BLOOM_RULE_09,"Les seuils des exemples sont des propositions ajustables, pas des seuils officiels tunisiens. Ne pas inventer une norme d'évaluation nationale.",معايير النجاح العددية في الأمثلة مقترحة وقابلة للتعديل وليست معايير وطنية رسمية.
+  BLOOM_RULE_10,Les exemples sont des illustrations de PedagoAI; ne jamais les présenter comme des objectifs officiels ni en déduire automatiquement de nouveaux contenus du programme.,الأمثلة من إعداد PedagoAI وليست أهدافا رسمية ولا تعتمد لإضافة محتويات جديدة إلى البرنامج.
+graph_integration:
+  node_types[5]: BloomLevel,LearningObjective,CurriculumUnit,Activity,AssessmentCriterion
+  relation_types[4]{from,type,to}:
+    LearningObjective,TARGETS_COGNITIVE_LEVEL,BloomLevel
+    LearningObjective,BELONGS_TO,CurriculumUnit
+    Activity,SUPPORTS,LearningObjective
+    AssessmentCriterion,MEASURES,LearningObjective
+  note_fr: "Relations proposées pour l'intégration ultérieure du graphe, non extraites des sources."
+provenance_notes:
+  framework: "Six niveaux du domaine cognitif révisé, fondés sur les ressources universitaires référencées."
+  definitions_verbs: "Descriptions françaises et arabes reformulées; verbes proposés comme indices, non comme correspondances automatiques."
+  examples: "Exemples originaux liés aux identifiants des unités JSON locales, à valider par un enseignant avant usage en classe."
+  rules: Recommandations de conception PedagoAI; elles ne constituent pas une prescription officielle du programme tunisien.

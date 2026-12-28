@@ -1,0 +1,13 @@
+\begin{tikzpicture}[node distance=8mm and 11mm]
+\node[store] (in) {Specialist outputs};
+\node[box,right=of in] (t) {Typed parsing\\\footnotesize Pydantic contracts};
+\node[box,right=of t] (r) {Referential checks\\\footnotesize Sources / objectives / phases};
+\node[box,below=of r] (a) {Exact local checks\\\footnotesize Duration / addition / assets};
+\node[ai,left=of a] (v) {Validation report\\\footnotesize Issues + revision targets};
+\node[box,left=of v] (draft) {Assemble draft\\\footnotesize Approval pending};
+\node[dark,below=of draft] (review) {Teacher review};
+\node[store,right=of review] (out) {Approved JSON export\\\footnotesize Approval + valid report};
+\node[box,right=of out] (rev) {Targeted revision\\\footnotesize Invalidate dependents};
+\draw[arr] (in)--(t);\draw[arr] (t)--(r);\draw[arr] (r)--(a);\draw[arr] (a)--(v);\draw[arr] (v)--(draft);\draw[arr] (draft)--(review);
+\draw[cond] (review)--node[lab]{approve}(out);\draw[cond] (v.south east)--(rev.north west);\draw[cond] (review.south)--++(0,-.4)-|node[lab,pos=.75]{regenerate}(rev.south);
+\end{tikzpicture}

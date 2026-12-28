@@ -1,0 +1,501 @@
+{
+  "id": "TN_PRIMARY_G1_SCIENCE",
+  "country": "TN",
+  "degree": 1,
+  "grade": 1,
+  "subject": "science",
+  "language": "ar",
+  "domain_competency": "حل وضعيات مشكل دالة",
+  "terminal_competency": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع",
+  "source": {
+    "document": "official_program_degree_1.pdf",
+    "pdf_page": 70,
+    "printed_page": 71
+  },
+  "learning_units": [
+    {
+      "id": "G1_SCI_BODY",
+      "title": "جسم الإنسان",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة بالوظائف الحيوية للكائنات الحية في علاقتها بالمحيط",
+      "objectives": [
+        {
+          "description": "الوعي بضرورة المحافظة على سلامة الجسم",
+          "contents": [
+            "الوقاية من الحوادث"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 74,
+            "printed_page": 75
+          }
+        },
+        {
+          "description": "ربط عضو الحس بوظيفته",
+          "contents": [
+            "الجلد - اللمس",
+            "الأذن - السمع",
+            "العين - الرؤية",
+            "الأنف - الشم",
+            "اللسان - الذوق"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 74,
+            "printed_page": 75
+          }
+        },
+        {
+          "description": "المحافظة على أعضاء الحس",
+          "contents": [
+            "الجلد - اللمس",
+            "الأذن - السمع",
+            "العين - الرؤية",
+            "الأنف - الشم",
+            "اللسان - الذوق"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 74,
+            "printed_page": 75
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 74,
+        "printed_page": 75
+      },
+      "source_pages": [
+        74
+      ]
+    },
+    {
+      "id": "G1_SCI_NUTRITION",
+      "title": "التغذية",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة بالوظائف الحيوية للكائنات الحية في علاقتها بالمحيط",
+      "objectives": [
+        {
+          "description": "تعرف أهم الأغذية التي يعيش عليها الإنسان والحيوان",
+          "contents": [
+            "الغذاء للعيش والنمو (الإنسان - الحيوان - النبات)"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 74,
+            "printed_page": 75
+          }
+        },
+        {
+          "description": "تطبيق قواعد حفظ الصحة المتعلقة بالأغذية",
+          "contents": [
+            "نظافة اليدين والأسنان",
+            "الغذاء الصحي"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 74,
+            "printed_page": 75
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 74,
+        "printed_page": 75
+      },
+      "source_pages": [
+        74
+      ]
+    },
+    {
+      "id": "G1_SCI_GROWTH",
+      "title": "النمو",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة بالوظائف الحيوية للكائنات الحية في علاقتها بالمحيط",
+      "objectives": [
+        {
+          "description": "تعرف مظاهر تدل على نمو جسم الإنسان",
+          "contents": [
+            "الإنسان: طول القامة"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 75,
+            "printed_page": 76
+          }
+        },
+        {
+          "description": "تعرف مظاهر تدل على نمو جسم الحيوان",
+          "contents": [
+            "الحيوان: الحجم، ظهور الريش أو الشعر أو الوبر"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 75,
+            "printed_page": 76
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 75,
+        "printed_page": 76
+      },
+      "source_pages": [
+        75
+      ]
+    },
+    {
+      "id": "G1_SCI_MOVEMENT",
+      "title": "التنقل",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة بالوظائف الحيوية للكائنات الحية في علاقتها بالمحيط",
+      "objectives": [
+        {
+          "description": "تصنيف الحيوانات حسب أنماط تنقلها",
+          "contents": [
+            "الحيوان: القفز، الزحف، السباحة، الطيران"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 75,
+            "printed_page": 76
+          }
+        },
+        {
+          "description": "ربط العلاقة بين كيفية التنقل والأعضاء المستعملة في ذلك",
+          "contents": [
+            "الإنسان: المشي، القفز، العدو",
+            "السباحة / الزعانف",
+            "الطيران / الأجنحة",
+            "القفز والمشي والعدو / الأرجل أو القوائم"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 75,
+            "printed_page": 76
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 75,
+        "printed_page": 76
+      },
+      "source_pages": [
+        75
+      ]
+    },
+    {
+      "id": "G1_SCI_BREATHING",
+      "title": "التنفس",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة بالوظائف الحيوية للكائنات الحية في علاقتها بالمحيط",
+      "objectives": [
+        {
+          "description": "تعرف الأوساط التي يتنفس فيها الإنسان والحيوان",
+          "contents": [
+            "تنفس الحيوان: في الهواء، في الماء"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 75,
+            "printed_page": 76
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 75,
+        "printed_page": 76
+      },
+      "source_pages": [
+        75
+      ]
+    },
+    {
+      "id": "G1_SCI_SPACE",
+      "title": "الفضاء",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة ببعض الظواهر الفيزيائية",
+      "objectives": [
+        {
+          "description": "تعيين موقع جسم في الفضاء بالنسبة إلى جسم آخر",
+          "contents": [
+            "فوق - تحت",
+            "أعلى - أسفل"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 76,
+            "printed_page": 77
+          }
+        },
+        {
+          "description": "تعيين موقع جسم في الفضاء بالنسبة إلى يمين المتعلم أو يساره",
+          "contents": [
+            "أمام - وراء",
+            "على يمين - على يسار"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 76,
+            "printed_page": 77
+          }
+        },
+        {
+          "description": "تحديد مواقع الأجسام عند مشاهدتها",
+          "contents": [
+            "أقرب - أبعد - نفس البعد"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 76,
+            "printed_page": 77
+          }
+        },
+        {
+          "description": "مقارنة جسم بجسم آخر من حيث الحجم",
+          "contents": [
+            "كبر - أصغر"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 76,
+            "printed_page": 77
+          }
+        },
+        {
+          "description": "مقارنة جسم بجسم آخر من حيث الطول",
+          "contents": [
+            "طول - أقصر"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 76,
+            "printed_page": 77
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 76,
+        "printed_page": 77
+      },
+      "source_pages": [
+        76
+      ]
+    },
+    {
+      "id": "G1_SCI_TIME",
+      "title": "الزمن",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة ببعض الظواهر الفيزيائية",
+      "objectives": [
+        {
+          "description": "مقارنة أحداث مألوفة بعضها ببعض من حيث المدة الزمنية التي تستغرقها",
+          "contents": [
+            "مدة زمنية أطول / مدة زمنية أقصر"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 77,
+            "printed_page": 78
+          }
+        },
+        {
+          "description": "إدراك أن اليوم يتكون من ليل ونهار",
+          "contents": [
+            "الليل / النهار"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 77,
+            "printed_page": 78
+          }
+        },
+        {
+          "description": "تعيين سلسلة من الأنشطة (ليلية ونهارية) تتم في اليوم الواحد",
+          "contents": [
+            "الليل / النهار"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 77,
+            "printed_page": 78
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 77,
+        "printed_page": 78
+      },
+      "source_pages": [
+        77
+      ]
+    },
+    {
+      "id": "G1_SCI_MATTER",
+      "title": "المادة",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة ببعض الظواهر الفيزيائية",
+      "objectives": [
+        {
+          "description": "مقارنة جسم بجسم آخر من حيث الثقل",
+          "contents": [
+            "أثقل / أخف / نفس الثقل"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 77,
+            "printed_page": 78
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 77,
+        "printed_page": 78
+      },
+      "source_pages": [
+        77
+      ]
+    },
+    {
+      "id": "G1_SCI_FORCE",
+      "title": "القوة",
+      "competency_component": "حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة ببعض الظواهر الفيزيائية",
+      "objectives": [
+        {
+          "description": "تعرف بعض القوى وتعيين ما كان منها دفعا أو جذبا",
+          "contents": [
+            "دفع / جذب"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 78,
+            "printed_page": 79
+          }
+        },
+        {
+          "description": "تبين أن تحريك جسم ساكن نحو الأعلى يتطلب تسليط قوة رافعة مناسبة",
+          "contents": [
+            "التحريك - الإيقاف - تغيير الشكل - تغيير الحركة"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 78,
+            "printed_page": 79
+          }
+        },
+        {
+          "description": "إدراك حتمية وقوع الأجسام على الأرض عند تركها تسقط",
+          "contents": [
+            "التحريك - الإيقاف - تغيير الشكل - تغيير الحركة"
+          ],
+          "learning_stage": "learning",
+          "source": {
+            "document": "official_program_degree_1.pdf",
+            "pdf_page": 78,
+            "printed_page": 79
+          }
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 78,
+        "printed_page": 79
+      },
+      "source_pages": [
+        78
+      ]
+    }
+  ],
+  "assessment": [
+    {
+      "area": "الإيقاظ العلمي",
+      "expected_performance": "في نهاية السنة الأولى من التعليم الأساسي يكون المتعلم قادرا على حل وضعيات إشكالية متصلة بالوظائف الحيوية للجسم وبتعامل الإنسان مع الفضاء والزمن والمادة والطاقة.",
+      "performance_source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 79,
+        "printed_page": 80
+      },
+      "criteria": [
+        {
+          "criterion": "تحليل وضعية",
+          "indicators": [
+            "تحديد مكونات الوضعية",
+            "ضبط العلاقة بين العناصر المكونة للوضعية",
+            "تحييد الدخيل"
+          ]
+        },
+        {
+          "criterion": "تعليل إجابة",
+          "indicators": [
+            "تخير التمشي الملائم للحل",
+            "توظيف المفهوم",
+            "تقديم التعليل الملائم"
+          ]
+        },
+        {
+          "criterion": "إصلاح خطأ",
+          "indicators": [
+            "البحث عن الخطأ باعتماد العلاقة الرابطة بين عناصر الوضعية",
+            "إعادة تركيب الوضعية",
+            "الإخبار شفويا و/أو كتابيا عن الأعمال المنجزة"
+          ]
+        }
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 80,
+        "printed_page": 81
+      }
+    }
+  ],
+  "pedagogical_guidelines": [
+    {
+      "description": "التعلم عن طريق المشروع البيداغوجي",
+      "steps": [
+        "الإعداد والتخطيط للمشروع",
+        "إنجاز المشروع",
+        "الاستثمار البيداغوجي للمشروع"
+      ],
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 67,
+        "printed_page": 68
+      }
+    },
+    {
+      "description": "توظيف تكنولوجيات المعلومات والاتصال في البحث عن صور ونصوص وأصوات وتجارب ومقاطع مرئية واستثمارها في التعلم أو العلاج.",
+      "source": {
+        "document": "official_program_degree_1.pdf",
+        "pdf_page": 68,
+        "printed_page": 69
+      },
+      "note": "تلخيص للتوصية"
+    }
+  ],
+  "extraction_notes": {
+    "grade_filter": "تم إدراج الأهداف التي تحمل علامة × في عمود السنة الأولى فقط، ولو كانت مشتركة مع السنة الثانية.",
+    "shared_contents": "المحتويات المشتركة بين عدة أهداف حفظت عند الأهداف المعنية؛ لا تعني إدراج أهداف السنة الثانية.",
+    "scope": "جداول التعلم والتقييم وبعض التوصيات المنهجية من الوثيقة المرفقة، وليست مراجعة للبرامج المحينة."
+  }
+}

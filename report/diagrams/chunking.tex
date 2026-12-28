@@ -1,0 +1,9 @@
+\begin{tikzpicture}[node distance=10mm and 11mm]
+\node[dark,text width=33mm] (d) {Document root\\\footnotesize Scope + source identity};
+\node[box,below left=13mm and 6mm of d,text width=31mm] (u) {Curriculum unit};
+\node[box,below right=13mm and 6mm of d,text width=31mm] (s) {Strategy / method};
+\node[ai,below=of u,text width=31mm] (o) {Objective chunk\\\footnotesize Contents retained};
+\node[ai,below=of s,text width=31mm] (m) {Pedagogy chunk\\\footnotesize Applicability fields};
+\node[store,below right=12mm and 6mm of o,text width=33mm] (p) {Chunk envelope\\\footnotesize Data + parents + provenance};
+\draw[arr] (d)--(u);\draw[arr] (d)--(s);\draw[arr] (u)--(o);\draw[arr] (s)--(m);\draw[arr] (o)--(p);\draw[arr] (m)--(p);
+\end{tikzpicture}

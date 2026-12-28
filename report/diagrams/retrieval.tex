@@ -1,0 +1,10 @@
+\begin{tikzpicture}[node distance=7mm and 10mm]
+\node[dark] (q) {Query + scope};
+\node[ai,below left=10mm and 10mm of q] (b) {BM25 lexical rank\\\footnotesize Scoped payload text};
+\node[ai,below right=10mm and 10mm of q] (v) {E5 / Chroma rank\\\footnotesize Scoped cosine neighbors};
+\node[box,below=30mm of q] (f) {Reciprocal rank fusion\\\footnotesize $k=60$};
+\node[box,below left=10mm and 9mm of f] (a) {Evidence acceptance\\\footnotesize Anchor / applicability};
+\node[ai,right=of a] (g) {Graph expansion\\\footnotesize Verified source seeds};
+\node[store,right=of g] (c) {Budgeted context\\\footnotesize Whole evidence};
+\draw[arr] (q)--(b);\draw[arr] (q)--(v);\draw[arr] (b)|-(f);\draw[arr] (v)|-(f);\draw[arr] (f)--(a);\draw[arr] (a)--(g);\draw[arr] (g)--(c);
+\end{tikzpicture}

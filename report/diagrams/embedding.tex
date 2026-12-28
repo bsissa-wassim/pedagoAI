@@ -1,0 +1,10 @@
+\begin{tikzpicture}[node distance=8mm and 10mm]
+\node[box] (q) {Teacher query\\\footnotesize Prefix: query:};
+\node[box,right=of q] (d) {Chunk + parent context\\\footnotesize Prefix: passage:};
+\node[ai,below=of q] (qe) {Shared E5 encoder\\\footnotesize Token windows + pooling};
+\node[ai,below=of d] (de) {Shared E5 encoder\\\footnotesize Token windows + pooling};
+\node[box,below=of qe] (v) {Unit vector $e_q$\\\footnotesize 384 dimensions};
+\node[store,below=of de] (ix) {Stored vectors $e_d$\\\footnotesize Chroma / cosine space};
+\node[dark,below right=12mm and -2mm of v] (rank) {Scoped nearest passages\\\footnotesize Distance + IDs + metadata};
+\draw[arr] (q)--(qe);\draw[arr] (d)--(de);\draw[arr] (qe)--(v);\draw[arr] (de)--(ix);\draw[arr] (v)--(rank);\draw[arr] (ix)--(rank);
+\end{tikzpicture}

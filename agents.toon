@@ -1,0 +1,17 @@
+schema_version: 1.0.0
+source_registry[8]{id,path}:
+  TN_PRIMARY_G1_MATH,knowledge_base/tunisia/primary/grade_1/mathematics/curriculum.toon
+  TN_PRIMARY_G1_SCIENCE,knowledge_base/tunisia/primary/grade_1/science/curriculum.toon
+  TN_PRIMARY_G1_ARABIC,knowledge_base/tunisia/primary/grade_1/arabic/curriculum.toon
+  PEDAGOGY_BLOOM_REVISED_COGNITIVE,knowledge_base/pedagogy/bloom_taxonomy/taxonomy.toon
+  PEDAGOGY_COMPETENCY_BASED,knowledge_base/pedagogy/competency_based/framework.toon
+  PEDAGOGY_DIFFERENTIATED_LEARNING,knowledge_base/pedagogy/differentiated_learning/strategies.toon
+  PEDAGOGY_ACTIVE_LEARNING,knowledge_base/pedagogy/active_learning/strategies.toon
+  PEDAGOGY_FORMATIVE_ASSESSMENT,knowledge_base/pedagogy/formative_assessment/methods.toon
+agents[6]{id,label_fr,writes_state_key}:
+  knowledge_agent,Agent documentaire et graphe,knowledge
+  pedagogy_agent,Agent de scénarisation pédagogique,pedagogical_plan
+  content_agent,Agent de génération du cours,lesson_content
+  visual_agent,Agent multimodal,visual_assets
+  assessment_agent,Agent d'activités et d'évaluation,assessment
+  validation_agent,Agent de validation et explicabilité,validation_report

@@ -1,0 +1,20 @@
+schema_version: 1.0.0
+knowledge_base_path: knowledge_base
+applicability_rules_path: config/pedagogy_applicability.toon
+storage_path: data/chroma
+model:
+  id: intfloat/multilingual-e5-small
+  revision: 614241f622f53c4eeff9890bdc4f31cfecc418b3
+  path: data/models/multilingual-e5-small
+  dimension: 384
+  device: cpu
+  cpu_threads: 4
+  max_tokens: 512
+  window_overlap_tokens: 32
+  passage_prefix: "passage: "
+  query_prefix: "query: "
+  text_version: 1
+batch_size: 8
+collections:
+  curriculum: curriculum_collection
+  pedagogy: pedagogy_collection

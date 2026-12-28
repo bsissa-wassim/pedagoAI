@@ -1,0 +1,15 @@
+\begin{tikzpicture}[node distance=12mm and 12mm]
+\node[box,text width=28mm] (s) {Subject};
+\node[box,right=of s,text width=28mm] (u) {Curriculum unit};
+\node[ai,right=of u,text width=28mm] (o) {Learning objective};
+\node[box,below=15mm of u,text width=28mm] (c) {Competency};
+\node[box,below=15mm of o,text width=28mm] (p) {Concept / prerequisite};
+\draw[arr] (s)--node[lab,above=5mm]{HAS\_UNIT}(u);
+\draw[arr] (u)--node[lab,above=5mm]{HAS\_OBJECTIVE}(o);
+\draw[arr] (o)--node[lab,sloped]{DEVELOPS}(c);
+\draw[arr] (o)--node[lab]{REQUIRES /\\RELATES\_TO}(p);
+\node[store,below=18mm of c,text width=32mm] (seed) {Retrieved chunk IDs\\\footnotesize Up to 8 verified seeds};
+\node[box,right=of seed,text width=32mm] (bfs) {Source-to-node map\\\footnotesize Bounded queue traversal};
+\node[note,left=9mm of seed,text width=31mm] {Every node and edge carries source provenance; declared relations may be proposed.};
+\draw[arr] (seed)--(bfs);\draw[cond] (bfs.north east)--++(.5,.5)-|(o.east);
+\end{tikzpicture}

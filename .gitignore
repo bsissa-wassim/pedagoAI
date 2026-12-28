@@ -1,0 +1,66 @@
+# Local Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated logs
+*.log
+
+# Local model weights, download caches and persistent vector index
+data/models/
+data/chroma/
+data/graph/
+data/assets/
+data/uploads/
+data/imported_chroma/
+data/*.sqlite3*
+output/pdf/
+integrations/**/node_modules/
+data/npm-cache/
+data/puppeteer/
+data/mermaid-browser*/
+output/execution.jsonl
+output/runs/
+output/web-verification*.json
+output/web-runs/
+output/verification/
+tmp/pdfs/
+
+tmp/
+.github/modernize/.runtime/
+report/*.log
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.lof
+report/*.lot
+report/*.toc
+report/*.out
+report/*.synctex.gz
+report/*_sources.zip

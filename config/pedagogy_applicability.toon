@@ -1,0 +1,154 @@
+schema_version: 1.0.0
+categories[5]: bloom_taxonomy,competency_based,differentiated_learning,active_learning,formative_assessment
+policy:
+  annotations_are_official: false
+  automatic_selection: false
+  note: Compatibility is a selection hint, never a requirement to apply an approach or a Bloom level.
+  strict_fields[3]: applicable_grades,required_resources,prerequisites
+  flexible_fields[10]: applicable_subjects,bloom_candidates,lesson_phases,learning_objective_types,class_profiles,organization,optional_resources,suggested_duration_minutes,applicability_conditions,limitations
+vocabulary:
+  bloom_candidates[6]: remember,understand,apply,analyze,evaluate,create
+  lesson_phases[6]: diagnostic,exploration,learning,integration,assessment,remediation
+  learning_objective_types[10]: recall,comprehension,procedural,classification,problem_solving,inquiry,oral_communication,written_production,self_regulation,transfer
+  class_profiles[8]: conceptual_support,instruction_comprehension_support,pacing_support,peer_interaction_support,expression_accessibility_support,extension_ready,targeted_error_support,heterogeneous
+  organization[4]: individual,pair,group,whole_class
+extraction_fields:
+  bloom_candidates[1]: bloom_level_id
+  lesson_phases[1]: phase_ids
+  organization[1]: organization
+  required_resources[1]: required_resources
+  optional_resources[1]: optional_resources
+  suggested_duration_minutes[2]: suggested_minutes,duration_minutes
+  prerequisites[2]: prerequisites,prerequisites_ar
+  applicability_conditions[2]: applicability_conditions,when_ar
+  limitations[2]: limitations,caution_ar
+identity_fields:
+  concept:
+    concept_id: id
+  strategy:
+    strategy_id: id
+  method:
+    method_id: id
+organization_map:
+  individual[1]: individual
+  individual_or_pair[2]: individual,pair
+  individual_then_group[2]: individual,group
+  individual_pair_class[3]: individual,pair,whole_class
+  small_group[1]: group
+  pair_or_small_group[2]: pair,group
+  pair_or_class[2]: pair,whole_class
+  individual_then_class[2]: individual,whole_class
+phase_map:
+  BEGINNING[2]: diagnostic,exploration
+  DURING[4]: exploration,learning,integration,assessment
+  END[2]: integration,assessment
+  FOLLOW_UP[2]: remediation,assessment
+bloom_map:
+  BLOOM_REMEMBER: remember
+  BLOOM_UNDERSTAND: understand
+  BLOOM_APPLY: apply
+  BLOOM_ANALYZE: analyze
+  BLOOM_EVALUATE: evaluate
+  BLOOM_CREATE: create
+annotations_note: The following are explicit prototype annotations inferred from the named concepts or strategies; all are proposed, flexible and nonofficial. Resource suggestions are optional alternatives.
+annotations:
+  AL_MANIPULATION:
+    bloom_candidates[2]: understand,apply
+    lesson_phases[2]: exploration,learning
+    learning_objective_types[2]: comprehension,procedural
+    optional_resources[1]: manipulatives
+  AL_PROBLEM_SOLVING:
+    bloom_candidates[2]: apply,analyze
+    lesson_phases[2]: exploration,integration
+    learning_objective_types[2]: problem_solving,transfer
+  AL_THINK_PAIR_SHARE:
+    bloom_candidates[2]: understand,analyze
+    lesson_phases[2]: exploration,learning
+    learning_objective_types[2]: comprehension,oral_communication
+  AL_SORT_MATCH:
+    bloom_candidates[2]: understand,apply
+    lesson_phases[2]: exploration,learning
+    learning_objective_types[1]: classification
+    optional_resources[2]: manipulatives,picture_cards
+  AL_INQUIRY:
+    bloom_candidates[2]: apply,analyze
+    lesson_phases[2]: exploration,learning
+    learning_objective_types[1]: inquiry
+  AL_ROLE_PLAY:
+    bloom_candidates[2]: apply,create
+    lesson_phases[2]: learning,integration
+    learning_objective_types[1]: oral_communication
+  AL_PEDAGOGICAL_GAME:
+    lesson_phases[2]: learning,assessment
+  AL_COOPERATIVE:
+    lesson_phases[2]: learning,integration
+    learning_objective_types[2]: problem_solving,oral_communication
+  AL_PICTURE_SEQUENCE:
+    bloom_candidates[2]: understand,analyze
+    lesson_phases[2]: exploration,learning
+    learning_objective_types[2]: comprehension,oral_communication
+    optional_resources[1]: picture_cards
+  AL_ERROR_ANALYSIS:
+    bloom_candidates[2]: analyze,evaluate
+    lesson_phases[2]: assessment,remediation
+    learning_objective_types[2]: comprehension,self_regulation
+  DIFF_SCAFFOLD:
+    class_profiles[1]: conceptual_support
+    lesson_phases[2]: learning,remediation
+  DIFF_CONCRETE:
+    class_profiles[1]: conceptual_support
+    lesson_phases[2]: exploration,learning
+    optional_resources[1]: manipulatives
+  DIFF_VISUAL:
+    class_profiles[2]: conceptual_support,instruction_comprehension_support
+    optional_resources[1]: visual_supports
+  DIFF_INSTRUCTIONS:
+    class_profiles[1]: instruction_comprehension_support
+  DIFF_PACING:
+    class_profiles[2]: pacing_support,extension_ready
+  DIFF_GROUPS:
+    class_profiles[1]: heterogeneous
+    organization[1]: group
+  DIFF_PEER:
+    class_profiles[1]: peer_interaction_support
+    organization[1]: pair
+  DIFF_PRODUCT:
+    class_profiles[1]: expression_accessibility_support
+  DIFF_EXTENSION:
+    class_profiles[1]: extension_ready
+    lesson_phases[1]: integration
+    learning_objective_types[1]: transfer
+  DIFF_FEEDBACK:
+    class_profiles[1]: targeted_error_support
+    lesson_phases[2]: assessment,remediation
+    learning_objective_types[1]: self_regulation
+  FA_ORAL_QUESTION:
+    learning_objective_types[2]: recall,comprehension
+  FA_OBSERVATION:
+    learning_objective_types[1]: procedural
+  FA_PICTURE_MATCH:
+    bloom_candidates[2]: remember,understand
+    learning_objective_types[2]: recall,comprehension
+    optional_resources[1]: picture_cards
+  FA_SELF:
+    learning_objective_types[1]: self_regulation
+  FA_PEER:
+    learning_objective_types[1]: self_regulation
+    organization[1]: pair
+  FA_RETRY:
+    lesson_phases[2]: remediation,assessment
+    class_profiles[1]: targeted_error_support
+  APC_SPECIFIC_OBJECTIVE:
+    lesson_phases[1]: learning
+  APC_SESSION_OBJECTIVE:
+    lesson_phases[1]: learning
+  APC_PROBLEM_SITUATION:
+    lesson_phases[2]: exploration,integration
+    learning_objective_types[1]: problem_solving
+  APC_CRITERION:
+    lesson_phases[1]: assessment
+  APC_INDICATOR:
+    lesson_phases[1]: assessment
+  APC_REMEDIATION:
+    lesson_phases[1]: remediation
+    class_profiles[1]: targeted_error_support

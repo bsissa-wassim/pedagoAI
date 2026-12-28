@@ -1,0 +1,350 @@
+id: TN_PRIMARY_G1_MATH
+country: TN
+degree: 1
+grade: 1
+subject: mathematics
+language: ar
+domain_competency: حل وضعيات مشكل دالة
+terminal_competency: حل وضعيات مشكل دالة إنماء للاستدلال الرياضي
+source:
+  document: official_program_degree_1.pdf
+  pdf_page: 55
+  printed_page: 56
+competency_components[4]{id,description,source{document,pdf_page,printed_page}}:
+  G1_MATH_COMP_SETS,حل وضعيات مشكل دالة بالتصرف في المجموعات ومكوناتها والعلاقات بينها,official_program_degree_1.pdf,55,56
+  G1_MATH_COMP_NUMBERS,حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد,official_program_degree_1.pdf,55,56
+  G1_MATH_COMP_MEASURES,حل وضعيات مشكل دالة بالتصرف في المقادير,official_program_degree_1.pdf,55,56
+  G1_MATH_COMP_GEOMETRY,حل وضعيات مشكل دالة بتوظيف خاصيات الأشكال الهندسية,official_program_degree_1.pdf,55,56
+learning_units[7]:
+  - id: G1_MATH_SETS
+    title: المجموعات
+    competency_component: حل وضعيات مشكل دالة بالتصرف في المجموعات ومكوناتها والعلاقات بينها
+    objectives[6]:
+      - description: تكوين مجموعة وتعيين عناصرها
+        contents[5]: المجموعة,العنصر,مخطط المجموعة,الانتماء,عدم الانتماء
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 56
+          printed_page: 57
+      - description: تمثيل مجموعة بمخطط والرمز إليها
+        contents[1]: رمز المجموعة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 56
+          printed_page: 57
+      - description: تصنيف عناصر مجموعة وفق خاصية أو خاصيات عناصرها
+        contents[3]: التجزئة,المجموعة الجزئية,الخاصية المشتركة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 56
+          printed_page: 57
+      - description: تمييز المجموعة الفارغة من المجموعات الأخرى
+        contents[1]: المجموعة الفارغة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 56
+          printed_page: 57
+      - description: تكوين اتحاد مجموعتين منفصلتين فأكثر
+        contents[1]: اتحاد مجموعتين منفصلتين فأكثر
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 56
+          printed_page: 57
+      - description: مقارنة مجموعتين عنصرا بعنصر باستعمال (أكثر، أقل، على قدر)
+        contents[2]: التقابل بين مجموعتين,مفهوم العدد
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 56
+          printed_page: 57
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 56
+      printed_page: 57
+    source_pages[1]: 56
+    clarifications[1]{description,source{document,pdf_page,printed_page}}:
+      يستعمل المتعلم الرموز انطلاقا من الحاجة إلى إبراز الخاصية المشتركة بين عناصر المجموعة.,official_program_degree_1.pdf,56,57
+  - id: G1_MATH_NUMBERS
+    title: الأعداد والترقيم
+    competency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد
+    objectives[3]:
+      - description: التصرف في الأعداد من 0 إلى 9 كتابة وقراءة وتمثيلا ومقارنة وترتيبا وتفكيكا وتركيبا
+        contents[3]: العدد كمّ للمجموعة,الأعداد من 0 إلى 9,"علامات المقارنة بين الأعداد: أكبر (>)، أصغر (<)، يساوي (=)"
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 57
+          printed_page: 58
+      - description: اعتماد التجميع المنتظم قصد تقدير كم مجموعة والتعبير عنه كتابيا بواسطة جدول المنازل
+        contents[6]: التجميع المنتظم,التجميع العشري,العدد,الرقم,رقم الآحاد,رقم العشرات
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 57
+          printed_page: 58
+      - description: التصرف في الأعداد من 10 إلى 99 كتابة وقراءة وتمثيلا ومقارنة وترتيبا وتفكيكا وتركيبا
+        contents[1]: الأعداد من 10 إلى 99
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 57
+          printed_page: 58
+        official_description: التصرف في الأعداد من 10 إلى 999 كتابة وقراءة وتمثيلا ومقارنة وترتيبا وتفكيكا وتركيبا
+        note: تم حصر الهدف في الأعداد ذات الرقمين الموافقة لعمود السنة الأولى؛ الأعداد من 100 إلى 999 تخص السنة الثانية (الصفحة الموالية).
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 57
+      printed_page: 58
+    source_pages[1]: 57
+    clarifications[3]{description,source{document,pdf_page,printed_page}}:
+      تقدم الأعداد من 0 إلى 9 كخاصية مشتركة بين عدة مجموعات متقابلة ودون أي ترتيب ودون استنتاج عدد من آخر.,official_program_degree_1.pdf,57,58
+      يرتكز التجميع المنتظم على اختيار مجموعات تسمح باستعمال منزلتين فقط عند الترقيم.,official_program_degree_1.pdf,57,58
+      يتم تفكيك الأعداد ذات رقمين وفقا للصيغة القانونية، أو بتفكيك الآحاد، أو العشرات، أو الآحاد والعشرات معا.,official_program_degree_1.pdf,57,58
+  - id: G1_MATH_ADDITION
+    title: الجمع
+    competency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد
+    objectives[1]:
+      - description: إجراء عمليات جمع
+        contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 58
+          printed_page: 59
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 58
+      printed_page: 59
+    source_pages[1]: 58
+    clarifications[1]{description,source{document,pdf_page,printed_page}}:
+      يوظف المتعلم خاصيات الجمع في حساب مجاميع.,official_program_degree_1.pdf,58,59
+  - id: G1_MATH_NUMBER_COMPLEMENT
+    title: مكمل العدد
+    competency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد
+    objectives[1]:
+      - description: إيجاد مكمل عدد معلوم إلى آخر
+        contents[1]: مكمل عدد معلوم إلى آخر
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 58
+          printed_page: 59
+        official_description: إجراء عمليات طرح (دون زيادة ولا تفكيك)
+        note: المكمل هو المحتوى الوحيد المشار إليه بعلامة × للسنة الأولى ضمن هدف الطرح؛ لا تدرج الكتابة الطرحية أو آلية الطرح ضمن هذه السنة.
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 58
+      printed_page: 59
+    source_pages[1]: 58
+    clarifications[1]{description,source{document,pdf_page,printed_page}}:
+      يستنتج المتعلم الفرق بين عددين انطلاقا من الجمع بالاعتماد على حل معادلات من نوع 12 + ... = 15. يخص العمل في السنة الأولى البحث عن المكمل، أما متمم مجموعة في أخرى والطرح الصريح فغير مدرجين فيها.,official_program_degree_1.pdf,58,59
+  - id: G1_MATH_MENTAL_CALCULATION
+    title: الحساب الذهني
+    competency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد
+    objectives[1]:
+      - description: إنجاز عمليات ذهنيا
+        contents[9]: العدد الذي يسبق مباشرة عددا مقدما والعدد الذي يليه مباشرة,أعداد أكبر من عدد معلوم أو أصغر منه,الأعداد المحصورة بين عددين معلومين,العد التصاعدي والعد التنازلي حسب خطوة منتظمة,"مجموع عددين: أحد العددين عقد والآخر أصغر من 10","مجموع عددين: كل من العددين عقد","مجموع عددين: أحد العددين عقد والآخر ذو رقمين",عددان مجهولان ومجموعهما معلوم (مثل 9 = ... + ...),مجموع قيم قطع نقدية
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 58
+          printed_page: 59
+        source_pages[2]: 58,59
+        additional_sources[1]{document,pdf_page,printed_page}:
+          official_program_degree_1.pdf,59,60
+        unmarked_contents:
+          contents[2]: "مجموع عددين: المجموع أصغر من 10","مجموع عددين: المجموع أصغر من 20"
+          source:
+            document: official_program_degree_1.pdf
+            pdf_page: 59
+            printed_page: 60
+          note: وردت الحالتان دون علامة في عمودي السنتين؛ تحفظان للمراجعة ولا تعدان محتوى مؤكدا بعلامة ×.
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 58
+      printed_page: 59
+    source_pages[2]: 58,59
+    clarifications[2]{description,source{document,pdf_page,printed_page}}:
+      تمارس أنشطة الحساب الذهني وفق علاقتها بالمفاهيم المدرجة بالبرنامج.,official_program_degree_1.pdf,59,60
+      يشجع المعلم المتعلمين على توخي تمشيات متنوعة أثناء إنجاز هذه الأنشطة.,official_program_degree_1.pdf,59,60
+  - id: G1_MATH_MEASURES
+    title: المقادير والقيس
+    competency_component: حل وضعيات مشكل دالة بالتصرف في المقادير
+    objectives[2]:
+      - description: التصرف في القطع النقدية في نطاق الأعداد المدروسة
+        contents[3]: المبلغ المالي,القطعة النقدية,القطع النقدية المتداولة
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 60
+          printed_page: 61
+      - description: استعمال وحدات القيس المتداولة في الحياة اليومية
+        contents[6]: المتر,اللتر,الدينار,الكيلوغرام,الساعة,الكيلومتر
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 60
+          printed_page: 61
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 60
+      printed_page: 61
+    source_pages[1]: 60
+    clarifications[3]{description,source{document,pdf_page,printed_page}}:
+      يمكن المتعلم من التمييز بين المبلغ المالي والقطعة النقدية حيث تجسم المبالغ المالية بقطع نقدية.,official_program_degree_1.pdf,60,61
+      يقوم المتعلم بممارسة القطع النقدية بالتوازي مع دراسة الأعداد.,official_program_degree_1.pdf,60,61
+      لا تخصص حصص لهذه المفاهيم بل تكون مبثوثة في الوضعيات التي تقدم للمتعلمين.,official_program_degree_1.pdf,60,61
+  - id: G1_MATH_GEOMETRY
+    title: الفضاء والأشكال الهندسية
+    competency_component: حل وضعيات مشكل دالة بتوظيف خاصيات الأشكال الهندسية
+    objectives[2]:
+      - description: تعيين موقع شيء بالنسبة إلى شيء آخر في الفضاء
+        contents[9]: أمام,وراء,بجانب,على يمين,على يسار,فوق,تحت,داخل,خارج
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 60
+          printed_page: 61
+      - description: تعرف الخطوط المفتوحة والخطوط المغلقة ورسمها
+        contents[2]: الخط المفتوح والخط المغلق,الخط المستقيم والخط المنحني
+        learning_stage: learning
+        source:
+          document: official_program_degree_1.pdf
+          pdf_page: 60
+          printed_page: 61
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 60
+      printed_page: 61
+    source_pages[1]: 60
+    clarifications[3]{description,source{document,pdf_page,printed_page}}:
+      تعطى أولوية لتعيين مواقع الأشياء بالنسبة إلى المتعلم (بيمينه، يساره، وراءه، أمامه) قبل الانتقال إلى غيره.,official_program_degree_1.pdf,60,61
+      يشرع في تدريب المتعلمين على استعمال بعض الأدوات الهندسية ووسائل أخرى في رسم هذه الخطوط.,official_program_degree_1.pdf,60,61
+      تتجسم فكرة الخط انطلاقا من حدود الأشكال المستوية التي يحصل عليها المتعلم بنشر بعض المجسمات المتداولة وقصها.,official_program_degree_1.pdf,60,61
+assessment[1]:
+  - area: الرياضيات
+    expected_performance: يكون المتعلم قادرا على حل مسائل ذات دلالة بالنسبة إليه تتضمن أسئلة تستوجب الإجابة عن كل منها مرحلة واحدة وتتطلب التصرف في المجموعات ومكوناتها؛ التصرف في مقادير في نطاق الأعداد الأصغر من 100 بتوظيف الجمع (دون احتفاظ) واستعمال القطع النقدية (من 1 مي إلى 50 مي)؛ تنظيم الفضاء بتعيين موقع شيء بالنسبة إلى شيء آخر.
+    performance_source:
+      document: official_program_degree_1.pdf
+      pdf_page: 61
+      printed_page: 62
+    performance_requirements[6]: حل مسائل ذات دلالة تتطلب الإجابة عن كل سؤال في مرحلة واحدة,التصرف في المجموعات ومكوناتها,التصرف في مقادير في نطاق الأعداد الأصغر من 100,توظيف الجمع دون احتفاظ,استعمال القطع النقدية من 1 مليم إلى 50 مليما,تنظيم الفضاء بتعيين موقع شيء بالنسبة إلى شيء آخر
+    criteria[5]:
+      - criterion: التأويل الملائم
+        indicators[4]: استعمال المعطيات المناسبة,اختيار العملية المناسبة,إعطاء مدلول لنتيجة عملية,استعمال المجموعات ومكوناتها
+      - criterion: صحة الحساب
+        indicators[2]: ترتيب 3 أعداد فأكثر,إنجاز عملية جمع
+      - criterion: الاستعمال الصحيح لوحدات القيس
+        indicators[3]: حساب مبلغ مالي ممثل بالقطع النقدية,تمثيل مبلغ مالي بالقطع النقدية,تكميل مبلغ مالي بالقطع النقدية
+      - criterion: استعمال خاصيات الأشكال الهندسية
+        indicators[2]: تحديد موقع شيء بالنسبة إلى شيء آخر في الفضاء,رسم الخطوط
+      - criterion: الدقة
+        indicators[8]: تصنيف عناصر مجموعة حسب أكثر من خاصية,إنجاز عملية جمع أكثر من عددين,التحقق من صحة النتائج,استخدام أكثر من تمش للحل,إنتاج إجابة لفظية,الرسوم الهندسية,تقديم معطيات وضعية في صيغ أخرى (جدول / مخطط / رسم),طرح سؤال مناسب لوضعية والإجابة عنه
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 62
+      printed_page: 63
+    scope_note: معايير الصفحة مشتركة للدرجة الأولى؛ انتقيت المؤشرات الملائمة لمحتويات السنة الأولى وحذفت التكرار الوارد في معيار الدقة.
+    degree_level_indicators_excluded[2]{criterion,indicator,reason}:
+      صحة الحساب,إنجاز عملية طرح (دون زيادة),آلية الطرح غير مدرجة في السنة الأولى.
+      استعمال خاصيات الأشكال الهندسية,رسم المضلعات,المضلعات غير مدرجة في السنة الأولى.
+cross_curricular_competencies[8]{description,contribution,source{document,pdf_page,printed_page}}:
+  يعبر بالطرائق الملائمة من أجل التواصل,استخدام طرائق متنوعة وملائمة تضمن التواصل.,official_program_degree_1.pdf,51,52
+  يستثمر المعطيات,معالجة معطيات مختلفة لتصور الحلول وبنائها ضمن وضعيات مشكل.,official_program_degree_1.pdf,51,52
+  يتوخى منهجية عمل ناجعة,استخدام منهجيات عمل ناجعة في معالجة الوضعيات المشكل المطروحة.,official_program_degree_1.pdf,51,52
+  يوظف التكنولوجيات الحديثة,الاستفادة من موارد تكنولوجيات المعلومات والاتصال للحصول على معلومات وتوظيفها في تصور حلول وبنائها في نطاق إنجاز مشاريع.,official_program_degree_1.pdf,51,52
+  ينجز مشروعا,إكساب المتعلمين معارف ومهارات ومواقف تساعدهم على إنجاز مشاريعهم بنجاح.,official_program_degree_1.pdf,51,52
+  يحل مسائل,حل وضعيات مشكل تعلما وتقييما.,official_program_degree_1.pdf,51,52
+  يوظف التواصل للعيش مع الآخرين والعمل معهم,استثمار الصراعات العرفانية أثناء مقارنة النتائج والتمشيات وتقييمها.,official_program_degree_1.pdf,51,52
+  يمارس الفكر النقدي,النقاش والتعليل وإبداء الرأي واقتراح البدائل في التمشيات والنواتج.,official_program_degree_1.pdf,51,52
+problem_solving_skills[6]:
+  - description: فك رموز الوضعية
+    indicators[4]: تحديد مدلول الرموز الرياضية,استخراج المعلومات من نص الوضعية (لفظية أو مصورة أو مخطط أو جدول),تمييز المعطيات وثيقة الصلة بالوضعية من غيرها,تحديد المطلوب الصريح
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 54
+      printed_page: 55
+  - description: تمثل الوضعية بصور مختلفة
+    indicators[4]: إعادة صوغ الوضعية بأسلوب شخصي,تعرف وضعيات شبيهة بالوضعية المقدمة,تجسيم الوضعية بوسائط محسوسة أو تمثيلها برسوم أو مخططات أو رموز,إنتاج وضعيات بالقياس على الوضعية المقدمة
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 54
+      printed_page: 55
+  - description: إيجاد علاقات بين المفاهيم الرياضية
+    indicators[3]: تجسيم المفاهيم أو تمثيلها بوسائط متعددة (معدودات أو رسوم أو كتابة رمزية),تحديد العلاقة بين خاصيات المفاهيم,تعرف أمثلة لتوضيح المفاهيم
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 54
+      printed_page: 55
+  - description: وضع استراتيجيات بناء الحل
+    indicators[4]: تقديم تمش أو أكثر للحل,استخدام تمشيات مختلفة لحل وضعية,اختيار الأدوات الرياضية الملائمة,تقدير نتائج العمليات
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 54
+      printed_page: 55
+  - description: تقييم التمشي المعتمد والنتائج الحاصلة
+    indicators[3]: مقارنة النتائج بمعطيات الوضعية والعمل المطلوب,مقارنة التمشي المعتمد بتمشيات الآخرين,قبول تعديل التمشي المعتمد عند الاقتضاء
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 54
+      printed_page: 55
+  - description: التبليغ بلغة رياضية ملائمة
+    indicators[5]: إقامة روابط بين اللغة الرياضية واللغة المتداولة,التعبير عن وجهة النظر بلغة رياضية,مناقشة وجهة نظر الآخرين بلغة رياضية,استخدام اللغة الرياضية الملائمة للوضعية,صوغ الإجابات اللفظية الملائمة للحل
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 54
+      printed_page: 55
+pedagogical_guidelines[13]{description,source{document,pdf_page,printed_page}}:
+  تنمية التفكير المنطقي عن طريق التحسس والمحاولة والهيكلة والاستدلال والتأليف، وجعل حل الوضعيات المشكل محور تعلم الرياضيات.,official_program_degree_1.pdf,51,52
+  تخير وضعيات رياضية تتلاءم ونضج المتعلم ونسقه الخاص.,official_program_degree_1.pdf,52,53
+  تنمية مهارات فك الرموز والتمثيل المتنوع وبناء استراتيجيات الحل والتحقق من التمشي الشخصي والربط بين المفاهيم والتواصل الرياضي.,official_program_degree_1.pdf,52,53
+  حسن التعامل مع الصراعات العرفانية وتأطير العمل المجموعي في مناخ من الارتياح والتحفيز.,official_program_degree_1.pdf,52,53
+  بناء أدوات تقييم تكشف عن تطور مكتسبات المتعلمين أثناء التعلم وبعده بهدف إنجاز أنشطة الدعم والعلاج عند الاقتضاء.,official_program_degree_1.pdf,52,53
+  اعتبار المتعلم محور العملية التعليمية التعلمية.,official_program_degree_1.pdf,53,54
+  تشجيع المبادرة والاستقلالية والترشد الذاتي لدى المتعلم أثناء معالجة الوضعية المشكل.,official_program_degree_1.pdf,53,54
+  تشجيع الصراعات العرفانية في تبرير التمشيات ومقارنة النتائج وبناء المفاهيم.,official_program_degree_1.pdf,53,54
+  حث المتعلمين على إيجاد الحل بطرق متعددة.,official_program_degree_1.pdf,53,54
+  اعتماد تمشيات بيداغوجية متنوعة توفر للمتعلمين فرصة المساهمة في بناء المعارف.,official_program_degree_1.pdf,53,54
+  إيلاء الخطإ مكانة متميزة في التعلم بوصفه منطلقا لتعلمات جديدة.,official_program_degree_1.pdf,53,54
+  إبراز أهمية الحساب الذهني وتركيز الآليات والحث على توخي الدقة أثناء العمل.,official_program_degree_1.pdf,53,54
+  تنويع الوضعيات الرياضية وتفضيل الوضعيات المفتوحة التي تقبل أكثر من حل.,official_program_degree_1.pdf,53,54
+learning_situation_types[4]{id,title,source{document,pdf_page,printed_page}}:
+  exploration,الوضعية الاستكشافية,official_program_degree_1.pdf,53,54
+  systematic_learning,وضعية التعلم المنهجي,official_program_degree_1.pdf,53,54
+  integration,الوضعية الإدماجية,official_program_degree_1.pdf,53,54
+  assessment,وضعية التقييم,official_program_degree_1.pdf,53,54
+grade_2_only_exclusions[4]:
+  - contents[1]: متمم مجموعة في أخرى
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 56
+      printed_page: 57
+  - contents[5]: الأعداد من 100 إلى 999,آلية الجمع بالاحتفاظ,الكتابة الطرحية,العلاقة بين الجمع والطرح في الاتجاهين,آلية الطرح دون زيادة ولا تفكيك
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 58
+      printed_page: 59
+  - contents[3]: "مجموع عددين: كل من العددين مائة كاملة","مجموع عددين: أحد العددين مائة كاملة والآخر عدد ذو رقم أو عدد ذو رقمين",الفرق بين عددين دون زيادة في الحالات المذكورة بالجدول
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 59
+      printed_page: 60
+  - contents[2]: الخط المنكسر,المضلعات
+    source:
+      document: official_program_degree_1.pdf
+      pdf_page: 60
+      printed_page: 61
+extraction_notes:
+  scope: استخراج جداول التعلم للسنة الأولى كاملة، والأداء المنتظر ومعايير التقييم، وتلخيص التوجيهات والمهارات المشتركة، من وثيقة البرامج الرسمية للدرجة الأولى المرفقة. لم تتم مراجعة نصوص تحيين لاحقة.
+  grade_filter: تم إدراج محتويات × في عمود السنة 1 داخل الأهداف. × = التعلم بشتى أنواعه، + = التعمق والتصرف والتوظيف، − = عدم إدراج المحتوى بالسنة الأولى.
+  ambiguous_content: حالتا مجموع عددين أصغر من 10 وأصغر من 20 دون علامة ظاهرة في الصفحة المطبوعة 60؛ حفظتا في unmarked_contents للمراجعة منفصلتين عن المحتويات المؤكدة.
+  normalization: عناوين الوحدات ومعرفاتها تنظيمية وليست عناوين رسمية مستقلة؛ صيغت بعض التوضيحات والمؤشرات باختصار. الأهداف المشتركة مع السنة الثانية حصرت في محتويات السنة الأولى مع حفظ الصياغة الأصلية عند تعديلها.
+  source_document_original_name: برامج رسمية درجة 1.pdf
+  pdf_page_convention: رقم الصفحة في ملف PDF يبدأ من 1؛ رقم الصفحة المطبوع أكبر بواحد في هذا القسم.
+  printed_page_range[2]: 52,63
+  pdf_page_range[2]: 51,62

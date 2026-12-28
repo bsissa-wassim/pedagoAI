@@ -1,0 +1,340 @@
+schema_version: 1.0.0
+id: PEDAGOGY_ACTIVE_LEARNING
+title_fr: Apprentissage actif — première année primaire
+title_ar: التعلم النشط — السنة الأولى ابتدائي
+scope:
+  country: TN
+  education_level: primary
+  grade: 1
+  subjects[3]: mathematics,science,arabic
+  language: ar
+definition_fr: "Organiser des situations dans lesquelles les élèves construisent et utilisent leurs connaissances en réfléchissant, manipulant, expliquant, échangeant ou produisant. L'enseignant structure l'activité, accompagne le raisonnement et observe les apprentissages."
+definition_ar: تنظيم وضعيات يبني فيها المتعلمون معارفهم ويوظفونها بالتفكير والمناولة والتفسير والتبادل والإنتاج، مع تنظيم المعلم للنشاط وتوجيه التفكير وملاحظة التعلم.
+sources[4]:
+  - id: TN_OFFICIAL_DEGREE_1
+    type: user_provided_official_curriculum
+    title: البرامج الرسمية للدرجة الأولى من التعليم الأساسي
+    document: official_program_degree_1.pdf
+    note_fr: "Programme de mathématiques : centration sur l'élève, initiative, confrontation des démarches et rôle de l'erreur, pages PDF 52–54 / imprimées 53–55. Les références des exemples renvoient aux objectifs extraits."
+  - id: CAMBRIDGE_ACTIVE
+    type: pedagogical_reference
+    organization: Cambridge International Education
+    title: Active learning
+    url: "https://www.cambridgeinternational.org/support-and-training-for-schools/leading-learning-and-teaching-with-cambridge/active-learning/"
+    note_fr: Principes d'engagement cognitif et de construction des connaissances.
+  - id: CAMBRIDGE_BRIEF
+    type: pedagogical_reference
+    organization: Cambridge International Education
+    title: Education brief — Active learning
+    url: "https://www.cambridgeinternational.org/Images/271174-active-learning.pdf"
+    note_fr: "Importance des connaissances antérieures, de l'étayage et de la réflexion."
+  - id: CAMBRIDGE_EARLY
+    type: pedagogical_reference
+    organization: Cambridge International Education
+    title: Early Years Practitioner Guidance — Active learning
+    url: "https://learning.cambridgeinternational.org/classroom/mod/book/view.php?chapterid=405&id=151683"
+    note_fr: "Activités accessibles, individuelles ou collectives, et engagement cognitif des jeunes enfants; référence générale, non programme tunisien."
+local_refs[6]{id,path}:
+  PEDAGOGY_BLOOM_REVISED_COGNITIVE,pedagogy/bloom_taxonomy/taxonomy.toon
+  PEDAGOGY_COMPETENCY_BASED,pedagogy/competency_based/framework.toon
+  PEDAGOGY_DIFFERENTIATED_LEARNING,pedagogy/differentiated_learning/strategies.toon
+  TN_PRIMARY_G1_MATH,tunisia/primary/grade_1/mathematics/curriculum.toon
+  TN_PRIMARY_G1_SCIENCE,tunisia/primary/grade_1/science/curriculum.toon
+  TN_PRIMARY_G1_ARABIC,tunisia/primary/grade_1/arabic/curriculum.toon
+principles[7]{id,label_fr,label_ar,description_ar}:
+  AL_COGNITIVE_ENGAGEMENT,Engagement cognitif,الانخراط المعرفي,تستوجب المهمة تفكيرا أو اختيارا أو تفسير علاقة لا مجرد حركة أو تكرار شكلي.
+  AL_LEARNER_AGENCY,Initiative de l'élève,مبادرة المتعلم,يشارك المتعلم في بناء الحل ويتخذ اختيارات ملائمة لقدراته.
+  AL_PRIOR_KNOWLEDGE,Mobilisation des acquis,توظيف المكتسبات,تبدأ المهمة من معارف ومهارات سبق تعلمها أو تقدم لها تهيئة مناسبة.
+  AL_SCAFFOLDING,Guidage progressif,التوجيه التدريجي,يقدم المعلم دعما محددا دون الحل نيابة عن المتعلم ثم يسحبه تدريجيا.
+  AL_INTERACTION,Interaction signifiante,التفاعل الهادف,يتبادل المتعلمون التفسيرات والأدلة مع ضمان مساهمة كل فرد.
+  AL_FEEDBACK,Observation et feedback,الملاحظة والتغذية الراجعة,توفر المهمة شاهدا قابلا للملاحظة، يستعمل لتعديل التعليم وإتاحة محاولة جديدة.
+  AL_REFLECTION,Structuration et réflexion,الهيكلة والتأمل,يعبر المتعلم عما اكتشفه ويربطه بالمفهوم الصحيح بتوجيه المعلم.
+strategies[10]:
+  - id: AL_MANIPULATION
+    label_fr: Manipulation guidée
+    label_ar: المناولة الموجهة
+    organization: individual_or_pair
+    suggested_minutes: 8
+    principle_ar: اكتشاف علاقة أو إجراء باستعمال أشياء محسوسة.
+    steps_ar[4]: عرض هدف واضح,مناولة الأدوات واقتراح حل,تمثيل النتيجة برسم أو رمز,تفسير العلاقة
+    teacher_role_ar: يهيئ الوسائل الآمنة ويطرح أسئلة دون إعطاء الحل.
+    observable_evidence_ar: مناولة تنتهي بتمثيل أو جواب مفسر.
+    caution_ar: لا تكفي المناولة وحدها إذا لم يربط المتعلم ما قام به بالمفهوم.
+  - id: AL_PROBLEM_SOLVING
+    label_fr: Situation-problème
+    label_ar: الوضعية المشكل
+    organization: individual_then_group
+    suggested_minutes: 10
+    principle_ar: توظيف المكتسبات لاختيار حل لوضعية مألوفة.
+    steps_ar[4]: فهم المطلوب,اقتراح تمش شخصي,تجريب الحل,مقارنة النتائج وتفسيرها
+    teacher_role_ar: يوضح المطلوب ويقدم تلميحات عند الحاجة.
+    observable_evidence_ar: حل شخصي ذو معنى مع أثر للحساب أو الاستدلال.
+    caution_ar: تقديم وضعية ملائمة للسن والمحتوى المدروس دون تحميل القراءة فوق الهدف.
+  - id: AL_THINK_PAIR_SHARE
+    label_fr: Réfléchir – échanger – partager
+    label_ar: فكر ثم تبادل ثم شارك
+    organization: individual_pair_class
+    suggested_minutes: 6
+    principle_ar: إتاحة وقت للتفكير الفردي ثم مقارنة الحلول مع زميل.
+    steps_ar[3]: تفكير فردي قصير,تبادل الإجابات في ثنائي,عرض حل أو تفسير مختصر
+    teacher_role_ar: يضمن وقت التفكير والمشاركة المتوازنة ويصوب المفاهيم.
+    observable_evidence_ar: إجابة فردية ثم تفسير أو تعديل عقب الحوار.
+    caution_ar: قبول الإشارة أو الرسم عند ملاءمة الهدف وعدم إجبار كل طفل على العرض أمام القسم.
+  - id: AL_SORT_MATCH
+    label_fr: Tri et association
+    label_ar: التصنيف والمطابقة
+    organization: individual_or_pair
+    suggested_minutes: 8
+    principle_ar: تمييز خاصية أو اكتشاف علاقة بين عناصر.
+    steps_ar[4]: تقديم عناصر أو بطاقات,تعيين الخاصية أو العلاقة,التصنيف أو المطابقة,تعليل الاختيار
+    teacher_role_ar: يستعمل أمثلة واضحة ثم يستوضح سبب الاختيار.
+    observable_evidence_ar: تصنيف أو مطابقة مع تفسير ملائم.
+    caution_ar: تجنب قرائن الشكل التي تكشف الإجابة دون فهم المحتوى.
+  - id: AL_INQUIRY
+    label_fr: Investigation guidée
+    label_ar: الاستقصاء الموجه
+    organization: small_group
+    suggested_minutes: 10
+    principle_ar: ملاحظة ظاهرة بسيطة واختبار توقع ملائم.
+    steps_ar[5]: طرح سؤال,تقديم توقع,تنفيذ تجربة آمنة بإشراف,ملاحظة النتائج ومقارنتها بالتوقع,صياغة استنتاج بسيط
+    teacher_role_ar: يضبط الأدوات والشروط الآمنة ويقود الاستنتاج الصحيح.
+    observable_evidence_ar: توقع وملاحظة واستنتاج أو اختيار مفسر.
+    caution_ar: تجارب بسيطة غير مؤذية؛ لا تستخدم حرارة أو مواد مجهولة أو أدوات خطرة.
+  - id: AL_ROLE_PLAY
+    label_fr: Jeu de rôle
+    label_ar: لعب الأدوار
+    organization: pair_or_small_group
+    suggested_minutes: 8
+    principle_ar: توظيف المكتسب الشفهي أو الاجتماعي في موقف مألوف.
+    steps_ar[5]: تحديد السياق والأدوار,عرض نموذج مختصر,تمثيل الموقف,تبادل الأدوار,تغذية راجعة
+    teacher_role_ar: يحدد التعليمة ويراقب استعمال اللغة المستهدفة.
+    observable_evidence_ar: قول أو فعل مناسب للدور والسياق.
+    caution_ar: الأدوار غير محرجة ولا تقيم الجرأة أو الشخصية بدلا من المهارة.
+  - id: AL_PEDAGOGICAL_GAME
+    label_fr: Jeu pédagogique
+    label_ar: اللعب البيداغوجي
+    organization: pair_or_class
+    suggested_minutes: 7
+    principle_ar: توظيف هدف تعلم محدد داخل قواعد بسيطة.
+    steps_ar[5]: شرح قاعدة واحدة أو قواعد قليلة,تجربة قصيرة,اللعب مع اتخاذ قرارات,تفسير إجابة,تحقق فردي
+    teacher_role_ar: يوازن الأدوار ويوقف اللعب للتثبت من التعلم.
+    observable_evidence_ar: اختيار صحيح أو حل مفسر أثناء اللعب وبعده.
+    caution_ar: لا تجعل الفوز أو السرعة معيارا إلا إذا كان ذلك جزءا صريحا من الهدف.
+  - id: AL_COOPERATIVE
+    label_fr: Coopération structurée
+    label_ar: التعلم التعاوني المنظم
+    organization: small_group
+    suggested_minutes: 10
+    principle_ar: إنتاج مشترك بأدوار محددة ومسؤولية فردية.
+    steps_ar[5]: إعطاء مهمة مشتركة,توزيع أدوار قابلة للتبادل,إنجاز ومناقشة,عرض نتيجة,تحقق فردي
+    teacher_role_ar: يتابع مساهمة كل متعلم ويوجه التعاون.
+    observable_evidence_ar: أثر فردي ومشترك يبين فهم كل مشارك.
+    caution_ar: لا يكفي نجاح المجموعة وحده للحكم على تعلم أعضائها.
+  - id: AL_PICTURE_SEQUENCE
+    label_fr: Séquençage d'images
+    label_ar: ترتيب الصور
+    organization: individual_or_pair
+    suggested_minutes: 8
+    principle_ar: بناء المعنى أو التسلسل من خلال سند مصور.
+    steps_ar[4]: ملاحظة الصور,اختيار ترتيب أو علاقة,شرح السبب,مقارنة الحلول مع المعنى المستهدف
+    teacher_role_ar: يختار صورا واضحة مناسبة للرصيد المدروس.
+    observable_evidence_ar: ترتيب أو اختيار مصور معلل.
+    caution_ar: عدم فرض ترتيب وحيد على صور مفتوحة إذا كانت التفسيرات البديلة منطقية.
+  - id: AL_ERROR_ANALYSIS
+    label_fr: Analyse d'erreur et nouvel essai
+    label_ar: تحليل الخطإ ومحاولة جديدة
+    organization: individual_then_class
+    suggested_minutes: 6
+    principle_ar: استثمار خطإ بسيط لفهم العلاقة أو تصحيح التمشي.
+    steps_ar[5]: عرض جواب خاطئ مجهول الهوية,تحديد موضع الخطإ,اقتراح تصحيح,تبرير التصحيح,إعادة المحاولة
+    teacher_role_ar: يحمي كرامة الطفل ويؤكد أن الخطإ فرصة للتعلم.
+    observable_evidence_ar: تصحيح مفسر أو محاولة محسنة.
+    caution_ar: لا تنسب الخطإ علنا إلى طفل معين ولا تستعمله للسخرية.
+activity_flow[5]{order,id,label_fr,label_ar,teacher_ar,learner_ar}:
+  1,ENGAGE,Accroche et prérequis,التهيئة,يطرح سؤالا أو يعرض وضعية دالة ويتثبت من المكتسبات.,يلاحظ ويسترجع ما يعرفه.
+  2,EXPLORE,Action et exploration,الفعل والاستكشاف,يهيئ الوسائل ويوضح المطلوب.,يجرب ويقترح حلولا.
+  3,DISCUSS,Échange et justification,التبادل والتعليل,يتيح تبادل الأفكار ويطرح أسئلة موجهة.,يقارن ويشرح تمشيه.
+  4,STRUCTURE,Structuration,الهيكلة,يثبت المعرفة الصحيحة ويعالج الالتباس.,يعيد صياغة ما تعلمه ويمثله.
+  5,CHECK,Vérification individuelle et suite,التحقق الفردي والمتابعة,يلاحظ الإنجاز ويقدم تغذية راجعة ودعما أو توسيعا.,يطبق بصورة مستقلة قدر الإمكان ويعيد المحاولة.
+examples[6]:
+  - id: AL_G1_MATH_SETS
+    subject: mathematics
+    curriculum_id: TN_PRIMARY_G1_MATH
+    curriculum_unit_id: G1_MATH_SETS
+    official_objective_ar: تصنيف عناصر مجموعة وفق خاصية أو خاصيات عناصرها
+    objective_pdf_page: 56
+    objective_printed_page: 57
+    official_criterion_ar: الدقة
+    criterion_printed_page: 63
+    bloom_level_id: BLOOM_UNDERSTAND
+    strategy_ids[2]: AL_MANIPULATION,AL_SORT_MATCH
+    session_objective_ar: أن يصنف المتعلم ست قطع بحسب اللون ويذكر الخاصية المشتركة داخل كل مجموعة.
+    duration_minutes: 10
+    materials_ar[2]: ست بطاقات كبيرة بلونين,مساحتان مرسومتان على ورقة
+    starting_prompt_ar: كيف نرتب هذه البطاقات حتى يسهل العثور عليها؟
+    activity_steps[4]{minutes,action_ar}:
+      2,يلاحظ المتعلم البطاقات ويقترح خاصية للتصنيف.
+      4,يصنف البطاقات حسب اللون ويتبادل تفسيره مع زميل.
+      2,يقارن القسم التصنيفات ويثبت المعلم معنى الخاصية المشتركة.
+      2,ينجز كل متعلم تصنيفا قصيرا مماثلا بصورة فردية.
+    observable_evidence_ar: مجموعتان مرتبتان مع تفسير شفهي أو بالإشارة.
+    success_criterion_ar: تصنيف صحيح حسب اللون وذكر الخاصية المشتركة أو بيانها بطريقة واضحة.
+    support_ar: البدء ببطاقتين متباينتين وتقديم مثال تدريبي واحد.
+    extension_ar: إعادة التصنيف وفق الشكل إن كانت الأشكال مدروسة، مع تفسير اختلاف المعيار.
+    safety_and_inclusion_ar: بطاقات كبيرة وآمنة؛ توفير علامات إضافية عند صعوبة تمييز الألوان.
+    provenance: pedagoai_original_example
+  - id: AL_G1_MATH_ADD
+    subject: mathematics
+    curriculum_id: TN_PRIMARY_G1_MATH
+    curriculum_unit_id: G1_MATH_ADDITION
+    official_objective_ar: إجراء عمليات جمع
+    objective_pdf_page: 58
+    objective_printed_page: 59
+    official_criterion_ar: صحة الحساب
+    criterion_printed_page: 63
+    bloom_level_id: BLOOM_APPLY
+    strategy_ids[2]: AL_PROBLEM_SOLVING,AL_THINK_PAIR_SHARE
+    session_objective_ar: أن يختار المتعلم الجمع ويحسب المجموع الصحيح دون احتفاظ ضمن الأعداد المدروسة.
+    duration_minutes: 10
+    materials_ar[3]: أقلام,بطاقات أعداد,سبورة
+    starting_prompt_ar: لدينا ثلاثة أقلام ثم أضفنا قلمين. كم أصبح لدينا؟
+    activity_steps[4]{minutes,action_ar}:
+      2,يمثل كل متعلم الكميتين ويفكر في حل.
+      3,يتبادل المتعلمان طرق الحساب ويتحققان من المجموع.
+      3,يعرض المعلم تمشيين ويثبت معنى الجمع والكتابة الجمعية إذا كانت مدروسة.
+      2,يحسب كل متعلم مجموع 4 و3 في وضعية مماثلة.
+    observable_evidence_ar: تمثيل الكميتين والمجموع مع تفسير مناسب.
+    success_criterion_ar: الحصول على 5 في وضعية التدريب و7 في التحقق الفردي.
+    support_ar: استعمال معدودات وتلميح إلى ضم المجموعتين ثم سحبه.
+    extension_ar: تأليف وضعية جمع دون احتفاظ ضمن المحتوى المدروس.
+    safety_and_inclusion_ar: لا تحدد النجاح بسرعة الإجابة؛ توفير أدوات محسوسة آمنة.
+    provenance: pedagoai_original_example
+  - id: AL_G1_SCI_MOVEMENT
+    subject: science
+    curriculum_id: TN_PRIMARY_G1_SCIENCE
+    curriculum_unit_id: G1_SCI_MOVEMENT
+    official_objective_ar: ربط العلاقة بين كيفية التنقل والأعضاء المستعملة في ذلك
+    objective_pdf_page: 75
+    objective_printed_page: 76
+    official_criterion_ar: تعليل إجابة
+    criterion_printed_page: 81
+    bloom_level_id: BLOOM_ANALYZE
+    strategy_ids[2]: AL_SORT_MATCH,AL_COOPERATIVE
+    session_objective_ar: أن يربط المتعلم الحيوان بالعضو المستعمل في نمط حركة مألوف ويقدم تعليلا.
+    duration_minutes: 10
+    materials_ar[3]: صور سمكة وطائر وأرنب,بطاقات زعانف وأجنحة وقوائم,بطاقات سباحة وطيران وقفز
+    starting_prompt_ar: ما الذي يساعد هذه الحيوانات على التنقل؟
+    activity_steps[4]{minutes,action_ar}:
+      2,يلاحظ المتعلم الصور ويصف الحركة.
+      4,ترتب المجموعات البطاقات لربط كل حيوان بعضوه ونمط تنقله مع تبادل الأدوار.
+      2,تشرح كل مجموعة إحدى العلاقات ويثبت المعلم المفهوم.
+      2,يربط المتعلم بصورة مستقلة حيوانا بعضو تنقله ونمط حركته.
+    observable_evidence_ar: ثلاث مجموعات صحيحة من البطاقات وتعليل لعلاقة.
+    success_criterion_ar: ربط صحيح للحيوان والعضو ونمط الحركة في التحقق الفردي مع تفسير مناسب.
+    support_ar: صور تبرز العضو المستعمل وأسئلة موجهة أثناء التدريب.
+    extension_ar: اقتراح حيوان آخر مألوف وتفسير حركة مناسبة.
+    safety_and_inclusion_ar: لا تفرض تقليد حركات الحيوانات بدنيا؛ تجنب صورا توحي بأن الحيوان له نمط واحد حصرا.
+    provenance: pedagoai_original_example
+  - id: AL_G1_SCI_FORCE
+    subject: science
+    curriculum_id: TN_PRIMARY_G1_SCIENCE
+    curriculum_unit_id: G1_SCI_FORCE
+    official_objective_ar: تعرف بعض القوى وتعيين ما كان منها دفعا أو جذبا
+    objective_pdf_page: 78
+    objective_printed_page: 79
+    official_criterion_ar: تحليل وضعية
+    criterion_printed_page: 81
+    bloom_level_id: BLOOM_UNDERSTAND
+    strategy_ids[2]: AL_INQUIRY,AL_MANIPULATION
+    session_objective_ar: أن يميز المتعلم بين الدفع والجذب من خلال أمثلة محسوسة آمنة.
+    duration_minutes: 10
+    materials_ar[3]: علبة خفيفة من الورق المقوى,شريط ورقي مثبت بإحكام,طاولة ثابتة
+    starting_prompt_ar: كيف نحرك هذه العلبة بعيدا عنا؟ وكيف نقربها؟
+    activity_steps[4]{minutes,action_ar}:
+      2,يقدم المتعلم توقعا بشأن طريقة تحريك العلبة.
+      3,يدفع العلبة برفق ثم يجذبها على الطاولة تحت إشراف المعلم.
+      3,يقارن الفعلين ويصفهما ثم يثبت المعلم الفرق بينهما.
+      2,يصنف كل متعلم فعلين مصورين جديدين إلى دفع وجذب.
+    observable_evidence_ar: تحديد فعل الدفع وفعل الجذب في مثالين واضحين.
+    success_criterion_ar: تصنيف المثالين تصنيفا صحيحا بعد التجربة.
+    support_ar: نمذجة حركة واحدة أثناء التدريب مع وصفها ثم إعادة المحاولة.
+    extension_ar: اقتراح مثال يومي آمن للدفع وآخر للجذب.
+    safety_and_inclusion_ar: علبة خفيفة على سطح ثابت؛ لا شد لأجسام ثقيلة ولا أربطة طويلة أو حول الجسم.
+    provenance: pedagoai_original_example
+  - id: AL_G1_AR_ORAL
+    subject: arabic
+    curriculum_id: TN_PRIMARY_G1_ARABIC
+    curriculum_unit_id: G1_AR_ORAL_PRODUCTION
+    official_objective_ar: ينادي لطلب القيام بعمل
+    objective_pdf_page: 36
+    objective_printed_page: 37
+    official_criterion_ar: الملاءمة
+    criterion_printed_page: 46
+    bloom_level_id: BLOOM_APPLY
+    strategy_ids[1]: AL_ROLE_PLAY
+    session_objective_ar: أن يطلب المتعلم من زميله القيام بعمل بسيط باستعمال نداء ملائم للمقام.
+    duration_minutes: 8
+    materials_ar[2]: بطاقات أسماء أو أدوار,أشياء صفية مألوفة
+    starting_prompt_ar: تحتاج إلى قلم من زميلك؛ كيف تناديه وتطلب منه أن يعطيك القلم؟
+    activity_steps[4]{minutes,action_ar}:
+      2,يعرض المعلم موقفا ونموذجا مختلفا من الرصيد المدروس.
+      3,يتبادل المتعلمون الأدوار ويطلب كل منهم عملا بسيطا.
+      1,يقدم المعلم تغذية راجعة حول ملاءمة العبارة.
+      2,ينجز كل متعلم موقفا جديدا شفهيا مع زميل.
+    observable_evidence_ar: عبارة نداء وطلب عمل ملائم للسياق.
+    success_criterion_ar: ينتج المتعلم نداء وطلبا مفهومين ومناسبين للموقف عند التحقق.
+    support_ar: بطاقة عبارة مساعدة في التدريب ثم سحبها.
+    extension_ar: تغيير المخاطب أو المطلوب مع الحفاظ على صيغة ملائمة.
+    safety_and_inclusion_ar: لا يفرض التمثيل أمام كامل القسم؛ تقبل المشاركة في ثنائي.
+    provenance: pedagoai_original_example
+  - id: AL_G1_AR_READING
+    subject: arabic
+    curriculum_id: TN_PRIMARY_G1_ARABIC
+    curriculum_unit_id: G1_AR_READING_GLOBAL
+    official_objective_ar: يعبر عن فهمه لمضمون جملة / نص
+    objective_pdf_page: 41
+    objective_printed_page: 42
+    official_criterion_ar: معالجة النص
+    criterion_printed_page: 47
+    bloom_level_id: BLOOM_UNDERSTAND
+    strategy_ids[2]: AL_PICTURE_SEQUENCE,AL_THINK_PAIR_SHARE
+    session_objective_ar: أن يطابق المتعلم جملا قصيرة من الرصيد المقروء بالصور الموافقة لمعناها ويشرح اختيارا.
+    duration_minutes: 10
+    materials_ar[2]: ثلاث صور واضحة,ثلاث بطاقات جمل من الرصيد المدروس
+    starting_prompt_ar: أي صورة تعبر عن معنى كل جملة؟ كيف عرفت؟
+    activity_steps[4]{minutes,action_ar}:
+      2,يلاحظ المتعلم الصور ويقرأ الجمل حسب مكتسباته.
+      3,يختار الصورة المناسبة لكل جملة ويقارن مع زميل.
+      3,يعلل أحد اختياراته ويناقش القسم سبب المطابقة.
+      2,يطابق المتعلم بصورة مستقلة جملة أخرى مدروسة بصورة مناسبة.
+    observable_evidence_ar: مطابقة ملائمة وتفسير للمعنى بدلا من تخمين شكلي.
+    success_criterion_ar: مطابقة جملتين من ثلاث في التدريب ومطابقة الجملة الجديدة في التحقق الفردي.
+    support_ar: خط واضح وكلمات مألوفة ودعم فك الرموز أثناء التدريب دون قراءة الجملة المقيسة نيابة عن المتعلم.
+    extension_ar: اقتراح جملة جديدة لصورة أخرى من الرصيد المدروس.
+    safety_and_inclusion_ar: توفير صور غير نمطية وواضحة، ووقت مناسب دون منافسة في السرعة.
+    provenance: pedagoai_original_example
+agent_rules[11]{id,rule_fr,rule_ar}:
+  AL_RULE_01,"Commencer par un objectif officiel, une opération cognitive et une preuve attendue, avant de choisir le dispositif.",البدء بهدف رسمي وعملية معرفية وشاهد منتظر قبل اختيار طريقة النشاط.
+  AL_RULE_02,"Favoriser une action intellectuelle visible; une classe bruyante, mobile ou en jeu n'est pas nécessairement en train d'apprendre.",استهداف التفكير والفهم؛ لا تعد الحركة أو الضوضاء أو اللعب وحدها دليلا على التعلم.
+  AL_RULE_03,"Combiner activités actives, explications explicites et guidage en fonction des acquis; ne pas imposer la découverte autonome.",الجمع بين النشاط والتوضيح الصريح والتوجيه حسب المكتسبات وعدم فرض الاكتشاف دون مساعدة.
+  AL_RULE_04,"Fournir une consigne simple, une durée, les ressources nécessaires et une organisation réalisable.",تحديد تعليمة بسيطة ومدة ووسائل وتنظيم قابل للتنفيذ.
+  AL_RULE_05,Privilégier des tâches courtes et adaptées à l'âge et à la progression réelle; les durées sont indicatives.,اختيار مهام قصيرة ملائمة للسن والتقدم الفعلي واعتبار المدد تقديرية.
+  AL_RULE_06,"Assurer un rôle cognitif à chaque élève; après une tâche collective, recueillir une trace individuelle.",ضمان دور معرفي لكل متعلم وجمع شاهد فردي بعد العمل الجماعي.
+  AL_RULE_07,"Utiliser des illustrations, schémas ou objets qui clarifient le concept sans révéler la réponse lors de l'évaluation.",اختيار صور ورسوم أو أشياء توضح المفهوم دون كشف الإجابة في التقويم.
+  AL_RULE_08,"Prévoir soutien et approfondissement en cohérence avec les stratégies de différenciation, sans groupes fixes.",اقتراح دعم وتعميق متسقين مع البيداغوجيا الفارقية دون مجموعات ثابتة.
+  AL_RULE_09,Utiliser une évaluation formative brève et prévoir une suite après observation; ne pas inventer de résultats d'élèves.,إدماج تقويم تكويني مختصر وتحديد المتابعة بعد الملاحظة دون اختلاق النتائج.
+  AL_RULE_10,"Prévenir les risques matériels, respecter la dignité et rendre la participation accessible; ne pas noter la personnalité ni la vitesse sauf objectif explicite.",تجنب المخاطر واحترام كرامة الطفل وإتاحة المشاركة وعدم تقييم الشخصية أو السرعة إلا لهدف صريح.
+  AL_RULE_11,"Clore l'activité par une structuration correcte du savoir. Adapter le nombre de stratégies à la durée, sans multiplier les dispositifs.",ختم النشاط بهيكلة المعرفة الصحيحة وتكييف عدد الاستراتيجيات مع الزمن دون تكثيرها.
+graph_relations[7]{from,type,to}:
+  Activity,USES_STRATEGY,ActiveLearningStrategy
+  Activity,SUPPORTS,LearningObjective
+  Activity,USES_RESOURCE,LearningResource
+  Activity,HAS_PHASE,LearningPhase
+  Activity,HAS_EXPECTED_EVIDENCE,ObservableEvidence
+  AssessmentCriterion,MEASURES,LearningObjective
+  ActivityVariant,VARIANT_OF,Activity
+output_contract:
+  activity_fields[14]: id,curriculum_unit_id,session_objective,bloom_level_id,strategy_ids,duration_minutes,materials,starting_prompt,steps,observable_evidence,success_criterion,support,extension,safety_and_inclusion
+  note_fr: "Contrat proposé pour la génération de scénarios; les durées concernent une activité, pas une séance complète."
+provenance_note_fr: "Les principes généraux sont adaptés des références pédagogiques. Exemples, stratégies détaillées, durées, critères illustratifs, règles et relations GraphRAG sont des propositions PedagoAI; les objectifs et critères signalés officiels sont repris des programmes extraits. Validation par l'enseignant requise."
+paths_note_fr: Chemins .toon supposés après conversion par l'utilisateur; identifiants contrôlés contre les anciens fichiers JSON disponibles.

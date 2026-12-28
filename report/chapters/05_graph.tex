@@ -1,0 +1,17 @@
+\page\section{Knowledge graphs and bounded graph-augmented RAG}
+\fig{knowledge_graph}{Representative schema relations and source-seeded retrieval. Entity types and relation names come from the graph builder; this is not a sampled factual subgraph.}{fig:kg}{The graph makes source-supported prerequisites, competencies and conceptual links available alongside passages. Stored edge direction retains meaning, while neighborhood discovery follows incoming or outgoing edges. Subject and grade constraints bound admissible nodes.}
+\textbf{Foundation and implementation.} A typed property graph can be written as
+\begin{equation}\label{eq:graph}
+G=(V,E,\tau_V,\tau_E,\pi),\qquad E\subseteq V\times\mathcal R\times V,
+\end{equation}
+where $V$ contains entities, $\mathcal R$ relation types, $\tau_V$ and $\tau_E$ type assignments, and $\pi$ provenance attached to nodes and edges. SQLite tables store node/edge JSON payloads and a chunk-to-node mapping. The builder reads semantic chunks rather than asking an LLM to discover relations. Unresolved declared endpoints are skipped; declared \texttt{graph\_relations} are marked proposed.
+
+Given seed set $S$ mapped from retrieved chunks, the query uses queue-based breadth-first expansion over the undirected adjacency induced by the stored directed edges:
+\begin{equation}\label{eq:traversal}
+V_h\subseteq\{v:\min_{s\in S}\operatorname{dist}_{G_u}(s,v)\leq h\},\quad
+|V_h|\leq20,\quad |E_h|\leq24,\quad h=1.
+\end{equation}
+$G_u$ is the adjacency used for discovery; $E_h$ keeps only edges whose endpoints survive selection. Scope filters and limits make the result a subset, not necessarily the complete one-hop neighborhood. Up to three provenance records per returned entity or relation are retained. This is traversal, not a learned graph embedding or a graph neural network.
+
+\textbf{Choice, advantages and limits.} SQLite reuses local deployment and supports inspectable provenance with bounded context growth. Ordering and caps can omit useful neighbors; no learned graph ranking or measured graph benefit exists. The term GraphRAG here means graph-enriched local retrieval. Community detection, community summaries and global query summarization from Edge et al.~\cite{graphrag} are not implemented.
+\src{backend/rag/knowledge_graph.py; backend/rag/retrieval.py; config/mvp.toon}

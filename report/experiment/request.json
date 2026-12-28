@@ -1,0 +1,19 @@
+{
+  "subject": "mathematics",
+  "grade": 1,
+  "topic": "الجمع دون احتفاظ",
+  "duration_minutes": 35,
+  "language": "ar",
+  "class_profile": "heterogeneous; beginners who can count small quantities",
+  "resources": [
+    "board",
+    "counters",
+    "paper"
+  ],
+  "instructions": "استخدم أمثلة بسيطة ضمن الأعداد إلى 9، ووضّح الجمع بعدّ مجموعتين. أنشئ درسا موجزا وتمرينين مع الإجابات، دون معلومات شخصية.",
+  "visual_preferences": {
+    "mermaid": true,
+    "required": true,
+    "max_visuals": 1
+  }
+}

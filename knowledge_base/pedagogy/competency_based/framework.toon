@@ -1,0 +1,147 @@
+schema_version: 1.0.0
+id: PEDAGOGY_COMPETENCY_BASED
+title_fr: Approche par compétences (APC) — première année primaire
+title_ar: المقاربة بالكفايات — السنة الأولى ابتدائي
+scope:
+  country: TN
+  education_level: primary
+  grade: 1
+  subjects[3]: mathematics,science,arabic
+  language: ar
+definition_fr: "Développer la capacité de l'élève à combiner ses acquis et des ressources adaptées pour agir dans une situation qui a du sens, puis apprécier sa démarche et son résultat à l'aide de critères."
+definition_ar: تنمية قدرة المتعلم على توظيف مكتسباته وموارده الملائمة لحل وضعية ذات دلالة وإنجاز مهمة، ثم تقييم تمشيه ونتيجته وفق معايير واضحة.
+sources[3]:
+  - id: TN_OFFICIAL_DEGREE_1
+    type: user_provided_official_curriculum
+    title: البرامج الرسمية للدرجة الأولى من التعليم الأساسي
+    document: official_program_degree_1.pdf
+    note_fr: "Source des compétences, objectifs et critères officiels. Les références de pages sont celles du PDF fourni; aucune actualisation réglementaire n'a été vérifiée."
+  - id: IFADEM_APC
+    type: general_pedagogical_reference
+    title: "IFADEM — Nouveau programme de l'enseignement primaire, livret 4"
+    url: "https://www.ifadem.org/storage/drupal/ressources/rdc-kinshasa-livret_4-nouveau-programme-enseignement-primaire.pdf#page=13"
+    note_fr: "Référence générale sur les situations et la mobilisation des acquis, non programme tunisien."
+  - id: BLOOM_FRAMEWORK
+    type: local_reference
+    title: Taxonomie révisée de Bloom
+    path: pedagogy/bloom_taxonomy/taxonomy.toon
+    note_fr: Lien prévu vers le référentiel TOON converti par l'utilisateur.
+curriculum_refs[3]{subject,curriculum_id,path}:
+  mathematics,TN_PRIMARY_G1_MATH,tunisia/primary/grade_1/mathematics/curriculum.toon
+  science,TN_PRIMARY_G1_SCIENCE,tunisia/primary/grade_1/science/curriculum.toon
+  arabic,TN_PRIMARY_G1_ARABIC,tunisia/primary/grade_1/arabic/curriculum.toon
+concepts[10]{id,label_fr,label_ar,definition_ar}:
+  APC_DOMAIN_COMPETENCY,Compétence de domaine,كفاية المجال,كفاية واسعة تؤطر مجموعة من التعلمات داخل مجال.
+  APC_TERMINAL_COMPETENCY,Compétence terminale,الكفاية النهائية,أداء مركب يراد تنميته في نهاية مرحلة أو مجال تعلم وفق البرنامج.
+  APC_COMPONENT,Composante de compétence,مكون الكفاية,جانب من جوانب الكفاية يوجه اختيار التعلمات.
+  APC_SPECIFIC_OBJECTIVE,Objectif spécifique,الهدف المميز,هدف وارد في البرنامج يرتبط بمحتوى أو تعلم محدد.
+  APC_SESSION_OBJECTIVE,Objectif de séance,هدف الحصة,أداء قابل للملاحظة يحدد ما ينتظر من المتعلم في نهاية الحصة، ويستند إلى الهدف الرسمي.
+  APC_RESOURCE,Ressource,المورد,معرفة أو مهارة أو موقف أو وسيلة يستعملها المتعلم لإنجاز مهمة.
+  APC_PROBLEM_SITUATION,Situation-problème,الوضعية المشكل,مهمة ذات معنى تتطلب اختيار مكتسبات أو بنائها وتوظيفها لتحقيق غاية.
+  APC_CRITERION,Critère d'évaluation,معيار التقييم,البعد الذي يحكم من خلاله على جودة الإنجاز.
+  APC_INDICATOR,Indicateur observable,مؤشر التقييم,علامة ملموسة تسمح بملاحظة تحقق المعيار في مهمة محددة.
+  APC_REMEDIATION,Remédiation,العلاج والدعم,نشاط يستهدف الصعوبة الملاحظة ويتيح محاولة جديدة بعد دعم مناسب.
+learning_cycle[6]{order,id,label_fr,label_ar,teacher_action_ar,learner_action_ar}:
+  1,DIAGNOSIS,Diagnostic,التشخيص,يتحقق من المكتسبات السابقة ويحدد الصعوبات المحتملة.,ينجز مهمة قصيرة أو يجيب شفهيا.
+  2,EXPLORATION,Exploration,الاستكشاف,يعرض وضعية دالة ويبين المطلوب دون إعطاء الحل.,يلاحظ ويقترح فرضيات أو يجرب حلا.
+  3,SYSTEMATIC_LEARNING,Apprentissage structuré,التعلم المنهجي,يوجه البحث ويقدم سندات ويثبت المكتسب الجديد.,يناول ويجرب ويشرح ويتمرن.
+  4,INTEGRATION,Intégration,الإدماج,يعرض وضعية مناسبة تقتضي توظيف المكتسبات.,يختار الموارد ويستعملها لحل المهمة.
+  5,ASSESSMENT,Évaluation formative,التقييم التكويني,يلاحظ الإنجاز وفق معايير ومؤشرات ويقدم تغذية راجعة.,ينجز المهمة ويشرح تمشيه ويراجع عمله.
+  6,REMEDIATION_TRANSFER,Remédiation ou transfert,العلاج أو التوظيف,يقدم دعما موجها أو مهمة جديدة مماثلة.,يعيد المحاولة أو يوظف مكتسبه في سياق آخر.
+assessment_scale:
+  note_fr: "Échelle interne indicative, non barème officiel; appréciation par critère, sans note globale automatique."
+  levels[4]{id,label_fr,label_ar,description_ar}:
+    NOT_OBSERVED,Non observé,لم يلاحظ,لا تتوافر آثار كافية للحكم على الإنجاز.
+    NEEDS_SUPPORT,À renforcer,يحتاج إلى دعم,الإنجاز غير مكتمل أو يتطلب مساعدة متكررة.
+    DEVELOPING,En cours d'acquisition,في طور الاكتساب,ينجز جزءا من المهمة أو ينجح مع دعم محدود.
+    ACQUIRED,Acquis dans cette tâche,مكتسب في هذه المهمة,ينجز المهمة وفق معيارها دون مساعدة مؤثرة؛ يلزم التحقق في وضعيات أخرى قبل تعميم الحكم.
+examples[3]:
+  - id: APC_G1_MATH_ADDITION
+    subject: mathematics
+    curriculum_id: TN_PRIMARY_G1_MATH
+    curriculum_unit_id: G1_MATH_ADDITION
+    official_competency_component_ar: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد
+    official_objectives[1]{description_ar,pdf_page,printed_page}:
+      إجراء عمليات جمع,58,59
+    proposed_session_competency_ar: يوظف الجمع دون احتفاظ في حل وضعية ذات دلالة.
+    prerequisites_ar: العد ضمن الأعداد المدروسة وتمثيل كميات صغيرة؛ معنى الجمع عند تقديم وضعية إدماج.
+    session_objective_ar: أن يختار المتعلم الجمع ويحسب مجموع 3 أقلام وقلمين بصورة صحيحة ويبين معنى النتيجة.
+    bloom_level_id: BLOOM_APPLY
+    problem_situation_ar: في القسم 3 أقلام حمراء وقلمان أزرقان. نريد معرفة عدد الأقلام كلها.
+    learner_task_ar: يمثل الكميتين بالمعدودات أو بخطوط ثم يحسب المجموع ويذكر عدد الأقلام.
+    resources_ar[3]: أقلام,معدودات,سبورة أو بطاقات أعداد
+    assessment_criteria[2]{official_criterion_ar,proposed_indicator_ar,proposed_evidence_ar}:
+      التأويل الملائم,اختيار الجمع للإجابة عن سؤال المجموع.,يجمع المجموعتين ويفسر أنه يبحث عن عدد الأقلام كلها.
+      صحة الحساب,الحصول على المجموع 5.,تمثيل 3 + 2 أو عد صحيح مع النتيجة 5.
+    assessment_pdf_page: 62
+    assessment_printed_page: 63
+    remediation_ar: إذا أخطأ في اختيار العملية يعاد تجسيم الجمع على مجموعتين صغيرتين. إذا أخطأ في العد يستعمل معدودات ثم يعيد المحاولة مستقلا.
+    transfer_task_ar: في علبة 4 كرات و3 كرات أخرى؛ يحدد العدد الجملي من دون احتفاظ.
+    provenance: pedagoai_original_example
+  - id: APC_G1_SCI_MOVEMENT
+    subject: science
+    curriculum_id: TN_PRIMARY_G1_SCIENCE
+    curriculum_unit_id: G1_SCI_MOVEMENT
+    official_competency_component_ar: حل وضعيات مشكل دالة بإنجاز بحوث ومشاريع متصلة بالوظائف الحيوية للكائنات الحية في علاقتها بالمحيط
+    official_objectives[2]{description_ar,pdf_page,printed_page}:
+      تصنيف الحيوانات حسب أنماط تنقلها,75,76
+      ربط العلاقة بين كيفية التنقل والأعضاء المستعملة في ذلك,75,76
+    proposed_session_competency_ar: يربط بعض أنماط تنقل الحيوان بالأعضاء التي يستعملها في تنقله.
+    prerequisites_ar: معرفة صور حيوانات مألوفة والتعبير الشفهي البسيط.
+    session_objective_ar: أن يربط المتعلم السمكة بالزعانف والسباحة والطائر بالأجنحة والطيران مع تعليل مناسب.
+    bloom_level_id: BLOOM_ANALYZE
+    problem_situation_ar: يريد القسم ترتيب صور حيوانات ضمن بطاقة مصورة تظهر طريقة تنقلها والعضو المستعمل.
+    learner_task_ar: يقارن صور سمكة وطائر ثم يربط الحيوان بالعضو ونمط التنقل ويشرح اختياره.
+    resources_ar[3]: صور سمكة وطائر,بطاقات الأعضاء,بطاقات أنماط التنقل
+    assessment_criteria[2]{official_criterion_ar,proposed_indicator_ar,proposed_evidence_ar}:
+      تحليل وضعية,تحديد الحيوان والعضو وربطهما بنمط الحركة.,علاقتان مصورتان صحيحتان.
+      تعليل إجابة,تفسير علاقة عضو الحركة بالتنقل.,يعطي تعليلا شفهيا مناسبا لإحدى العلاقتين.
+    assessment_pdf_page: 80
+    assessment_printed_page: 81
+    remediation_ar: يعرض المعلم صورا تبرز العضو المستعمل ويعيد الربط بمرافقة محدودة ثم يطلب الربط من جديد.
+    transfer_task_ar: يربط حيوانا ثالثا مألوفا مثل الأرنب بقوائمه والقفز.
+    provenance: pedagoai_original_example
+  - id: APC_G1_AR_READING
+    subject: arabic
+    curriculum_id: TN_PRIMARY_G1_ARABIC
+    curriculum_unit_id: G1_AR_READING_GLOBAL
+    official_competency_component_ar: يقرأ نصا سرديا يحصل له من خلال بنيته الكلية معنى إجمالي
+    official_objectives[1]{description_ar,pdf_page,printed_page}:
+      يعبر عن فهمه لمضمون جملة / نص,41,42
+    proposed_session_competency_ar: يبني معنى جملا قصيرة مدروسة ويوظف فهمه لاختيار سند بصري مناسب.
+    prerequisites_ar: معرفة الكلمات والمقاطع المكونة للجمل وصور مألوفة.
+    session_objective_ar: أن يطابق المتعلم جملتين على الأقل من ثلاث بالصور المناسبة ويبين معنى جملة شفهيا.
+    bloom_level_id: BLOOM_UNDERSTAND
+    problem_situation_ar: ثلاث صور في ركن القراءة وثلاث جمل مأخوذة من الرصيد اللغوي المدروس غير مرتبة.
+    learner_task_ar: يقرأ الجمل حسب مستوى تعلمه ويختار الصورة المناسبة لكل جملة ثم يعبر عن معنى إحداها.
+    resources_ar[2]: صور واضحة,بطاقات جمل من الرصيد المدروس
+    assessment_criteria[1]{official_criterion_ar,proposed_indicator_ar,proposed_evidence_ar}:
+      معالجة النص,مطابقة الجمل بالصور وفق معناها لا وفق التشابه الشكلي فقط.,مطابقتان صحيحتان من ثلاث مع شرح شفهي مناسب لإحداهما.
+    assessment_pdf_page: 46
+    assessment_printed_page: 47
+    remediation_ar: يحدد المعلم موضع الصعوبة في فك الرموز أو فهم المعنى ثم يقدم دعما ملائما دون أن يقدم الصورة الصحيحة مباشرة.
+    transfer_task_ar: يعرض جملة أخرى من الرصيد المدروس ويطلب اختيار صورتها المناسبة.
+    provenance: pedagoai_original_example
+agent_rules[10]{id,rule_fr,rule_ar}:
+  APC_RULE_01,"Partir du programme de la matière et de l'année, conserver les formulations officielles et leur source.",الانطلاق من برنامج المادة والسنة والمحافظة على الصياغات الرسمية ومصادرها.
+  APC_RULE_02,Distinguer la compétence large de l'objectif observable de séance et du critère qui permet de l'apprécier.,التمييز بين الكفاية العامة وهدف الحصة القابل للملاحظة ومعيار التقييم.
+  APC_RULE_03,"Proposer une situation familière qui exige une action de l'élève, pas seulement une restitution de contenu.",اقتراح وضعية مألوفة تستوجب نشاط المتعلم وتوظيف مكتسباته لا مجرد استرجاع المحتوى.
+  APC_RULE_04,"Identifier les prérequis et adapter la situation aux acquis réellement travaillés, notamment dans l'année scolaire.",ضبط المكتسبات السابقة وتكييف الوضعية حسب تقدم التعلم الفعلي خلال السنة.
+  APC_RULE_05,"Relier objectif, activité, production attendue, critère et indicateur. Utiliser Bloom pour préciser le processus cognitif.",ربط الهدف والنشاط والإنتاج المنتظر والمعيار والمؤشر وتحديد العملية المعرفية بتصنيف بلوم.
+  APC_RULE_06,Choisir un ou deux critères pertinents pour une activité courte; ne pas exiger tous les critères du programme à chaque séance.,اختيار معيار أو معيارين ملائمين للنشاط القصير وعدم فرض جميع معايير البرنامج في كل حصة.
+  APC_RULE_07,"Différencier le support, la consigne et l'étayage; préserver le plus possible la compétence commune.",تنويع السند والتعليمة والدعم مع المحافظة قدر الإمكان على الكفاية المشتركة.
+  APC_RULE_08,"À partir d'une erreur observée, proposer une remédiation ciblée suivie d'une nouvelle observation.",بناء العلاج على صعوبة ملاحظة ثم إتاحة فرصة جديدة للتحقق.
+  APC_RULE_09,Ne pas confondre une réussite ponctuelle et la maîtrise durable d'une compétence; rechercher plusieurs manifestations et un transfert.,عدم اعتبار النجاح في مهمة واحدة دليلا كافيا على اكتساب الكفاية بصورة دائمة؛ يراعى تكرار الإنجاز والتوظيف.
+  APC_RULE_10,"Présenter les seuils, situations, indicateurs et durées générés comme des propositions ajustables, jamais comme une norme officielle.",تقديم الوضعيات والمؤشرات والعتبات والمدد المقترحة على أنها قابلة للتعديل وليست معايير رسمية.
+graph_relations[9]{from,type,to}:
+  DomainCompetency,HAS_TERMINAL_COMPETENCY,TerminalCompetency
+  TerminalCompetency,HAS_COMPONENT,CompetencyComponent
+  CompetencyComponent,HAS_OFFICIAL_OBJECTIVE,OfficialObjective
+  LearningObjective,ALIGNS_WITH,OfficialObjective
+  LearningObjective,TARGETS_COGNITIVE_LEVEL,BloomLevel
+  Activity,SUPPORTS,LearningObjective
+  AssessmentCriterion,MEASURES,LearningObjective
+  AssessmentCriterion,HAS_INDICATOR,ObservableIndicator
+  RemediationActivity,ADDRESSES,ObservedDifficulty
+provenance_note_fr: "Cadre de travail adapté au prototype, inspiré de l'APC et du document officiel fourni. Les identifiants, règles, échelle interne, exemples, seuils, indicateurs et relations GraphRAG sont des propositions PedagoAI. Les objectifs et critères marqués officiels sont repris des fichiers curriculum existants; les exemples ne remplacent pas le jugement de l'enseignant."
+paths_note_fr: Chemins .toon supposés après conversion par l'utilisateur; mêmes identifiants de référence que les anciens fichiers JSON.

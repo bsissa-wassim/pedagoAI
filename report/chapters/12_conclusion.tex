@@ -1,0 +1,22 @@
+\page\section{Limitations, proposed improvements and conclusion}
+\subsection{Implemented scope and open questions}
+The MVP is local and narrow in curriculum, languages and deployment. Applicability rules and bilingual aliases are hand-curated. Semantic neighbors can be irrelevant; lexical anchors can reject good paraphrases. Metadata may be incomplete, and local transcription quality has not received an independent audit. Graph bounds and compact prompts can remove useful evidence.
+
+The generated structure provides partial protection against unsupported references, but does not verify full claim-to-source entailment, age appropriateness or classroom feasibility. Supported addition keys are computed; other subject knowledge and qualitative answers require review. Model and browser availability remain operational dependencies. The browser renderer's local sandbox setting and absence of multi-user authentication require attention for deployment beyond the current environment.
+\begin{table}[H]\centering\small
+\caption{Implemented baseline versus proposed research and engineering work. No future item is reported as an existing capability.}\label{tab:future}
+\begin{tabularx}{\linewidth}{@{}p{29mm}YY@{}}\toprule
+Area & Implemented baseline & Proposed improvement / evidence needed\\\midrule
+Retrieval & BM25 + E5 + RRF; scope/anchor gates & Label a query set; compare lexical, vector and fused retrieval.\\
+Graph context & One-hop provenance neighborhood & Ablate graph context; study relation quality and useful coverage.\\
+Semantic checks & Similarity, anchors, IDs, exact rules & Evaluate claim-to-source support against human annotations.\\
+Pedagogy & Prompted strategies and aligned identifiers & Teacher rubric with independent judgments and disagreement reporting.\\
+Orchestration & Typed state, bounded retry, memory checkpoints & Durable checkpoints and tested HTTP approval/resume.\\
+Reproducibility & Preserved request, outputs and usage & Record model digest, hardware/runtime and repeated trials.\\
+Deployment & Local processes and filesystem stores & Harden renderer isolation and add multi-user access controls.\\\bottomrule
+\end{tabularx}
+\end{table}
+\subsection{Conclusion}
+PedagoAI is an academic AI engineering prototype built around the controlled transformation of documentary evidence into a lesson draft. Its architecture combines hybrid multilingual retrieval, source-seeded graph context, four local structured generation roles, explicit workflow state and deterministic cross-output validation. The project demonstrates an inspectable integration of AI methods with pedagogical data contracts.
+
+The preserved run verifies one path from request to reviewable lesson and rendered media. General retrieval quality, graph utility, semantic faithfulness and educational value remain research questions. The next substantiated contribution should come from curated evidence, comparative evaluation and teacher review of actual outputs.

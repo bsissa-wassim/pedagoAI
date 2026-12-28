@@ -1,0 +1,3191 @@
+{
+  "id": "web_6acd2e0ba9c04afe84d8b1612b318b52",
+  "status": "Completed",
+  "started_at": 1798324158.1484022,
+  "finished_at": 1798324367.899332,
+  "agents": {
+    "knowledge_agent": {
+      "status": "Completed",
+      "seconds": 7.886438200017437,
+      "running_since": null,
+      "attempts": 1,
+      "model": "Local checks / retrieval",
+      "provider": "deterministic",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost": 0,
+      "tool_calls": 4,
+      "gpu_bytes": null,
+      "error": null
+    },
+    "pedagogy_agent": {
+      "status": "Completed",
+      "seconds": 64.8934239000082,
+      "running_since": null,
+      "attempts": 1,
+      "model": "qwen-security:latest",
+      "provider": "ollama",
+      "prompt_tokens": 1109,
+      "completion_tokens": 1452,
+      "cost": 0,
+      "tool_calls": 0,
+      "gpu_bytes": 5484597739,
+      "error": null
+    },
+    "content_agent": {
+      "status": "Completed",
+      "seconds": 68.45479150000028,
+      "running_since": null,
+      "attempts": 1,
+      "model": "qwen-security:latest",
+      "provider": "ollama",
+      "prompt_tokens": 2659,
+      "completion_tokens": 2320,
+      "cost": 0,
+      "tool_calls": 0,
+      "gpu_bytes": 5484597739,
+      "error": null
+    },
+    "visual_agent": {
+      "status": "Completed",
+      "seconds": 67.57706849998794,
+      "running_since": null,
+      "attempts": 1,
+      "model": "qwen-security:latest",
+      "provider": "ollama",
+      "prompt_tokens": 2238,
+      "completion_tokens": 85,
+      "cost": 0,
+      "tool_calls": 1,
+      "gpu_bytes": 5484597739,
+      "error": null
+    },
+    "assessment_agent": {
+      "status": "Completed",
+      "seconds": 56.325734300073236,
+      "running_since": null,
+      "attempts": 1,
+      "model": "qwen-security:latest",
+      "provider": "ollama",
+      "prompt_tokens": 2260,
+      "completion_tokens": 1918,
+      "cost": 0,
+      "tool_calls": 0,
+      "gpu_bytes": 5484597739,
+      "error": null
+    },
+    "validation_agent": {
+      "status": "Completed",
+      "seconds": 0.008115499978885055,
+      "running_since": null,
+      "attempts": 1,
+      "model": "Local checks / retrieval",
+      "provider": "deterministic",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost": 0,
+      "tool_calls": 0,
+      "gpu_bytes": null,
+      "error": null
+    }
+  },
+  "tools": [
+    {
+      "id": "01a2b479-0529-768b-bcf2-a31503fa3743",
+      "name": "load_curriculum",
+      "agent": "knowledge_agent",
+      "status": "Completed"
+    },
+    {
+      "id": "01a2b479-055a-774a-a495-5a79f54373ed",
+      "name": "retrieve_curriculum",
+      "agent": "knowledge_agent",
+      "status": "Completed"
+    },
+    {
+      "id": "01a2b479-1fb2-7094-9e9c-4c8a1a09da5a",
+      "name": "retrieve_pedagogy",
+      "agent": "knowledge_agent",
+      "status": "Completed"
+    },
+    {
+      "id": "01a2b479-20e3-771e-b2e6-ed037e0d099e",
+      "name": "query_knowledge_graph",
+      "agent": "knowledge_agent",
+      "status": "Completed"
+    },
+    {
+      "id": "01a2b47c-1930-72b8-b6d9-dba6b49dda16",
+      "name": "render_concept_graph",
+      "agent": "visual_agent",
+      "status": "Completed"
+    }
+  ],
+  "mcp_calls": [
+    {
+      "id": "b001ae8507a845b3b733d5f81a7966c9",
+      "name": "render",
+      "status": "Completed",
+      "seconds": 6.312,
+      "error": null
+    }
+  ],
+  "error": null,
+  "lesson": {
+    "request": {
+      "subject": "mathematics",
+      "grade": 1,
+      "topic": "الجمع دون احتفاظ",
+      "duration_minutes": 35,
+      "language": "ar",
+      "class_profile": "heterogeneous; beginners who can count small quantities",
+      "resources": [
+        "board",
+        "counters",
+        "paper"
+      ],
+      "instructions": "استخدم أمثلة بسيطة ضمن الأعداد إلى 9، ووضّح الجمع بعدّ مجموعتين. أنشئ درسا موجزا وتمرينين مع الإجابات، دون معلومات شخصية.",
+      "visual_preferences": {
+        "mermaid": true,
+        "required": true,
+        "max_visuals": 1
+      }
+    },
+    "knowledge": {
+      "status": "success",
+      "curriculum_id": "TN_PRIMARY_G1_MATH",
+      "matched_units": [
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "content": "clarifications[3]{description,source{document,pdf_page,printed_page}}:\n  تقدم الأعداد من 0 إلى 9 كخاصية مشتركة بين عدة مجموعات متقابلة ودون أي ترتيب ودون استنتاج عدد من آخر.,official_program_degree_1.pdf,57,58\n  يرتكز التجميع المنتظم على اختيار مجموعات تسمح باستعمال منزلتين فقط عند الترقيم.,official_program_degree_1.pdf,57,58\n  يتم تفكيك الأعداد ذات رقمين وفقا للصيغة القانونية، أو بتفكيك الآحاد، أو العشرات، أو الآحاد والعشرات معا.,official_program_degree_1.pdf,57,58\ncompetency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد\nid: G1_MATH_NUMBERS\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 57\n  printed_page: 58\nsource_pages[1]: 57\ntitle: الأعداد والترقيم",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "country": "TN",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "source_type": "official_curriculum",
+            "title": "الأعداد والترقيم",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_type": "unit",
+            "printed_page": 58,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "unit_id": "G1_MATH_NUMBERS",
+            "subject": "mathematics",
+            "grade": 1,
+            "language": "ar",
+            "pdf_page": 57
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "pdf_page": 57,
+            "printed_page": 58
+          },
+          "printed_page": 58,
+          "relevance_note": null
+        }
+      ],
+      "official_objectives": [
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "content": "contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ\ndescription: إجراء عمليات جمع\nlearning_stage: learning\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 58\n  printed_page: 59",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "source_type": "official_curriculum",
+            "title": "إجراء عمليات جمع",
+            "subject": "mathematics",
+            "unit_id": "G1_MATH_ADDITION",
+            "pdf_page": 58,
+            "chunk_type": "learning_objective",
+            "country": "TN",
+            "grade": 1,
+            "printed_page": 59,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "language": "ar",
+            "document_id": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": 0.1435694694519043,
+          "score": 0.03278688524590164,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "pdf_page": 58,
+            "printed_page": 59
+          },
+          "printed_page": 59,
+          "relevance_note": null
+        }
+      ],
+      "competency_components": [
+        {
+          "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+          "content": "domain_competency: حل وضعيات مشكل دالة\nterminal_competency: حل وضعيات مشكل دالة إنماء للاستدلال الرياضي",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "printed_page": 56,
+            "country": "TN",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "grade": 1,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "pdf_page": 55,
+            "language": "ar",
+            "subject": "mathematics",
+            "source_type": "official_curriculum",
+            "chunk_type": "document",
+            "title": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "pdf_page": 55,
+            "printed_page": 56
+          },
+          "printed_page": 56,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "content": "competency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "country": "TN",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "source_type": "official_curriculum",
+            "title": "الأعداد والترقيم",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_type": "unit",
+            "printed_page": 58,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "unit_id": "G1_MATH_NUMBERS",
+            "subject": "mathematics",
+            "grade": 1,
+            "language": "ar",
+            "pdf_page": 57
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "pdf_page": 57,
+            "printed_page": 58
+          },
+          "printed_page": 58,
+          "relevance_note": null
+        }
+      ],
+      "learning_contents": [
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "content": "contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "source_type": "official_curriculum",
+            "title": "إجراء عمليات جمع",
+            "subject": "mathematics",
+            "unit_id": "G1_MATH_ADDITION",
+            "pdf_page": 58,
+            "chunk_type": "learning_objective",
+            "country": "TN",
+            "grade": 1,
+            "printed_page": 59,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "language": "ar",
+            "document_id": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": 0.1435694694519043,
+          "score": 0.03278688524590164,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "pdf_page": 58,
+            "printed_page": 59
+          },
+          "printed_page": 59,
+          "relevance_note": null
+        }
+      ],
+      "prerequisites": [],
+      "assessment_criteria": [
+        {
+          "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+          "content": "criterion: التأويل الملائم\nindicators[4]: استعمال المعطيات المناسبة,اختيار العملية المناسبة,إعطاء مدلول لنتيجة عملية,استعمال المجموعات ومكوناتها",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "pdf_page": 62,
+            "source_type": "official_curriculum",
+            "country": "TN",
+            "chunk_type": "assessment_criterion",
+            "language": "ar",
+            "grade": 1,
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "subject": "mathematics",
+            "printed_page": 63,
+            "title": "التأويل الملائم"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "pdf_page": 62,
+            "printed_page": 63
+          },
+          "printed_page": 63,
+          "relevance_note": null
+        }
+      ],
+      "bloom_candidates": [],
+      "pedagogical_references": [
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "content": "caution_ar: إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا.\ndecision_ar: تحديد الحاجة إلى إعادة شرح أو دعم موجه.\nevidence_ar: مجموعة من الإجابات الفردية الظاهرة.\nid: FA_ALL_RESPONSES\nimplementation_ar: يجيب كل متعلم ببطاقة أو رسم أو كتابة قصيرة ثم يعرض الإجابة في الوقت المناسب.\nlabel_ar: الإجابة المتزامنة\nlabel_fr: Réponse simultanée\nphase_ids[3]: BEGINNING,DURING,END\nsuggested_minutes: 3",
+          "source_path": "pedagogy/formative_assessment/methods.toon",
+          "source_type": "formative_assessment",
+          "metadata": {
+            "language": "ar",
+            "limitations": [
+              "إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا."
+            ],
+            "pedagogy_category": "formative_assessment",
+            "country": "TN",
+            "annotation_status": "proposed",
+            "lesson_phases": [
+              "diagnostic",
+              "exploration",
+              "learning",
+              "integration",
+              "assessment"
+            ],
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "suggested_duration_minutes": 3,
+            "metadata_origin": "rule_based",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "chunk_type": "method",
+            "source_type": "formative_assessment",
+            "method_id": "FA_ALL_RESPONSES",
+            "applicable_subjects": [
+              "mathematics",
+              "science",
+              "arabic"
+            ],
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "grade": 1,
+            "title": "الإجابة المتزامنة",
+            "applicable_grades": [
+              1
+            ]
+          },
+          "distance": 0.12151443958282471,
+          "score": 0.028373015873015873,
+          "source_ref": {
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "pdf_page": null,
+            "printed_page": null
+          },
+          "printed_page": null,
+          "relevance_note": "Candidat hybride lexical/vectoriel, sans garantie d'adéquation pédagogique. Préférences de profil ou de durée compatibles. Ressources indispensables ou prérequis non établis."
+        }
+      ],
+      "differentiation_strategies": [],
+      "active_learning_strategies": [],
+      "formative_assessment_methods": [
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "content": "caution_ar: إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا.\ndecision_ar: تحديد الحاجة إلى إعادة شرح أو دعم موجه.\nevidence_ar: مجموعة من الإجابات الفردية الظاهرة.\nid: FA_ALL_RESPONSES\nimplementation_ar: يجيب كل متعلم ببطاقة أو رسم أو كتابة قصيرة ثم يعرض الإجابة في الوقت المناسب.\nlabel_ar: الإجابة المتزامنة\nlabel_fr: Réponse simultanée\nphase_ids[3]: BEGINNING,DURING,END\nsuggested_minutes: 3",
+          "source_path": "pedagogy/formative_assessment/methods.toon",
+          "source_type": "formative_assessment",
+          "metadata": {
+            "language": "ar",
+            "limitations": [
+              "إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا."
+            ],
+            "pedagogy_category": "formative_assessment",
+            "country": "TN",
+            "annotation_status": "proposed",
+            "lesson_phases": [
+              "diagnostic",
+              "exploration",
+              "learning",
+              "integration",
+              "assessment"
+            ],
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "suggested_duration_minutes": 3,
+            "metadata_origin": "rule_based",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "chunk_type": "method",
+            "source_type": "formative_assessment",
+            "method_id": "FA_ALL_RESPONSES",
+            "applicable_subjects": [
+              "mathematics",
+              "science",
+              "arabic"
+            ],
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "grade": 1,
+            "title": "الإجابة المتزامنة",
+            "applicable_grades": [
+              1
+            ]
+          },
+          "distance": 0.12151443958282471,
+          "score": 0.028373015873015873,
+          "source_ref": {
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "pdf_page": null,
+            "printed_page": null
+          },
+          "printed_page": null,
+          "relevance_note": "Candidat hybride lexical/vectoriel, sans garantie d'adéquation pédagogique. Préférences de profil ou de durée compatibles. Ressources indispensables ou prérequis non établis."
+        }
+      ],
+      "concept_nodes": [
+        {
+          "id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "type": "LearningObjective",
+          "label": "إجراء عمليات جمع",
+          "subjects": [
+            "mathematics"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+              "source_type": "official_curriculum",
+              "pdf_page": 58,
+              "printed_page": 59
+            }
+          ]
+        },
+        {
+          "id": "FA_ALL_RESPONSES",
+          "type": "AssessmentMethod",
+          "label": "الإجابة المتزامنة",
+          "subjects": [
+            "arabic",
+            "mathematics",
+            "science"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+              "source_path": "pedagogy/formative_assessment/methods.toon",
+              "source_type": "formative_assessment",
+              "pdf_page": null,
+              "printed_page": null
+            }
+          ]
+        },
+        {
+          "id": "G1_MATH_NUMBERS",
+          "type": "CurriculumUnit",
+          "label": "الأعداد والترقيم",
+          "subjects": [
+            "mathematics"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+              "source_type": "official_curriculum",
+              "pdf_page": 57,
+              "printed_page": 58
+            }
+          ]
+        },
+        {
+          "id": "TN_PRIMARY_G1_MATH",
+          "type": "LearningResource",
+          "label": "TN_PRIMARY_G1_MATH",
+          "subjects": [
+            "mathematics"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+              "source_type": "official_curriculum",
+              "pdf_page": 55,
+              "printed_page": 56
+            }
+          ]
+        }
+      ],
+      "concept_edges": [],
+      "source_evidence": [
+        {
+          "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+          "content": "domain_competency: حل وضعيات مشكل دالة\nterminal_competency: حل وضعيات مشكل دالة إنماء للاستدلال الرياضي",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "printed_page": 56,
+            "country": "TN",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "grade": 1,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "pdf_page": 55,
+            "language": "ar",
+            "subject": "mathematics",
+            "source_type": "official_curriculum",
+            "chunk_type": "document",
+            "title": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "pdf_page": 55,
+            "printed_page": 56
+          },
+          "printed_page": 56,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "content": "contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ\ndescription: إجراء عمليات جمع\nlearning_stage: learning\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 58\n  printed_page: 59",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "source_type": "official_curriculum",
+            "title": "إجراء عمليات جمع",
+            "subject": "mathematics",
+            "unit_id": "G1_MATH_ADDITION",
+            "pdf_page": 58,
+            "chunk_type": "learning_objective",
+            "country": "TN",
+            "grade": 1,
+            "printed_page": 59,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "language": "ar",
+            "document_id": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": 0.1435694694519043,
+          "score": 0.03278688524590164,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "pdf_page": 58,
+            "printed_page": 59
+          },
+          "printed_page": 59,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "content": "caution_ar: إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا.\ndecision_ar: تحديد الحاجة إلى إعادة شرح أو دعم موجه.\nevidence_ar: مجموعة من الإجابات الفردية الظاهرة.\nid: FA_ALL_RESPONSES\nimplementation_ar: يجيب كل متعلم ببطاقة أو رسم أو كتابة قصيرة ثم يعرض الإجابة في الوقت المناسب.\nlabel_ar: الإجابة المتزامنة\nlabel_fr: Réponse simultanée\nphase_ids[3]: BEGINNING,DURING,END\nsuggested_minutes: 3",
+          "source_path": "pedagogy/formative_assessment/methods.toon",
+          "source_type": "formative_assessment",
+          "metadata": {
+            "language": "ar",
+            "limitations": [
+              "إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا."
+            ],
+            "pedagogy_category": "formative_assessment",
+            "country": "TN",
+            "annotation_status": "proposed",
+            "lesson_phases": [
+              "diagnostic",
+              "exploration",
+              "learning",
+              "integration",
+              "assessment"
+            ],
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "suggested_duration_minutes": 3,
+            "metadata_origin": "rule_based",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "chunk_type": "method",
+            "source_type": "formative_assessment",
+            "method_id": "FA_ALL_RESPONSES",
+            "applicable_subjects": [
+              "mathematics",
+              "science",
+              "arabic"
+            ],
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "grade": 1,
+            "title": "الإجابة المتزامنة",
+            "applicable_grades": [
+              1
+            ]
+          },
+          "distance": 0.12151443958282471,
+          "score": 0.028373015873015873,
+          "source_ref": {
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "pdf_page": null,
+            "printed_page": null
+          },
+          "printed_page": null,
+          "relevance_note": "Candidat hybride lexical/vectoriel, sans garantie d'adéquation pédagogique. Préférences de profil ou de durée compatibles. Ressources indispensables ou prérequis non établis."
+        },
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "content": "clarifications[3]{description,source{document,pdf_page,printed_page}}:\n  تقدم الأعداد من 0 إلى 9 كخاصية مشتركة بين عدة مجموعات متقابلة ودون أي ترتيب ودون استنتاج عدد من آخر.,official_program_degree_1.pdf,57,58\n  يرتكز التجميع المنتظم على اختيار مجموعات تسمح باستعمال منزلتين فقط عند الترقيم.,official_program_degree_1.pdf,57,58\n  يتم تفكيك الأعداد ذات رقمين وفقا للصيغة القانونية، أو بتفكيك الآحاد، أو العشرات، أو الآحاد والعشرات معا.,official_program_degree_1.pdf,57,58\ncompetency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد\nid: G1_MATH_NUMBERS\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 57\n  printed_page: 58\nsource_pages[1]: 57\ntitle: الأعداد والترقيم",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "country": "TN",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "source_type": "official_curriculum",
+            "title": "الأعداد والترقيم",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_type": "unit",
+            "printed_page": 58,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "unit_id": "G1_MATH_NUMBERS",
+            "subject": "mathematics",
+            "grade": 1,
+            "language": "ar",
+            "pdf_page": 57
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "pdf_page": 57,
+            "printed_page": 58
+          },
+          "printed_page": 58,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+          "content": "criterion: التأويل الملائم\nindicators[4]: استعمال المعطيات المناسبة,اختيار العملية المناسبة,إعطاء مدلول لنتيجة عملية,استعمال المجموعات ومكوناتها",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "pdf_page": 62,
+            "source_type": "official_curriculum",
+            "country": "TN",
+            "chunk_type": "assessment_criterion",
+            "language": "ar",
+            "grade": 1,
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "subject": "mathematics",
+            "printed_page": 63,
+            "title": "التأويل الملائم"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "pdf_page": 62,
+            "printed_page": 63
+          },
+          "printed_page": 63,
+          "relevance_note": null
+        }
+      ],
+      "limitations": [
+        "Pedagogical results are compatibility candidates; final selection belongs to the Pedagogy Agent.",
+        "Context budget enforced by omitting whole documentary items; objective contents were never split.",
+        "Knowledge retrieval completed deterministically without an LLM."
+      ],
+      "tool_traces": [
+        {
+          "tool": "load_curriculum",
+          "arguments": {},
+          "status": "success",
+          "chunk_ids": [
+            "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93"
+          ],
+          "error": null
+        },
+        {
+          "tool": "retrieve_curriculum",
+          "arguments": {},
+          "status": "success",
+          "chunk_ids": [
+            "033c1571d05c3ebf785083f0b66cb7bfd5d0e996e78f19ecc5a0e0eefc4f6c0d",
+            "185c5c013b269206a5d4b8eda4bd8547622d24204a2ccabb8f597ffebf95cbe6",
+            "1e571465402c17a78c6c790e7f8534fff791f03be0ee5379e5a893965c97ef00",
+            "1edf672381040680cb118c4c15d04b74b89613e932ceca8b507c3bdab6092f68",
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "6de6f871ee8269e50ed121fd74be3f0b19f07c7a2f979c873cf9d1f63855595e",
+            "6e64a97fcd07c1305a0264c4803ac1f81471f688fbfcb00f90dd19e541c5de10",
+            "864e64bd0c34ed26a62e250a28f4f4308833e2757d7974be06e5906869cce60a",
+            "8b25197c1351bb980cc1439e936136ad67eaf63dab60316f253588885776553b",
+            "bb9b3bcb73f391cbb3e5c314b68aa93dd1720a65bc6b2ba98a1a954d1e9f1e7b",
+            "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "ee6916a9f48478f1cce7b95379066fd98eaec73e74cea5282b597153ccfedae8"
+          ],
+          "error": null
+        },
+        {
+          "tool": "retrieve_pedagogy",
+          "arguments": {
+            "query": "topic: الجمع دون احتفاظ\nofficial_objectives[4]:\n  - contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ\n    description: إجراء عمليات جمع\n    learning_stage: learning\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 58\n      printed_page: 59\n  - contents[1]: مكمل عدد معلوم إلى آخر\n    description: إيجاد مكمل عدد معلوم إلى آخر\n    learning_stage: learning\n    note: المكمل هو المحتوى الوحيد المشار إليه بعلامة × للسنة الأولى ضمن هدف الطرح؛ لا تدرج الكتابة الطرحية أو آلية الطرح ضمن هذه السنة.\n    official_description: إجراء عمليات طرح (دون زيادة ولا تفكيك)\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 58\n      printed_page: 59\n  - contents[6]: التجميع المنتظم,التجميع العشري,العدد,الرقم,رقم الآحاد,رقم العشرات\n    description: اعتماد التجميع المنتظم قصد تقدير كم مجموعة والتعبير عنه كتابيا بواسطة جدول المنازل\n    learning_stage: learning\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 57\n      printed_page: 58\n  - additional_sources[1]{document,pdf_page,printed_page}:\n      official_program_degree_1.pdf,59,60\n    contents[9]: العدد الذي يسبق مباشرة عددا مقدما والعدد الذي يليه مباشرة,أعداد أكبر من عدد معلوم أو أصغر منه,الأعداد المحصورة بين عددين معلومين,العد التصاعدي والعد التنازلي حسب خطوة منتظمة,\"مجموع عددين: أحد العددين عقد والآخر أصغر من 10\",\"مجموع عددين: كل من العددين عقد\",\"مجموع عددين: أحد العددين عقد والآخر ذو رقمين\",عددان مجهولان ومجموعهما معلوم (مثل 9 = ... + ...),مجموع قيم قطع نقدية\n    description: إنجاز عمليات ذهنيا\n    learning_stage: learning\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 58\n      printed_page: 59\n    source_pages[2]: 58,59\n    unmarked_contents:\n      contents[2]: \"مجموع عددين: المجموع أصغر من 10\",\"مجموع عددين: المجموع أصغر من 20\"\n      note: وردت الحالتان دون علامة في عمودي السنتين؛ تحفظان للمراجعة ولا تعدان محتوى مؤكدا بعلامة ×.\n      source:\n        document: official_program_degree_1.pdf\n        pdf_page: 59\n        printed_page: 60\ncompetencies[4]: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد,حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد,حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد,حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد\nclass_profile: heterogeneous; beginners who can count small quantities\nduration_minutes: 35\nresources[3]: board,counters,paper\ninstructions: استخدم أمثلة بسيطة ضمن الأعداد إلى 9، ووضّح الجمع بعدّ مجموعتين. أنشئ درسا موجزا وتمرينين مع الإجابات، دون معلومات شخصية."
+          },
+          "status": "success",
+          "chunk_ids": [
+            "2ce06a8ad90a09cd758f667bbdda60dc81fdc81ca1c087826c2f5337f4a60cbe",
+            "534dc22c162e312a4c74d62a98f439bd1586f45b2de229cd2134dd1ac3a223bc",
+            "55a43473d20dc66799365cbf2eff16d78fb291ad90a5fe0bd76a6a93483b950a",
+            "883dec54b2cefab01d28dbfd1de1b00c09ff0c73c338e9b617ff242b6c36d796",
+            "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "c6c3d4db06e8a2a341d774faec35a6e9c9c6cc3889101337567f6aa9902486c0"
+          ],
+          "error": null
+        },
+        {
+          "tool": "query_knowledge_graph",
+          "arguments": {
+            "chunk_ids": [
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60"
+            ]
+          },
+          "status": "success",
+          "chunk_ids": [],
+          "error": null
+        }
+      ]
+    },
+    "pedagogical_plan": {
+      "status": "success",
+      "generation_mode": "ollama",
+      "lesson_title": "الجمع دون احتفاظ",
+      "terminal_competencies": [
+        "حل وضعيات مشكل دالة إنماء للاستدلال الرياضي"
+      ],
+      "session_competency": "حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد",
+      "learning_objectives": [
+        {
+          "objective_id": "obj_001",
+          "description": "إجراء عمليات جمع بسيطة دون احتفاظ",
+          "official_objective": "إجراء عمليات جمع",
+          "official_chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "bloom_candidates": [],
+          "status": "proposed"
+        }
+      ],
+      "prerequisites": [],
+      "teaching_approaches": [
+        {
+          "name": "التعلم النشط",
+          "description": "استخدام العداد واللوحة بشكل تفاعلي",
+          "evidence": "تفاعل المتعلمين مع العداد",
+          "alignment": "يدعم الفهم الملموس للمفهوم"
+        },
+        {
+          "name": "التعلم التعاوني",
+          "description": "مشاركة الإجابات وتصحيح جماعي",
+          "evidence": "رفع اليد للتحقق",
+          "alignment": "يعزز التواصل والتعلم من الأقران"
+        }
+      ],
+      "materials": [
+        "لوحة",
+        "عداد",
+        "ورق"
+      ],
+      "lesson_phases": [
+        {
+          "phase_id": "BEGINNING",
+          "phase_type": "direct_instruction",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "duration_minutes": 10,
+          "teacher_actions": [
+            "عرض مثال بسيط على اللوحة",
+            "شرح مفهوم المجموعتين",
+            "إظهار كيفية العد"
+          ],
+          "learner_actions": [
+            "استخدام العداد للجمع",
+            "كتابة العملية",
+            "مقارنة مع النتيجة"
+          ],
+          "resources": [
+            "board",
+            "counters"
+          ],
+          "expected_result": "فهم مفهوم الجمع دون احتفاظ",
+          "formative_check": "رفع يد للتحقق"
+        },
+        {
+          "phase_id": "DURING",
+          "phase_type": "guided_practice",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "duration_minutes": 15,
+          "teacher_actions": [
+            "توزيع التمرينين",
+            "تدوير بين المتعلمين",
+            "تصحيح جماعي"
+          ],
+          "learner_actions": [
+            "حل التمرين الأول",
+            "مشاركة الإجابات",
+            "حل التمرين الثاني"
+          ],
+          "resources": [
+            "paper",
+            "counters"
+          ],
+          "expected_result": "تطبيق المفهوم على تمرينين",
+          "formative_check": "تصحيح جماعي"
+        },
+        {
+          "phase_id": "END",
+          "phase_type": "assessment",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "duration_minutes": 10,
+          "teacher_actions": [
+            "توزيع تمرين تقييمي",
+            "تجميع الإجابات",
+            "تلخيص الدرس"
+          ],
+          "learner_actions": [
+            "حل تمرين تقييمي",
+            "مراجعة ما تم تعلمه"
+          ],
+          "resources": [
+            "paper"
+          ],
+          "expected_result": "تقييم فردي وتلخيص",
+          "formative_check": "تقييم فردي"
+        }
+      ],
+      "teacher_actions": [
+        "عرض مثال بسيط على اللوحة",
+        "شرح مفهوم المجموعتين",
+        "إظهار كيفية العد",
+        "توزيع التمرينين",
+        "تدوير بين المتعلمين",
+        "تصحيح جماعي",
+        "توزيع تمرين تقييمي",
+        "تجميع الإجابات",
+        "تلخيص الدرس"
+      ],
+      "learner_actions": [
+        "استخدام العداد للجمع",
+        "كتابة العملية",
+        "مقارنة مع النتيجة"
+      ],
+      "formative_checkpoints": [
+        "بعد كل مثال: رفع يد للتحقق",
+        "تمرين 1: تصحيح جماعي",
+        "تمرين 2: تقييم فردي"
+      ],
+      "differentiation_plan": {
+        "support": "استخدام العداد واللوحة بشكل مكثف",
+        "extension": "تطبيقات حياتية بسيطة"
+      },
+      "source_refs": [
+        "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+        "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+        "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+        "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+        "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+      ],
+      "limitations": []
+    },
+    "lesson_content": {
+      "status": "success",
+      "generation_mode": "ollama",
+      "student_facing_title": "الجمع دون احتفاظ",
+      "sections": [
+        {
+          "section_id": "sec_001",
+          "phase_id": "BEGINNING",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "title": "مفهوم الجمع دون احتفاظ",
+          "explanations": [
+            "الجمع دون احتفاظ هو جمع عددين أو أكثر بحيث لا يتجاوز المجموع 9",
+            "نستخدم العداد للعدّ: نعد المجموعة الأولى ثم نعد المجموعة الثانية",
+            "نكتب العملية: 3 + 4 = 7",
+            "الجمع تبديلي: 3 + 4 = 4 + 3 = 7",
+            "الجمع تجميعي: (2 + 3) + 1 = 2 + (3 + 1) = 6"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        },
+        {
+          "section_id": "sec_002",
+          "phase_id": "DURING",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "title": "تمرين تطبيق",
+          "explanations": [
+            "تمرين 1: عدّ مجموعتين من العداد: 3 و 4، اكتب العملية",
+            "تمرين 2: عدّ مجموعتين من العداد: 5 و 2، اكتب العملية",
+            "تصحيح جماعي للإجابات مع التأكيد على كتابة العملية"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93"
+          ]
+        },
+        {
+          "section_id": "sec_003",
+          "phase_id": "END",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "title": "تقييم وتلخيص",
+          "explanations": [
+            "تمرين تقييمي: عدّ مجموعتين: 6 و 3، اكتب العملية",
+            "مراجعة سريعة لمفهوم الجمع دون احتفاظ",
+            "تلخيص الدرس مع التأكيد على استخدام العداد"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "worked_examples": [
+        {
+          "example_id": "we_001",
+          "problem": "3 + 4 = ?",
+          "steps": [
+            "نعد المجموعة الأولى: 3",
+            "نعد المجموعة الثانية: 4",
+            "نجمع المجموعتين معاً: 3 + 4 = 7"
+          ],
+          "answer": 7,
+          "objective_id": "obj_001",
+          "phase_id": "BEGINNING"
+        },
+        {
+          "example_id": "we_002",
+          "problem": "5 + 2 = ?",
+          "steps": [
+            "نعد المجموعة الأولى: 5",
+            "نعد المجموعة الثانية: 2",
+            "نجمع المجموعتين معاً: 5 + 2 = 7"
+          ],
+          "answer": 7,
+          "objective_id": "obj_001",
+          "phase_id": "DURING"
+        }
+      ],
+      "guided_practice": [
+        {
+          "activity_id": "gp_001",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "variant": "standard",
+          "instruction": "Count two groups of counters: 3 and 4. Write the addition sentence.",
+          "problem": {
+            "operands": [
+              3,
+              4
+            ],
+            "operation": "addition",
+            "expected_answer": 7
+          },
+          "resources": [
+            "counters",
+            "paper"
+          ],
+          "duration_minutes": 5,
+          "success_indicator": "Correct addition sentence and answer",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        },
+        {
+          "activity_id": "gp_002",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "variant": "standard",
+          "instruction": "Count two groups: 5 and 2. Write the addition sentence.",
+          "problem": {
+            "operands": [
+              5,
+              2
+            ],
+            "operation": "addition",
+            "expected_answer": 7
+          },
+          "resources": [
+            "counters",
+            "paper"
+          ],
+          "duration_minutes": 5,
+          "success_indicator": "Correct addition sentence and answer",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "key_takeaways": [
+        "جمع عددين دون احتفاظ يعني جمع المجموعتين معاً",
+        "نستخدم العداد للعدّ والتأكد من النتيجة",
+        "الجمع تبديلي: 3 + 4 = 4 + 3",
+        "الجمع تجميعي: (2 + 3) + 1 = 2 + (3 + 1)",
+        "أثر الصفر: 5 + 0 = 5"
+      ],
+      "visual_requests": [
+        {
+          "visual_id": "vg_001",
+          "objective_id": "obj_001",
+          "type": "concept_graph",
+          "description": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+          "data": {
+            "nodes": [
+              {
+                "id": "addition_concept",
+                "label": "Addition Without Carrying"
+              },
+              {
+                "id": "counting_groups",
+                "label": "Counting Two Groups"
+              },
+              {
+                "id": "place_value",
+                "label": "Place Value (Units)"
+              },
+              {
+                "id": "commutative_property",
+                "label": "Commutative Property"
+              },
+              {
+                "id": "associative_property",
+                "label": "Associative Property"
+              },
+              {
+                "id": "zero_property",
+                "label": "Zero Property"
+              },
+              {
+                "id": "addition_table",
+                "label": "Addition Table"
+              }
+            ],
+            "edges": [
+              {
+                "source": "addition_concept",
+                "target": "counting_groups",
+                "label": "uses"
+              },
+              {
+                "source": "counting_groups",
+                "target": "place_value",
+                "label": "relies on"
+              },
+              {
+                "source": "addition_concept",
+                "target": "commutative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "associative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "zero_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "addition_table",
+                "label": "supported by"
+              }
+            ],
+            "origin": "proposed_teaching_adaptation",
+            "source_refs": [
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+            ],
+            "data_from": "lesson_content.concept_map_spec"
+          },
+          "required": true
+        }
+      ],
+      "concept_map_spec": {
+        "title": "Concept Map: Addition Without Carrying",
+        "nodes": [
+          {
+            "id": "addition_concept",
+            "label": "Addition Without Carrying"
+          },
+          {
+            "id": "counting_groups",
+            "label": "Counting Two Groups"
+          },
+          {
+            "id": "place_value",
+            "label": "Place Value (Units)"
+          },
+          {
+            "id": "commutative_property",
+            "label": "Commutative Property"
+          },
+          {
+            "id": "associative_property",
+            "label": "Associative Property"
+          },
+          {
+            "id": "zero_property",
+            "label": "Zero Property"
+          },
+          {
+            "id": "addition_table",
+            "label": "Addition Table"
+          }
+        ],
+        "edges": [
+          {
+            "source": "addition_concept",
+            "target": "counting_groups",
+            "label": "uses"
+          },
+          {
+            "source": "counting_groups",
+            "target": "place_value",
+            "label": "relies on"
+          },
+          {
+            "source": "addition_concept",
+            "target": "commutative_property",
+            "label": "demonstrates"
+          },
+          {
+            "source": "addition_concept",
+            "target": "associative_property",
+            "label": "demonstrates"
+          },
+          {
+            "source": "addition_concept",
+            "target": "zero_property",
+            "label": "demonstrates"
+          },
+          {
+            "source": "addition_concept",
+            "target": "addition_table",
+            "label": "supported by"
+          }
+        ]
+      },
+      "source_refs": [
+        "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+        "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+        "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+        "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+        "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+      ],
+      "limitations": []
+    },
+    "visual_assets": {
+      "status": "success",
+      "diagrams": [],
+      "concept_graph": {
+        "asset_id": "asset_ccca105968353807e93cd6fa",
+        "visual_id": "vg_001",
+        "objective_id": "obj_001",
+        "type": "concept_graph",
+        "asset_path": "data/assets/asset_ccca105968353807e93cd6fa.png",
+        "description": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+        "alt_text": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+        "source": {
+          "kind": "mcp_mermaid",
+          "tool": "render",
+          "mermaid": "flowchart TD\n  n0[\"Addition Without Carrying\"]\n  n1[\"Counting Two Groups\"]\n  n2[\"Place Value (Units)\"]\n  n3[\"Commutative Property\"]\n  n4[\"Associative Property\"]\n  n5[\"Zero Property\"]\n  n6[\"Addition Table\"]\n  n0 -->|\"uses\"| n1\n  n1 -->|\"relies on\"| n2\n  n0 -->|\"demonstrates\"| n3\n  n0 -->|\"demonstrates\"| n4\n  n0 -->|\"demonstrates\"| n5\n  n0 -->|\"supported by\"| n6",
+          "input_data": {
+            "nodes": [
+              {
+                "id": "addition_concept",
+                "label": "Addition Without Carrying"
+              },
+              {
+                "id": "counting_groups",
+                "label": "Counting Two Groups"
+              },
+              {
+                "id": "place_value",
+                "label": "Place Value (Units)"
+              },
+              {
+                "id": "commutative_property",
+                "label": "Commutative Property"
+              },
+              {
+                "id": "associative_property",
+                "label": "Associative Property"
+              },
+              {
+                "id": "zero_property",
+                "label": "Zero Property"
+              },
+              {
+                "id": "addition_table",
+                "label": "Addition Table"
+              }
+            ],
+            "edges": [
+              {
+                "source": "addition_concept",
+                "target": "counting_groups",
+                "label": "uses"
+              },
+              {
+                "source": "counting_groups",
+                "target": "place_value",
+                "label": "relies on"
+              },
+              {
+                "source": "addition_concept",
+                "target": "commutative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "associative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "zero_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "addition_table",
+                "label": "supported by"
+              }
+            ],
+            "origin": "proposed_teaching_adaptation",
+            "source_refs": [
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+            ],
+            "data_from": "lesson_content.concept_map_spec"
+          },
+          "content_hash": "74c4ee6ba6ee3df82db2f1148106edd133c033b2422dcff9f2f75463abc8422b"
+        },
+        "license": "original",
+        "validation_status": "needs_teacher_review"
+      },
+      "unavailable_assets": [],
+      "asset_errors": [],
+      "tool_traces": [
+        {
+          "tool": "render_concept_graph",
+          "visual_id": "vg_001",
+          "status": "success"
+        }
+      ],
+      "generation_mode": "ollama",
+      "visual_requests": [
+        {
+          "visual_id": "vg_001",
+          "objective_id": "obj_001",
+          "type": "concept_graph",
+          "description": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+          "data": {
+            "nodes": [
+              {
+                "id": "addition_concept",
+                "label": "Addition Without Carrying"
+              },
+              {
+                "id": "counting_groups",
+                "label": "Counting Two Groups"
+              },
+              {
+                "id": "place_value",
+                "label": "Place Value (Units)"
+              },
+              {
+                "id": "commutative_property",
+                "label": "Commutative Property"
+              },
+              {
+                "id": "associative_property",
+                "label": "Associative Property"
+              },
+              {
+                "id": "zero_property",
+                "label": "Zero Property"
+              },
+              {
+                "id": "addition_table",
+                "label": "Addition Table"
+              }
+            ],
+            "edges": [
+              {
+                "source": "addition_concept",
+                "target": "counting_groups",
+                "label": "uses"
+              },
+              {
+                "source": "counting_groups",
+                "target": "place_value",
+                "label": "relies on"
+              },
+              {
+                "source": "addition_concept",
+                "target": "commutative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "associative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "zero_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "addition_table",
+                "label": "supported by"
+              }
+            ],
+            "origin": "proposed_teaching_adaptation",
+            "source_refs": [
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+            ],
+            "data_from": "lesson_content.concept_map_spec"
+          },
+          "required": true
+        }
+      ]
+    },
+    "assessment": {
+      "status": "success",
+      "generation_mode": "ollama",
+      "differentiated_activities": [
+        {
+          "activity_id": "activity_001",
+          "objective_id": "obj_001",
+          "phase_id": "BEGINNING",
+          "variant": "support",
+          "instruction": "استخدم العداد للجمع: 3 + 4 = ؟",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              3,
+              4
+            ]
+          },
+          "resources": [
+            "board",
+            "counters"
+          ],
+          "duration_minutes": 10,
+          "success_indicator": "المتعلم يستخدم العداد للعدّ ويحصل على النتيجة 7",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        },
+        {
+          "activity_id": "activity_002",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "variant": "extension",
+          "instruction": "استخدم العداد للجمع: 5 + 2 = ؟",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              5,
+              2
+            ]
+          },
+          "resources": [
+            "paper",
+            "counters"
+          ],
+          "duration_minutes": 15,
+          "success_indicator": "المتعلم يكتب العملية ويحصل على النتيجة 7",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "formative_assessments": [
+        {
+          "activity_id": "activity_003",
+          "objective_id": "obj_001",
+          "phase_id": "END",
+          "variant": "standard",
+          "instruction": "حل تمرين تقييمي: 2 + 3 = ؟",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              2,
+              3
+            ]
+          },
+          "resources": [
+            "paper"
+          ],
+          "duration_minutes": 10,
+          "success_indicator": "المتعلم يحل التمرين ويحصل على النتيجة 5",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "answer_keys": [
+        {
+          "activity_id": "activity_001",
+          "expected_answer": 7,
+          "explanation": "3 + 4 = 7",
+          "provenance": "computed"
+        },
+        {
+          "activity_id": "activity_002",
+          "expected_answer": 7,
+          "explanation": "5 + 2 = 7",
+          "provenance": "computed"
+        },
+        {
+          "activity_id": "activity_003",
+          "expected_answer": 5,
+          "explanation": "2 + 3 = 5",
+          "provenance": "computed"
+        }
+      ],
+      "success_criteria": [
+        {
+          "id": "sc_001",
+          "description": "المتعلم يستخدم العداد للجمع دون احتفاظ",
+          "evidence": "استخدام العداد للحصول على النتيجة الصحيحة"
+        },
+        {
+          "id": "sc_002",
+          "description": "المتعلم يكتب العملية الرياضية بشكل صحيح",
+          "evidence": "كتابة العملية 3 + 4 = 7 بشكل صحيح"
+        },
+        {
+          "id": "sc_003",
+          "description": "المتعلم يفهم مفهوم المجموعتين",
+          "evidence": "شرح كيفية جمع المجموعتين معاً"
+        }
+      ],
+      "observation_grid": {
+        "rows": []
+      },
+      "feedback_templates": [
+        "إجابة صحيحة! 3 + 4 = 7. استخدم العداد للتأكد.",
+        "إجابة صحيحة! 5 + 2 = 7. رائع!",
+        "تذكر أن الجمع تبديلي: 3 + 4 = 4 + 3"
+      ],
+      "remediation_activities": [
+        {
+          "activity_id": "remediation_001",
+          "duration_minutes": 10,
+          "instruction": "استخدم العداد للجمع: 1 + 1 = ؟",
+          "objective_id": "obj_001",
+          "phase_id": "BEGINNING",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              1,
+              1
+            ]
+          },
+          "resources": [
+            "board",
+            "counters"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ],
+          "success_indicatoor": "المتعلم يستخدم العداد للعدّ ويحصل على النتيجة 2",
+          "variant": "support"
+        }
+      ],
+      "transfer_activities": [
+        {
+          "activity_id": "transfer_001",
+          "duration_minutes": 10,
+          "instruction": "استخدم العداد للجمع: 6 + 1 = ؟",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              6,
+              1
+            ]
+          },
+          "resources": [
+            "paper",
+            "counters"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ],
+          "success_indicatoor": "المتعلم يحل التمرين ويحصل على النتيجة 7",
+          "variant": "standard"
+        }
+      ],
+      "source_refs": [
+        "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+        "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+        "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+        "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+        "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+      ],
+      "limitations": [
+        "Arithmetic keys and equations were computed locally from the generated operands; unreferenced model keys were removed."
+      ]
+    },
+    "validation_report": {
+      "status": "ready_for_review",
+      "checks": [
+        {
+          "code": "phase_duration",
+          "passed": true,
+          "expected": 35,
+          "actual": 35
+        },
+        {
+          "code": "arithmetic_key",
+          "activity_id": "activity_001",
+          "passed": true
+        },
+        {
+          "code": "arithmetic_key",
+          "activity_id": "activity_002",
+          "passed": true
+        },
+        {
+          "code": "arithmetic_key",
+          "activity_id": "activity_003",
+          "passed": true
+        },
+        {
+          "code": "visual_requests",
+          "passed": true,
+          "requested": [
+            "vg_001"
+          ],
+          "generated": [
+            "vg_001"
+          ]
+        }
+      ],
+      "issues": [],
+      "source_trace": [
+        {
+          "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        },
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        },
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "source_path": "pedagogy/formative_assessment/methods.toon"
+        },
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        },
+        {
+          "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        }
+      ],
+      "revision_targets": [],
+      "teacher_review_required": true,
+      "summary_fr": "Aucun problème bloquant."
+    },
+    "status": "ready_for_review",
+    "teacher_approval": "pending",
+    "agent_errors": {}
+  },
+  "results": {
+    "knowledge": {
+      "status": "success",
+      "curriculum_id": "TN_PRIMARY_G1_MATH",
+      "matched_units": [
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "content": "clarifications[3]{description,source{document,pdf_page,printed_page}}:\n  تقدم الأعداد من 0 إلى 9 كخاصية مشتركة بين عدة مجموعات متقابلة ودون أي ترتيب ودون استنتاج عدد من آخر.,official_program_degree_1.pdf,57,58\n  يرتكز التجميع المنتظم على اختيار مجموعات تسمح باستعمال منزلتين فقط عند الترقيم.,official_program_degree_1.pdf,57,58\n  يتم تفكيك الأعداد ذات رقمين وفقا للصيغة القانونية، أو بتفكيك الآحاد، أو العشرات، أو الآحاد والعشرات معا.,official_program_degree_1.pdf,57,58\ncompetency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد\nid: G1_MATH_NUMBERS\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 57\n  printed_page: 58\nsource_pages[1]: 57\ntitle: الأعداد والترقيم",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "country": "TN",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "source_type": "official_curriculum",
+            "title": "الأعداد والترقيم",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_type": "unit",
+            "printed_page": 58,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "unit_id": "G1_MATH_NUMBERS",
+            "subject": "mathematics",
+            "grade": 1,
+            "language": "ar",
+            "pdf_page": 57
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "pdf_page": 57,
+            "printed_page": 58
+          },
+          "printed_page": 58,
+          "relevance_note": null
+        }
+      ],
+      "official_objectives": [
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "content": "contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ\ndescription: إجراء عمليات جمع\nlearning_stage: learning\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 58\n  printed_page: 59",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "source_type": "official_curriculum",
+            "title": "إجراء عمليات جمع",
+            "subject": "mathematics",
+            "unit_id": "G1_MATH_ADDITION",
+            "pdf_page": 58,
+            "chunk_type": "learning_objective",
+            "country": "TN",
+            "grade": 1,
+            "printed_page": 59,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "language": "ar",
+            "document_id": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": 0.1435694694519043,
+          "score": 0.03278688524590164,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "pdf_page": 58,
+            "printed_page": 59
+          },
+          "printed_page": 59,
+          "relevance_note": null
+        }
+      ],
+      "competency_components": [
+        {
+          "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+          "content": "domain_competency: حل وضعيات مشكل دالة\nterminal_competency: حل وضعيات مشكل دالة إنماء للاستدلال الرياضي",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "printed_page": 56,
+            "country": "TN",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "grade": 1,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "pdf_page": 55,
+            "language": "ar",
+            "subject": "mathematics",
+            "source_type": "official_curriculum",
+            "chunk_type": "document",
+            "title": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "pdf_page": 55,
+            "printed_page": 56
+          },
+          "printed_page": 56,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "content": "competency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "country": "TN",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "source_type": "official_curriculum",
+            "title": "الأعداد والترقيم",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_type": "unit",
+            "printed_page": 58,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "unit_id": "G1_MATH_NUMBERS",
+            "subject": "mathematics",
+            "grade": 1,
+            "language": "ar",
+            "pdf_page": 57
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "pdf_page": 57,
+            "printed_page": 58
+          },
+          "printed_page": 58,
+          "relevance_note": null
+        }
+      ],
+      "learning_contents": [
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "content": "contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "source_type": "official_curriculum",
+            "title": "إجراء عمليات جمع",
+            "subject": "mathematics",
+            "unit_id": "G1_MATH_ADDITION",
+            "pdf_page": 58,
+            "chunk_type": "learning_objective",
+            "country": "TN",
+            "grade": 1,
+            "printed_page": 59,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "language": "ar",
+            "document_id": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": 0.1435694694519043,
+          "score": 0.03278688524590164,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "pdf_page": 58,
+            "printed_page": 59
+          },
+          "printed_page": 59,
+          "relevance_note": null
+        }
+      ],
+      "prerequisites": [],
+      "assessment_criteria": [
+        {
+          "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+          "content": "criterion: التأويل الملائم\nindicators[4]: استعمال المعطيات المناسبة,اختيار العملية المناسبة,إعطاء مدلول لنتيجة عملية,استعمال المجموعات ومكوناتها",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "pdf_page": 62,
+            "source_type": "official_curriculum",
+            "country": "TN",
+            "chunk_type": "assessment_criterion",
+            "language": "ar",
+            "grade": 1,
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "subject": "mathematics",
+            "printed_page": 63,
+            "title": "التأويل الملائم"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "pdf_page": 62,
+            "printed_page": 63
+          },
+          "printed_page": 63,
+          "relevance_note": null
+        }
+      ],
+      "bloom_candidates": [],
+      "pedagogical_references": [
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "content": "caution_ar: إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا.\ndecision_ar: تحديد الحاجة إلى إعادة شرح أو دعم موجه.\nevidence_ar: مجموعة من الإجابات الفردية الظاهرة.\nid: FA_ALL_RESPONSES\nimplementation_ar: يجيب كل متعلم ببطاقة أو رسم أو كتابة قصيرة ثم يعرض الإجابة في الوقت المناسب.\nlabel_ar: الإجابة المتزامنة\nlabel_fr: Réponse simultanée\nphase_ids[3]: BEGINNING,DURING,END\nsuggested_minutes: 3",
+          "source_path": "pedagogy/formative_assessment/methods.toon",
+          "source_type": "formative_assessment",
+          "metadata": {
+            "language": "ar",
+            "limitations": [
+              "إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا."
+            ],
+            "pedagogy_category": "formative_assessment",
+            "country": "TN",
+            "annotation_status": "proposed",
+            "lesson_phases": [
+              "diagnostic",
+              "exploration",
+              "learning",
+              "integration",
+              "assessment"
+            ],
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "suggested_duration_minutes": 3,
+            "metadata_origin": "rule_based",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "chunk_type": "method",
+            "source_type": "formative_assessment",
+            "method_id": "FA_ALL_RESPONSES",
+            "applicable_subjects": [
+              "mathematics",
+              "science",
+              "arabic"
+            ],
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "grade": 1,
+            "title": "الإجابة المتزامنة",
+            "applicable_grades": [
+              1
+            ]
+          },
+          "distance": 0.12151443958282471,
+          "score": 0.028373015873015873,
+          "source_ref": {
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "pdf_page": null,
+            "printed_page": null
+          },
+          "printed_page": null,
+          "relevance_note": "Candidat hybride lexical/vectoriel, sans garantie d'adéquation pédagogique. Préférences de profil ou de durée compatibles. Ressources indispensables ou prérequis non établis."
+        }
+      ],
+      "differentiation_strategies": [],
+      "active_learning_strategies": [],
+      "formative_assessment_methods": [
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "content": "caution_ar: إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا.\ndecision_ar: تحديد الحاجة إلى إعادة شرح أو دعم موجه.\nevidence_ar: مجموعة من الإجابات الفردية الظاهرة.\nid: FA_ALL_RESPONSES\nimplementation_ar: يجيب كل متعلم ببطاقة أو رسم أو كتابة قصيرة ثم يعرض الإجابة في الوقت المناسب.\nlabel_ar: الإجابة المتزامنة\nlabel_fr: Réponse simultanée\nphase_ids[3]: BEGINNING,DURING,END\nsuggested_minutes: 3",
+          "source_path": "pedagogy/formative_assessment/methods.toon",
+          "source_type": "formative_assessment",
+          "metadata": {
+            "language": "ar",
+            "limitations": [
+              "إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا."
+            ],
+            "pedagogy_category": "formative_assessment",
+            "country": "TN",
+            "annotation_status": "proposed",
+            "lesson_phases": [
+              "diagnostic",
+              "exploration",
+              "learning",
+              "integration",
+              "assessment"
+            ],
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "suggested_duration_minutes": 3,
+            "metadata_origin": "rule_based",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "chunk_type": "method",
+            "source_type": "formative_assessment",
+            "method_id": "FA_ALL_RESPONSES",
+            "applicable_subjects": [
+              "mathematics",
+              "science",
+              "arabic"
+            ],
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "grade": 1,
+            "title": "الإجابة المتزامنة",
+            "applicable_grades": [
+              1
+            ]
+          },
+          "distance": 0.12151443958282471,
+          "score": 0.028373015873015873,
+          "source_ref": {
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "pdf_page": null,
+            "printed_page": null
+          },
+          "printed_page": null,
+          "relevance_note": "Candidat hybride lexical/vectoriel, sans garantie d'adéquation pédagogique. Préférences de profil ou de durée compatibles. Ressources indispensables ou prérequis non établis."
+        }
+      ],
+      "concept_nodes": [
+        {
+          "id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "type": "LearningObjective",
+          "label": "إجراء عمليات جمع",
+          "subjects": [
+            "mathematics"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+              "source_type": "official_curriculum",
+              "pdf_page": 58,
+              "printed_page": 59
+            }
+          ]
+        },
+        {
+          "id": "FA_ALL_RESPONSES",
+          "type": "AssessmentMethod",
+          "label": "الإجابة المتزامنة",
+          "subjects": [
+            "arabic",
+            "mathematics",
+            "science"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+              "source_path": "pedagogy/formative_assessment/methods.toon",
+              "source_type": "formative_assessment",
+              "pdf_page": null,
+              "printed_page": null
+            }
+          ]
+        },
+        {
+          "id": "G1_MATH_NUMBERS",
+          "type": "CurriculumUnit",
+          "label": "الأعداد والترقيم",
+          "subjects": [
+            "mathematics"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+              "source_type": "official_curriculum",
+              "pdf_page": 57,
+              "printed_page": 58
+            }
+          ]
+        },
+        {
+          "id": "TN_PRIMARY_G1_MATH",
+          "type": "LearningResource",
+          "label": "TN_PRIMARY_G1_MATH",
+          "subjects": [
+            "mathematics"
+          ],
+          "grades": [
+            1
+          ],
+          "provenance": [
+            {
+              "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+              "source_type": "official_curriculum",
+              "pdf_page": 55,
+              "printed_page": 56
+            }
+          ]
+        }
+      ],
+      "concept_edges": [],
+      "source_evidence": [
+        {
+          "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+          "content": "domain_competency: حل وضعيات مشكل دالة\nterminal_competency: حل وضعيات مشكل دالة إنماء للاستدلال الرياضي",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "printed_page": 56,
+            "country": "TN",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "grade": 1,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "pdf_page": 55,
+            "language": "ar",
+            "subject": "mathematics",
+            "source_type": "official_curriculum",
+            "chunk_type": "document",
+            "title": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+            "pdf_page": 55,
+            "printed_page": 56
+          },
+          "printed_page": 56,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "content": "contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ\ndescription: إجراء عمليات جمع\nlearning_stage: learning\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 58\n  printed_page: 59",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "source_type": "official_curriculum",
+            "title": "إجراء عمليات جمع",
+            "subject": "mathematics",
+            "unit_id": "G1_MATH_ADDITION",
+            "pdf_page": 58,
+            "chunk_type": "learning_objective",
+            "country": "TN",
+            "grade": 1,
+            "printed_page": 59,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "language": "ar",
+            "document_id": "TN_PRIMARY_G1_MATH"
+          },
+          "distance": 0.1435694694519043,
+          "score": 0.03278688524590164,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "pdf_page": 58,
+            "printed_page": 59
+          },
+          "printed_page": 59,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "content": "caution_ar: إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا.\ndecision_ar: تحديد الحاجة إلى إعادة شرح أو دعم موجه.\nevidence_ar: مجموعة من الإجابات الفردية الظاهرة.\nid: FA_ALL_RESPONSES\nimplementation_ar: يجيب كل متعلم ببطاقة أو رسم أو كتابة قصيرة ثم يعرض الإجابة في الوقت المناسب.\nlabel_ar: الإجابة المتزامنة\nlabel_fr: Réponse simultanée\nphase_ids[3]: BEGINNING,DURING,END\nsuggested_minutes: 3",
+          "source_path": "pedagogy/formative_assessment/methods.toon",
+          "source_type": "formative_assessment",
+          "metadata": {
+            "language": "ar",
+            "limitations": [
+              "إتاحة وقت كاف وعدم اعتماد سرعة رفع البطاقة معيارا."
+            ],
+            "pedagogy_category": "formative_assessment",
+            "country": "TN",
+            "annotation_status": "proposed",
+            "lesson_phases": [
+              "diagnostic",
+              "exploration",
+              "learning",
+              "integration",
+              "assessment"
+            ],
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "suggested_duration_minutes": 3,
+            "metadata_origin": "rule_based",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "chunk_type": "method",
+            "source_type": "formative_assessment",
+            "method_id": "FA_ALL_RESPONSES",
+            "applicable_subjects": [
+              "mathematics",
+              "science",
+              "arabic"
+            ],
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "grade": 1,
+            "title": "الإجابة المتزامنة",
+            "applicable_grades": [
+              1
+            ]
+          },
+          "distance": 0.12151443958282471,
+          "score": 0.028373015873015873,
+          "source_ref": {
+            "source_path": "pedagogy/formative_assessment/methods.toon",
+            "document_id": "PEDAGOGY_FORMATIVE_ASSESSMENT",
+            "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "pdf_page": null,
+            "printed_page": null
+          },
+          "printed_page": null,
+          "relevance_note": "Candidat hybride lexical/vectoriel, sans garantie d'adéquation pédagogique. Préférences de profil ou de durée compatibles. Ressources indispensables ou prérequis non établis."
+        },
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "content": "clarifications[3]{description,source{document,pdf_page,printed_page}}:\n  تقدم الأعداد من 0 إلى 9 كخاصية مشتركة بين عدة مجموعات متقابلة ودون أي ترتيب ودون استنتاج عدد من آخر.,official_program_degree_1.pdf,57,58\n  يرتكز التجميع المنتظم على اختيار مجموعات تسمح باستعمال منزلتين فقط عند الترقيم.,official_program_degree_1.pdf,57,58\n  يتم تفكيك الأعداد ذات رقمين وفقا للصيغة القانونية، أو بتفكيك الآحاد، أو العشرات، أو الآحاد والعشرات معا.,official_program_degree_1.pdf,57,58\ncompetency_component: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد\nid: G1_MATH_NUMBERS\nsource:\n  document: official_program_degree_1.pdf\n  pdf_page: 57\n  printed_page: 58\nsource_pages[1]: 57\ntitle: الأعداد والترقيم",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "country": "TN",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "source_type": "official_curriculum",
+            "title": "الأعداد والترقيم",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_type": "unit",
+            "printed_page": 58,
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "unit_id": "G1_MATH_NUMBERS",
+            "subject": "mathematics",
+            "grade": 1,
+            "language": "ar",
+            "pdf_page": 57
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "pdf_page": 57,
+            "printed_page": 58
+          },
+          "printed_page": 58,
+          "relevance_note": null
+        },
+        {
+          "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+          "content": "criterion: التأويل الملائم\nindicators[4]: استعمال المعطيات المناسبة,اختيار العملية المناسبة,إعطاء مدلول لنتيجة عملية,استعمال المجموعات ومكوناتها",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+          "source_type": "official_curriculum",
+          "metadata": {
+            "pdf_page": 62,
+            "source_type": "official_curriculum",
+            "country": "TN",
+            "chunk_type": "assessment_criterion",
+            "language": "ar",
+            "grade": 1,
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "subject": "mathematics",
+            "printed_page": 63,
+            "title": "التأويل الملائم"
+          },
+          "distance": null,
+          "score": null,
+          "source_ref": {
+            "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon",
+            "document_id": "TN_PRIMARY_G1_MATH",
+            "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "pdf_page": 62,
+            "printed_page": 63
+          },
+          "printed_page": 63,
+          "relevance_note": null
+        }
+      ],
+      "limitations": [
+        "Pedagogical results are compatibility candidates; final selection belongs to the Pedagogy Agent.",
+        "Context budget enforced by omitting whole documentary items; objective contents were never split.",
+        "Knowledge retrieval completed deterministically without an LLM."
+      ],
+      "tool_traces": [
+        {
+          "tool": "load_curriculum",
+          "arguments": {},
+          "status": "success",
+          "chunk_ids": [
+            "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93"
+          ],
+          "error": null
+        },
+        {
+          "tool": "retrieve_curriculum",
+          "arguments": {},
+          "status": "success",
+          "chunk_ids": [
+            "033c1571d05c3ebf785083f0b66cb7bfd5d0e996e78f19ecc5a0e0eefc4f6c0d",
+            "185c5c013b269206a5d4b8eda4bd8547622d24204a2ccabb8f597ffebf95cbe6",
+            "1e571465402c17a78c6c790e7f8534fff791f03be0ee5379e5a893965c97ef00",
+            "1edf672381040680cb118c4c15d04b74b89613e932ceca8b507c3bdab6092f68",
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+            "6de6f871ee8269e50ed121fd74be3f0b19f07c7a2f979c873cf9d1f63855595e",
+            "6e64a97fcd07c1305a0264c4803ac1f81471f688fbfcb00f90dd19e541c5de10",
+            "864e64bd0c34ed26a62e250a28f4f4308833e2757d7974be06e5906869cce60a",
+            "8b25197c1351bb980cc1439e936136ad67eaf63dab60316f253588885776553b",
+            "bb9b3bcb73f391cbb3e5c314b68aa93dd1720a65bc6b2ba98a1a954d1e9f1e7b",
+            "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+            "ee6916a9f48478f1cce7b95379066fd98eaec73e74cea5282b597153ccfedae8"
+          ],
+          "error": null
+        },
+        {
+          "tool": "retrieve_pedagogy",
+          "arguments": {
+            "query": "topic: الجمع دون احتفاظ\nofficial_objectives[4]:\n  - contents[5]: مجموع عددين أو أكثر,الكتابات الجمعية,خاصيات الجمع (التبديلية، التجميعية، أثر الصفر),جدول بيتاغور للجمع,آلية الجمع دون احتفاظ\n    description: إجراء عمليات جمع\n    learning_stage: learning\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 58\n      printed_page: 59\n  - contents[1]: مكمل عدد معلوم إلى آخر\n    description: إيجاد مكمل عدد معلوم إلى آخر\n    learning_stage: learning\n    note: المكمل هو المحتوى الوحيد المشار إليه بعلامة × للسنة الأولى ضمن هدف الطرح؛ لا تدرج الكتابة الطرحية أو آلية الطرح ضمن هذه السنة.\n    official_description: إجراء عمليات طرح (دون زيادة ولا تفكيك)\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 58\n      printed_page: 59\n  - contents[6]: التجميع المنتظم,التجميع العشري,العدد,الرقم,رقم الآحاد,رقم العشرات\n    description: اعتماد التجميع المنتظم قصد تقدير كم مجموعة والتعبير عنه كتابيا بواسطة جدول المنازل\n    learning_stage: learning\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 57\n      printed_page: 58\n  - additional_sources[1]{document,pdf_page,printed_page}:\n      official_program_degree_1.pdf,59,60\n    contents[9]: العدد الذي يسبق مباشرة عددا مقدما والعدد الذي يليه مباشرة,أعداد أكبر من عدد معلوم أو أصغر منه,الأعداد المحصورة بين عددين معلومين,العد التصاعدي والعد التنازلي حسب خطوة منتظمة,\"مجموع عددين: أحد العددين عقد والآخر أصغر من 10\",\"مجموع عددين: كل من العددين عقد\",\"مجموع عددين: أحد العددين عقد والآخر ذو رقمين\",عددان مجهولان ومجموعهما معلوم (مثل 9 = ... + ...),مجموع قيم قطع نقدية\n    description: إنجاز عمليات ذهنيا\n    learning_stage: learning\n    source:\n      document: official_program_degree_1.pdf\n      pdf_page: 58\n      printed_page: 59\n    source_pages[2]: 58,59\n    unmarked_contents:\n      contents[2]: \"مجموع عددين: المجموع أصغر من 10\",\"مجموع عددين: المجموع أصغر من 20\"\n      note: وردت الحالتان دون علامة في عمودي السنتين؛ تحفظان للمراجعة ولا تعدان محتوى مؤكدا بعلامة ×.\n      source:\n        document: official_program_degree_1.pdf\n        pdf_page: 59\n        printed_page: 60\ncompetencies[4]: حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد,حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد,حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد,حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد\nclass_profile: heterogeneous; beginners who can count small quantities\nduration_minutes: 35\nresources[3]: board,counters,paper\ninstructions: استخدم أمثلة بسيطة ضمن الأعداد إلى 9، ووضّح الجمع بعدّ مجموعتين. أنشئ درسا موجزا وتمرينين مع الإجابات، دون معلومات شخصية."
+          },
+          "status": "success",
+          "chunk_ids": [
+            "2ce06a8ad90a09cd758f667bbdda60dc81fdc81ca1c087826c2f5337f4a60cbe",
+            "534dc22c162e312a4c74d62a98f439bd1586f45b2de229cd2134dd1ac3a223bc",
+            "55a43473d20dc66799365cbf2eff16d78fb291ad90a5fe0bd76a6a93483b950a",
+            "883dec54b2cefab01d28dbfd1de1b00c09ff0c73c338e9b617ff242b6c36d796",
+            "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+            "c6c3d4db06e8a2a341d774faec35a6e9c9c6cc3889101337567f6aa9902486c0"
+          ],
+          "error": null
+        },
+        {
+          "tool": "query_knowledge_graph",
+          "arguments": {
+            "chunk_ids": [
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60"
+            ]
+          },
+          "status": "success",
+          "chunk_ids": [],
+          "error": null
+        }
+      ]
+    },
+    "pedagogical_plan": {
+      "status": "success",
+      "generation_mode": "ollama",
+      "lesson_title": "الجمع دون احتفاظ",
+      "terminal_competencies": [
+        "حل وضعيات مشكل دالة إنماء للاستدلال الرياضي"
+      ],
+      "session_competency": "حل وضعيات مشكل دالة بتوظيف العمليات على الأعداد",
+      "learning_objectives": [
+        {
+          "objective_id": "obj_001",
+          "description": "إجراء عمليات جمع بسيطة دون احتفاظ",
+          "official_objective": "إجراء عمليات جمع",
+          "official_chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "bloom_candidates": [],
+          "status": "proposed"
+        }
+      ],
+      "prerequisites": [],
+      "teaching_approaches": [
+        {
+          "name": "التعلم النشط",
+          "description": "استخدام العداد واللوحة بشكل تفاعلي",
+          "evidence": "تفاعل المتعلمين مع العداد",
+          "alignment": "يدعم الفهم الملموس للمفهوم"
+        },
+        {
+          "name": "التعلم التعاوني",
+          "description": "مشاركة الإجابات وتصحيح جماعي",
+          "evidence": "رفع اليد للتحقق",
+          "alignment": "يعزز التواصل والتعلم من الأقران"
+        }
+      ],
+      "materials": [
+        "لوحة",
+        "عداد",
+        "ورق"
+      ],
+      "lesson_phases": [
+        {
+          "phase_id": "BEGINNING",
+          "phase_type": "direct_instruction",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "duration_minutes": 10,
+          "teacher_actions": [
+            "عرض مثال بسيط على اللوحة",
+            "شرح مفهوم المجموعتين",
+            "إظهار كيفية العد"
+          ],
+          "learner_actions": [
+            "استخدام العداد للجمع",
+            "كتابة العملية",
+            "مقارنة مع النتيجة"
+          ],
+          "resources": [
+            "board",
+            "counters"
+          ],
+          "expected_result": "فهم مفهوم الجمع دون احتفاظ",
+          "formative_check": "رفع يد للتحقق"
+        },
+        {
+          "phase_id": "DURING",
+          "phase_type": "guided_practice",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "duration_minutes": 15,
+          "teacher_actions": [
+            "توزيع التمرينين",
+            "تدوير بين المتعلمين",
+            "تصحيح جماعي"
+          ],
+          "learner_actions": [
+            "حل التمرين الأول",
+            "مشاركة الإجابات",
+            "حل التمرين الثاني"
+          ],
+          "resources": [
+            "paper",
+            "counters"
+          ],
+          "expected_result": "تطبيق المفهوم على تمرينين",
+          "formative_check": "تصحيح جماعي"
+        },
+        {
+          "phase_id": "END",
+          "phase_type": "assessment",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "duration_minutes": 10,
+          "teacher_actions": [
+            "توزيع تمرين تقييمي",
+            "تجميع الإجابات",
+            "تلخيص الدرس"
+          ],
+          "learner_actions": [
+            "حل تمرين تقييمي",
+            "مراجعة ما تم تعلمه"
+          ],
+          "resources": [
+            "paper"
+          ],
+          "expected_result": "تقييم فردي وتلخيص",
+          "formative_check": "تقييم فردي"
+        }
+      ],
+      "teacher_actions": [
+        "عرض مثال بسيط على اللوحة",
+        "شرح مفهوم المجموعتين",
+        "إظهار كيفية العد",
+        "توزيع التمرينين",
+        "تدوير بين المتعلمين",
+        "تصحيح جماعي",
+        "توزيع تمرين تقييمي",
+        "تجميع الإجابات",
+        "تلخيص الدرس"
+      ],
+      "learner_actions": [
+        "استخدام العداد للجمع",
+        "كتابة العملية",
+        "مقارنة مع النتيجة"
+      ],
+      "formative_checkpoints": [
+        "بعد كل مثال: رفع يد للتحقق",
+        "تمرين 1: تصحيح جماعي",
+        "تمرين 2: تقييم فردي"
+      ],
+      "differentiation_plan": {
+        "support": "استخدام العداد واللوحة بشكل مكثف",
+        "extension": "تطبيقات حياتية بسيطة"
+      },
+      "source_refs": [
+        "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+        "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+        "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+        "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+        "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+      ],
+      "limitations": []
+    },
+    "lesson_content": {
+      "status": "success",
+      "generation_mode": "ollama",
+      "student_facing_title": "الجمع دون احتفاظ",
+      "sections": [
+        {
+          "section_id": "sec_001",
+          "phase_id": "BEGINNING",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "title": "مفهوم الجمع دون احتفاظ",
+          "explanations": [
+            "الجمع دون احتفاظ هو جمع عددين أو أكثر بحيث لا يتجاوز المجموع 9",
+            "نستخدم العداد للعدّ: نعد المجموعة الأولى ثم نعد المجموعة الثانية",
+            "نكتب العملية: 3 + 4 = 7",
+            "الجمع تبديلي: 3 + 4 = 4 + 3 = 7",
+            "الجمع تجميعي: (2 + 3) + 1 = 2 + (3 + 1) = 6"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        },
+        {
+          "section_id": "sec_002",
+          "phase_id": "DURING",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "title": "تمرين تطبيق",
+          "explanations": [
+            "تمرين 1: عدّ مجموعتين من العداد: 3 و 4، اكتب العملية",
+            "تمرين 2: عدّ مجموعتين من العداد: 5 و 2، اكتب العملية",
+            "تصحيح جماعي للإجابات مع التأكيد على كتابة العملية"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+            "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93"
+          ]
+        },
+        {
+          "section_id": "sec_003",
+          "phase_id": "END",
+          "objective_ids": [
+            "obj_001"
+          ],
+          "title": "تقييم وتلخيص",
+          "explanations": [
+            "تمرين تقييمي: عدّ مجموعتين: 6 و 3، اكتب العملية",
+            "مراجعة سريعة لمفهوم الجمع دون احتفاظ",
+            "تلخيص الدرس مع التأكيد على استخدام العداد"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "worked_examples": [
+        {
+          "example_id": "we_001",
+          "problem": "3 + 4 = ?",
+          "steps": [
+            "نعد المجموعة الأولى: 3",
+            "نعد المجموعة الثانية: 4",
+            "نجمع المجموعتين معاً: 3 + 4 = 7"
+          ],
+          "answer": 7,
+          "objective_id": "obj_001",
+          "phase_id": "BEGINNING"
+        },
+        {
+          "example_id": "we_002",
+          "problem": "5 + 2 = ?",
+          "steps": [
+            "نعد المجموعة الأولى: 5",
+            "نعد المجموعة الثانية: 2",
+            "نجمع المجموعتين معاً: 5 + 2 = 7"
+          ],
+          "answer": 7,
+          "objective_id": "obj_001",
+          "phase_id": "DURING"
+        }
+      ],
+      "guided_practice": [
+        {
+          "activity_id": "gp_001",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "variant": "standard",
+          "instruction": "Count two groups of counters: 3 and 4. Write the addition sentence.",
+          "problem": {
+            "operands": [
+              3,
+              4
+            ],
+            "operation": "addition",
+            "expected_answer": 7
+          },
+          "resources": [
+            "counters",
+            "paper"
+          ],
+          "duration_minutes": 5,
+          "success_indicator": "Correct addition sentence and answer",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        },
+        {
+          "activity_id": "gp_002",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "variant": "standard",
+          "instruction": "Count two groups: 5 and 2. Write the addition sentence.",
+          "problem": {
+            "operands": [
+              5,
+              2
+            ],
+            "operation": "addition",
+            "expected_answer": 7
+          },
+          "resources": [
+            "counters",
+            "paper"
+          ],
+          "duration_minutes": 5,
+          "success_indicator": "Correct addition sentence and answer",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "key_takeaways": [
+        "جمع عددين دون احتفاظ يعني جمع المجموعتين معاً",
+        "نستخدم العداد للعدّ والتأكد من النتيجة",
+        "الجمع تبديلي: 3 + 4 = 4 + 3",
+        "الجمع تجميعي: (2 + 3) + 1 = 2 + (3 + 1)",
+        "أثر الصفر: 5 + 0 = 5"
+      ],
+      "visual_requests": [
+        {
+          "visual_id": "vg_001",
+          "objective_id": "obj_001",
+          "type": "concept_graph",
+          "description": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+          "data": {
+            "nodes": [
+              {
+                "id": "addition_concept",
+                "label": "Addition Without Carrying"
+              },
+              {
+                "id": "counting_groups",
+                "label": "Counting Two Groups"
+              },
+              {
+                "id": "place_value",
+                "label": "Place Value (Units)"
+              },
+              {
+                "id": "commutative_property",
+                "label": "Commutative Property"
+              },
+              {
+                "id": "associative_property",
+                "label": "Associative Property"
+              },
+              {
+                "id": "zero_property",
+                "label": "Zero Property"
+              },
+              {
+                "id": "addition_table",
+                "label": "Addition Table"
+              }
+            ],
+            "edges": [
+              {
+                "source": "addition_concept",
+                "target": "counting_groups",
+                "label": "uses"
+              },
+              {
+                "source": "counting_groups",
+                "target": "place_value",
+                "label": "relies on"
+              },
+              {
+                "source": "addition_concept",
+                "target": "commutative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "associative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "zero_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "addition_table",
+                "label": "supported by"
+              }
+            ],
+            "origin": "proposed_teaching_adaptation",
+            "source_refs": [
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+            ],
+            "data_from": "lesson_content.concept_map_spec"
+          },
+          "required": true
+        }
+      ],
+      "concept_map_spec": {
+        "title": "Concept Map: Addition Without Carrying",
+        "nodes": [
+          {
+            "id": "addition_concept",
+            "label": "Addition Without Carrying"
+          },
+          {
+            "id": "counting_groups",
+            "label": "Counting Two Groups"
+          },
+          {
+            "id": "place_value",
+            "label": "Place Value (Units)"
+          },
+          {
+            "id": "commutative_property",
+            "label": "Commutative Property"
+          },
+          {
+            "id": "associative_property",
+            "label": "Associative Property"
+          },
+          {
+            "id": "zero_property",
+            "label": "Zero Property"
+          },
+          {
+            "id": "addition_table",
+            "label": "Addition Table"
+          }
+        ],
+        "edges": [
+          {
+            "source": "addition_concept",
+            "target": "counting_groups",
+            "label": "uses"
+          },
+          {
+            "source": "counting_groups",
+            "target": "place_value",
+            "label": "relies on"
+          },
+          {
+            "source": "addition_concept",
+            "target": "commutative_property",
+            "label": "demonstrates"
+          },
+          {
+            "source": "addition_concept",
+            "target": "associative_property",
+            "label": "demonstrates"
+          },
+          {
+            "source": "addition_concept",
+            "target": "zero_property",
+            "label": "demonstrates"
+          },
+          {
+            "source": "addition_concept",
+            "target": "addition_table",
+            "label": "supported by"
+          }
+        ]
+      },
+      "source_refs": [
+        "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+        "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+        "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+        "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+        "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+      ],
+      "limitations": []
+    },
+    "visual_assets": {
+      "status": "success",
+      "diagrams": [],
+      "concept_graph": {
+        "asset_id": "asset_ccca105968353807e93cd6fa",
+        "visual_id": "vg_001",
+        "objective_id": "obj_001",
+        "type": "concept_graph",
+        "asset_path": "data/assets/asset_ccca105968353807e93cd6fa.png",
+        "description": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+        "alt_text": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+        "source": {
+          "kind": "mcp_mermaid",
+          "tool": "render",
+          "mermaid": "flowchart TD\n  n0[\"Addition Without Carrying\"]\n  n1[\"Counting Two Groups\"]\n  n2[\"Place Value (Units)\"]\n  n3[\"Commutative Property\"]\n  n4[\"Associative Property\"]\n  n5[\"Zero Property\"]\n  n6[\"Addition Table\"]\n  n0 -->|\"uses\"| n1\n  n1 -->|\"relies on\"| n2\n  n0 -->|\"demonstrates\"| n3\n  n0 -->|\"demonstrates\"| n4\n  n0 -->|\"demonstrates\"| n5\n  n0 -->|\"supported by\"| n6",
+          "input_data": {
+            "nodes": [
+              {
+                "id": "addition_concept",
+                "label": "Addition Without Carrying"
+              },
+              {
+                "id": "counting_groups",
+                "label": "Counting Two Groups"
+              },
+              {
+                "id": "place_value",
+                "label": "Place Value (Units)"
+              },
+              {
+                "id": "commutative_property",
+                "label": "Commutative Property"
+              },
+              {
+                "id": "associative_property",
+                "label": "Associative Property"
+              },
+              {
+                "id": "zero_property",
+                "label": "Zero Property"
+              },
+              {
+                "id": "addition_table",
+                "label": "Addition Table"
+              }
+            ],
+            "edges": [
+              {
+                "source": "addition_concept",
+                "target": "counting_groups",
+                "label": "uses"
+              },
+              {
+                "source": "counting_groups",
+                "target": "place_value",
+                "label": "relies on"
+              },
+              {
+                "source": "addition_concept",
+                "target": "commutative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "associative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "zero_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "addition_table",
+                "label": "supported by"
+              }
+            ],
+            "origin": "proposed_teaching_adaptation",
+            "source_refs": [
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+            ],
+            "data_from": "lesson_content.concept_map_spec"
+          },
+          "content_hash": "74c4ee6ba6ee3df82db2f1148106edd133c033b2422dcff9f2f75463abc8422b"
+        },
+        "license": "original",
+        "validation_status": "needs_teacher_review"
+      },
+      "unavailable_assets": [],
+      "asset_errors": [],
+      "tool_traces": [
+        {
+          "tool": "render_concept_graph",
+          "visual_id": "vg_001",
+          "status": "success"
+        }
+      ],
+      "generation_mode": "ollama",
+      "visual_requests": [
+        {
+          "visual_id": "vg_001",
+          "objective_id": "obj_001",
+          "type": "concept_graph",
+          "description": "Concept map showing the relationship between addition concept, counting groups, place value, and properties",
+          "data": {
+            "nodes": [
+              {
+                "id": "addition_concept",
+                "label": "Addition Without Carrying"
+              },
+              {
+                "id": "counting_groups",
+                "label": "Counting Two Groups"
+              },
+              {
+                "id": "place_value",
+                "label": "Place Value (Units)"
+              },
+              {
+                "id": "commutative_property",
+                "label": "Commutative Property"
+              },
+              {
+                "id": "associative_property",
+                "label": "Associative Property"
+              },
+              {
+                "id": "zero_property",
+                "label": "Zero Property"
+              },
+              {
+                "id": "addition_table",
+                "label": "Addition Table"
+              }
+            ],
+            "edges": [
+              {
+                "source": "addition_concept",
+                "target": "counting_groups",
+                "label": "uses"
+              },
+              {
+                "source": "counting_groups",
+                "target": "place_value",
+                "label": "relies on"
+              },
+              {
+                "source": "addition_concept",
+                "target": "commutative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "associative_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "zero_property",
+                "label": "demonstrates"
+              },
+              {
+                "source": "addition_concept",
+                "target": "addition_table",
+                "label": "supported by"
+              }
+            ],
+            "origin": "proposed_teaching_adaptation",
+            "source_refs": [
+              "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+              "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+              "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+              "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+              "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+            ],
+            "data_from": "lesson_content.concept_map_spec"
+          },
+          "required": true
+        }
+      ]
+    },
+    "assessment": {
+      "status": "success",
+      "generation_mode": "ollama",
+      "differentiated_activities": [
+        {
+          "activity_id": "activity_001",
+          "objective_id": "obj_001",
+          "phase_id": "BEGINNING",
+          "variant": "support",
+          "instruction": "استخدم العداد للجمع: 3 + 4 = ؟",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              3,
+              4
+            ]
+          },
+          "resources": [
+            "board",
+            "counters"
+          ],
+          "duration_minutes": 10,
+          "success_indicator": "المتعلم يستخدم العداد للعدّ ويحصل على النتيجة 7",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        },
+        {
+          "activity_id": "activity_002",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "variant": "extension",
+          "instruction": "استخدم العداد للجمع: 5 + 2 = ؟",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              5,
+              2
+            ]
+          },
+          "resources": [
+            "paper",
+            "counters"
+          ],
+          "duration_minutes": 15,
+          "success_indicator": "المتعلم يكتب العملية ويحصل على النتيجة 7",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "formative_assessments": [
+        {
+          "activity_id": "activity_003",
+          "objective_id": "obj_001",
+          "phase_id": "END",
+          "variant": "standard",
+          "instruction": "حل تمرين تقييمي: 2 + 3 = ؟",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              2,
+              3
+            ]
+          },
+          "resources": [
+            "paper"
+          ],
+          "duration_minutes": 10,
+          "success_indicator": "المتعلم يحل التمرين ويحصل على النتيجة 5",
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ]
+        }
+      ],
+      "answer_keys": [
+        {
+          "activity_id": "activity_001",
+          "expected_answer": 7,
+          "explanation": "3 + 4 = 7",
+          "provenance": "computed"
+        },
+        {
+          "activity_id": "activity_002",
+          "expected_answer": 7,
+          "explanation": "5 + 2 = 7",
+          "provenance": "computed"
+        },
+        {
+          "activity_id": "activity_003",
+          "expected_answer": 5,
+          "explanation": "2 + 3 = 5",
+          "provenance": "computed"
+        }
+      ],
+      "success_criteria": [
+        {
+          "id": "sc_001",
+          "description": "المتعلم يستخدم العداد للجمع دون احتفاظ",
+          "evidence": "استخدام العداد للحصول على النتيجة الصحيحة"
+        },
+        {
+          "id": "sc_002",
+          "description": "المتعلم يكتب العملية الرياضية بشكل صحيح",
+          "evidence": "كتابة العملية 3 + 4 = 7 بشكل صحيح"
+        },
+        {
+          "id": "sc_003",
+          "description": "المتعلم يفهم مفهوم المجموعتين",
+          "evidence": "شرح كيفية جمع المجموعتين معاً"
+        }
+      ],
+      "observation_grid": {
+        "rows": []
+      },
+      "feedback_templates": [
+        "إجابة صحيحة! 3 + 4 = 7. استخدم العداد للتأكد.",
+        "إجابة صحيحة! 5 + 2 = 7. رائع!",
+        "تذكر أن الجمع تبديلي: 3 + 4 = 4 + 3"
+      ],
+      "remediation_activities": [
+        {
+          "activity_id": "remediation_001",
+          "duration_minutes": 10,
+          "instruction": "استخدم العداد للجمع: 1 + 1 = ؟",
+          "objective_id": "obj_001",
+          "phase_id": "BEGINNING",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              1,
+              1
+            ]
+          },
+          "resources": [
+            "board",
+            "counters"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ],
+          "success_indicatoor": "المتعلم يستخدم العداد للعدّ ويحصل على النتيجة 2",
+          "variant": "support"
+        }
+      ],
+      "transfer_activities": [
+        {
+          "activity_id": "transfer_001",
+          "duration_minutes": 10,
+          "instruction": "استخدم العداد للجمع: 6 + 1 = ؟",
+          "objective_id": "obj_001",
+          "phase_id": "DURING",
+          "problem": {
+            "operation": "addition",
+            "operands": [
+              6,
+              1
+            ]
+          },
+          "resources": [
+            "paper",
+            "counters"
+          ],
+          "source_refs": [
+            "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c"
+          ],
+          "success_indicatoor": "المتعلم يحل التمرين ويحصل على النتيجة 7",
+          "variant": "standard"
+        }
+      ],
+      "source_refs": [
+        "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+        "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+        "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+        "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+        "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b"
+      ],
+      "limitations": [
+        "Arithmetic keys and equations were computed locally from the generated operands; unreferenced model keys were removed."
+      ]
+    },
+    "validation_report": {
+      "status": "ready_for_review",
+      "checks": [
+        {
+          "code": "phase_duration",
+          "passed": true,
+          "expected": 35,
+          "actual": 35
+        },
+        {
+          "code": "arithmetic_key",
+          "activity_id": "activity_001",
+          "passed": true
+        },
+        {
+          "code": "arithmetic_key",
+          "activity_id": "activity_002",
+          "passed": true
+        },
+        {
+          "code": "arithmetic_key",
+          "activity_id": "activity_003",
+          "passed": true
+        },
+        {
+          "code": "visual_requests",
+          "passed": true,
+          "requested": [
+            "vg_001"
+          ],
+          "generated": [
+            "vg_001"
+          ]
+        }
+      ],
+      "issues": [],
+      "source_trace": [
+        {
+          "chunk_id": "fe579627adacd2d874fc16518a13d8da225f7b47d3eb7e5119c31683f595ef93",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        },
+        {
+          "chunk_id": "41c24279a0da6aa945eef650e1cbe8dfe5d1e4547bc8c80f1fc9f749ce494f5c",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        },
+        {
+          "chunk_id": "a6f55c56562f230a8e9c58c331c23dc5e49007164460b097747f132f89a0b27b",
+          "source_path": "pedagogy/formative_assessment/methods.toon"
+        },
+        {
+          "chunk_id": "4ea7ef2af0442762e6de502d20f56c050077b1ac43a3f7c99717d71c912c1f87",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        },
+        {
+          "chunk_id": "edd5c9451403cb7ce7448d54637b72f5914c741d42bcd226adf424e9c2868a60",
+          "source_path": "tunisia/primary/grade_1/mathematics/curriculum.toon"
+        }
+      ],
+      "revision_targets": [],
+      "teacher_review_required": true,
+      "summary_fr": "Aucun problème bloquant."
+    }
+  },
+  "agent_errors": {}
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PedagoAI · Lesson Studio</title>
+  <link rel="stylesheet" href="/static/styles.css"><script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="PedagoAI home"><span class="brand-mark">P<span>·</span></span><span>Pedago<span class="blue">AI</span><small>LESSON STUDIO</small></span></a><div class="runtime"><span class="dot"></span><span id="runtime">Connecting to backend…</span></div></header>
+  <main class="workspace">
+    <aside class="form-card">
+      <div class="eyebrow">YOUR NEXT LESSON</div><h1>Start with a topic.</h1><p class="muted intro">Turn your teaching goals into a sourced, structured lesson.</p>
+      <form id="lesson-form">
+        <label for="subject">Subject</label><select id="subject" name="subject"><option value="mathematics">Mathematics</option><option value="science">Science</option><option value="arabic">Arabic</option></select>
+        <label for="topic">Course topic <span class="required">*</span></label><input id="topic" name="topic" value="الجمع دون احتفاظ" dir="auto" required placeholder="What will your students learn?">
+        <div class="form-row"><div><label for="grade">Student level</label><select id="grade"><option value="1">Primary · Grade 1</option></select></div><div><label for="duration">Duration <span class="muted">(min)</span></label><input id="duration" type="number" min="1" value="35" required></div></div>
+        <label for="language">Lesson language</label><select id="language"><option value="ar">Arabic · العربية</option><option value="fr">French · Français</option></select>
+        <label for="objectives">Requested learning objectives <span class="optional">optional</span></label><textarea id="objectives" rows="2" dir="auto" placeholder="What should learners be able to do?"></textarea><p class="field-note">Added as teacher preferences. Official objectives come from the retrieved curriculum.</p>
+        <label for="profile">Class profile <span class="optional">optional</span></label><input id="profile" value="heterogeneous" placeholder="e.g. beginners, mixed levels" dir="auto">
+        <label for="resources">Available resources</label><input id="resources" value="board, counters, paper" placeholder="Separate items with commas" dir="auto">
+        <label for="preferences">Teaching preferences <span class="optional">optional</span></label><textarea id="preferences" rows="2" dir="auto" placeholder="Approaches, constraints or additional instructions"></textarea>
+        <label class="checkbox"><input id="mermaid" type="checkbox" checked><span>Include a required Mermaid diagram</span></label>
+        <div id="form-error" class="alert error" role="alert" hidden></div>
+        <button id="generate" class="primary" type="submit"><span id="generate-icon">↗</span><span id="generate-label">Generate lesson</span></button>
+        <p class="form-foot">Grade 1 curriculum · Teacher review required</p>
+      </form>
+    </aside>
+    <section class="main-column">
+      <div class="page-heading"><div><div class="eyebrow">WORKSPACE</div><h2>Your lesson, step by step.</h2><p class="muted">Follow the agents from source retrieval to final checks.</p></div><span id="run-badge" class="pill">Ready to begin</span></div>
+      <div id="run-alert" class="alert" role="status" hidden></div><button id="retry" class="secondary retry" hidden>Retry failed steps</button>
+      <section class="card workflow"><div class="section-heading"><h3>Agent workflow</h3><span id="workflow-count" class="muted small">0 of 6 completed</span></div><div id="agents" class="agents-grid"></div><div class="workflow-footer"><span><span class="live-dot"></span> Live LangGraph events</span><span id="run-time">Waiting for a lesson request</span></div></section>
+      <section class="metrics-strip" aria-label="Experiment summary"><div><span>Total time</span><strong id="metric-time">—</strong></div><div><span>Recorded tokens</span><strong id="metric-tokens">—</strong></div><div><span>Recorded cost</span><strong id="metric-cost">—</strong></div><div><span>Tool / MCP calls</span><strong id="metric-tools">—</strong></div></section>
+      <section class="card results-card"><div class="section-heading"><div><h3>Lesson results</h3><p class="muted small" id="result-note">Your generated materials will appear here.</p></div><button id="download" class="secondary" disabled>Download JSON</button></div>
+        <div class="tabs" role="tablist" aria-label="Lesson results">
+          <button role="tab" id="tab-knowledge" aria-controls="panel-knowledge" aria-selected="true" data-tab="knowledge">Knowledge & sources</button><button role="tab" id="tab-strategies" aria-controls="panel-strategies" aria-selected="false" tabindex="-1" data-tab="strategies">Strategies</button><button role="tab" id="tab-lesson" aria-controls="panel-lesson" aria-selected="false" tabindex="-1" data-tab="lesson">Plan & content</button><button role="tab" id="tab-visuals" aria-controls="panel-visuals" aria-selected="false" tabindex="-1" data-tab="visuals">Visuals</button><button role="tab" id="tab-exercises" aria-controls="panel-exercises" aria-selected="false" tabindex="-1" data-tab="exercises">Exercises</button><button role="tab" id="tab-validation" aria-controls="panel-validation" aria-selected="false" tabindex="-1" data-tab="validation">Validation</button>
+        </div>
+        <div class="panels"><div id="panel-knowledge" role="tabpanel" aria-labelledby="tab-knowledge"></div><div id="panel-strategies" role="tabpanel" aria-labelledby="tab-strategies" hidden></div><div id="panel-lesson" role="tabpanel" aria-labelledby="tab-lesson" hidden></div><div id="panel-visuals" role="tabpanel" aria-labelledby="tab-visuals" hidden></div><div id="panel-exercises" role="tabpanel" aria-labelledby="tab-exercises" hidden></div><div id="panel-validation" role="tabpanel" aria-labelledby="tab-validation" hidden></div></div>
+      </section>
+      <details class="card experiment" open><summary>Experiment details <span class="muted small">Actual execution metrics</span></summary><div class="table-scroll"><table><thead><tr><th>Agent</th><th>Provider / model</th><th>Time</th><th>Input / output tokens</th><th>Cost · USD</th><th>Tools</th></tr></thead><tbody id="metrics-body"></tbody></table></div><p class="metrics-note">Metrics include retries. Unavailable telemetry is shown as —. Local Ollama has no API generation charge.</p><div id="calls"></div><div id="errors"></div></details>
+      <footer class="page-footer">PedagoAI · Sources first. Teacher judgment always.</footer>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+schema_version: 1.0.0
+generation_mode: ollama
+storage:
+  graph: data/graph/knowledge.sqlite3
+  assets: data/assets
+limits:
+  generation_timeout_seconds: 180
+  max_automatic_revision_rounds: 2
+  graph_max_hops: 1
+  graph_max_nodes: 20
+  graph_max_edges: 24
+agent_budgets[4]{id,max_output_tokens,max_tool_calls}:
+  pedagogy_agent,4500,1
+  content_agent,5000,1
+  assessment_agent,4000,1
+  visual_agent,2500,8

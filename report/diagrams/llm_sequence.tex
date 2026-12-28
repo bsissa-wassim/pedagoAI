@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \x/\name in {0/Agent,4/Generator,8/Ollama,12/Contracts}{
+  \node[dark,text width=24mm,minimum height=9mm] at (\x,0) {\name};
+  \draw[dashed,line] (\x,-.6)--(\x,-6.9);
+}
+\draw[arr] (0,-1)--node[lab,above]{payload + output type}(4,-1);
+\node[note,text width=35mm] at (4,-1.65) {Compact context; bind source enums; role prompt};
+\draw[arr] (4,-2.6)--node[lab,above]{POST /api/chat: messages + format=schema}(8,-2.6);
+\draw[arr] (8,-3.1)--node[lab,above]{JSON completion + usage}(4,-3.1);
+\draw[arr] (4,-3.9)--node[lab,above]{GET /api/ps}(8,-3.9);
+\draw[arr] (8,-4.6)--node[lab,above]{Model residency / VRAM}(4,-4.6);
+\draw[arr] (4,-5.3)--node[lab,above]{Parse + JSON Schema + Pydantic}(12,-5.3);
+\draw[arr] (12,-6)--node[lab,above]{Typed output or explicit error}(4,-6);
+\draw[arr] (4,-6.7)--node[lab,above]{Return validated object}(0,-6.7);
+\end{tikzpicture}

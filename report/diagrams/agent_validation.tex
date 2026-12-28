@@ -1,0 +1,9 @@
+\begin{tikzpicture}[node distance=7mm and 8mm]
+\node[box,text width=35mm] (i) {All specialist outputs};
+\node[ai,right=of i,text width=35mm] (a) {Pydantic boundary checks};
+\node[ai,right=of a,text width=35mm] (b) {Cross-output invariants};
+\node[dark,below=of b,text width=35mm] (o) {ValidationOutput};
+\node[box,left=of o,text width=35mm] (z) {Source / arithmetic / assets};
+\draw[arr] (i)--(a);\draw[arr] (a)--(b);
+\draw[arr] (b.south west)--(z.north east);\draw[arr] (z)--(o);
+\end{tikzpicture}

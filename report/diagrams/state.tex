@@ -1,0 +1,11 @@
+\begin{tikzpicture}[node distance=9mm and 13mm]
+\node[dark,text width=48mm,minimum height=60mm] (state) {WorkflowState\\[3mm]\footnotesize request\\knowledge\\pedagogical\_plan\\lesson\_content\\visual\_assets / assessment\\validation\_report\\revision\_context\\teacher\_decision / lesson\\agent\_errors};
+\node[ai,left=of state,yshift=19mm,text width=30mm] (k) {Knowledge\\writes knowledge};
+\node[ai,left=of state,yshift=-2mm,text width=30mm] (p) {Pedagogy / Content\\write plan / course};
+\node[ai,left=of state,yshift=-23mm,text width=30mm] (va) {Visual / Assessment\\write distinct keys};
+\node[box,right=of state,yshift=18mm,text width=30mm] (v) {Validation\\reads combined outputs};
+\node[box,right=of state,yshift=-6mm,text width=30mm] (r) {Revision router\\nulls dependent keys};
+\node[box,right=of state,yshift=-29mm,text width=30mm] (t) {Review / assembly\\draft + decision};
+\draw[arr] (k)--(state);\draw[arr] (p)--(state);\draw[arr] (va)--(state);
+\draw[arr] (state)--(v);\draw[arr] (r)--(state);\draw[arr] (state)--(t);
+\end{tikzpicture}

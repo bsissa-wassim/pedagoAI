@@ -1,0 +1,27 @@
+\page\section{Knowledge base construction and preprocessing}
+\subsection{Corpus-to-index pipeline}
+The active corpus consists of structured TOON files: official-program transcriptions and pedagogical reference material. A local Arabic curriculum PDF is a documentary source, not an online retrieval endpoint~\cite{curriculum}. The ingestion path reads TOON; no runtime OCR pipeline is implemented. The fidelity of the structured transcription still requires independent human audit.
+\fig{ingestion}{Implemented preprocessing and index construction. The graph is built separately from the same prepared chunks, rather than inferred by the LLM.}{fig:ingestion}{Parsing, chunking and enrichment precede encoding. Index synchronization embeds changed content, updates metadata separately and verifies writes before deleting obsolete entries. Source snapshots and embedding signatures prevent silent use of incompatible indexes.}
+\subsection{Consistency and provenance}
+The ingestion writer lock blocks simultaneous synchronization. A source snapshot records paths, sizes and modification timestamps; content and metadata hashes track stored records. Retrieval also checks collection ownership, chunk identity, registered source paths, content hashes and embedding signatures. These checks establish consistency with local files; they do not certify the original curriculum's authenticity.
+
+The graph stores its own source snapshot and returns a limitation when outdated. This explicit failure policy is preferable to inventing graph context, but graph and vector builds are separate operations and need coordinated maintenance.
+\src{backend/rag/pipeline.py; backend/rag/ingestion.py; backend/rag/knowledge_graph.py}
+
+\page\subsection{Document chunking and metadata enrichment}
+\fig{chunking}{Structural chunking with preserved ancestry. This is a schema-level example of the implemented data model, not a corpus measurement.}{fig:chunking}{Recognized collections define semantic boundaries: units, objectives, concepts, strategies, methods and criteria. Objectives retain their associated contents. Child chunks carry parent context so a short objective is not encoded without its curricular surroundings.}
+\textbf{Foundation and role.} Chunking defines the units retrieved and cited. Here the input is a parsed document tree; the output is deterministic \texttt{Chunk} records with typed payloads, ancestry and source references. This structure-aware choice preserves official objective boundaries and enables precise identifiers. It depends on recognized schemas and does not automatically segment arbitrary PDFs.
+
+\textbf{Metadata enrichment.} Input chunks and the applicability policy produce fields for grades, subjects, resources, class profiles, phases, prerequisites and Bloom candidates. Each known field records its evidence and origin. Extracted values are labelled verified relative to the local source; rule-derived and annotated values are proposed. Missing information remains unknown rather than becoming a fabricated fact.
+
+\begin{table}[H]\centering\small
+\caption{Metadata semantics used during retrieval.}\label{tab:metadata}
+\begin{tabularx}{\linewidth}{@{}p{28mm}YY@{}}\toprule
+Origin & Meaning & Advantage / limitation\\\midrule
+Extracted & Present in source or inherited scope & Traceable; correctness depends on source quality.\\
+Rule-based & Derived using configured vocabulary/rules & Repeatable; policy may overgeneralize.\\
+Annotated & Explicit local applicability annotation & Useful curation; remains a proposed interpretation.\\
+Unknown & No supported field value & Honest uncertainty; limits automatic filtering.\\\bottomrule
+\end{tabularx}
+\end{table}
+\src{backend/rag/chunking.py; backend/rag/metadata_enricher.py; config/pedagogy_applicability.toon}

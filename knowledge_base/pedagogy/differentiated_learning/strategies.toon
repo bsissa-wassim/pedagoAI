@@ -1,0 +1,234 @@
+schema_version: 1.0.0
+id: PEDAGOGY_DIFFERENTIATED_LEARNING
+title_fr: Pédagogie différenciée — première année primaire
+title_ar: البيداغوجيا الفارقية — السنة الأولى ابتدائي
+scope:
+  country: TN
+  education_level: primary
+  grade: 1
+  subjects[3]: mathematics,science,arabic
+  language: ar
+definition_fr: "Ajuster les conditions d'apprentissage aux besoins observés pour permettre aux élèves de progresser vers des objectifs communs. Adapter notamment le support, l'étayage, la tâche, l'organisation et, lorsque la compétence le permet, la forme de la production."
+definition_ar: تكييف ظروف التعلم تبعا للحاجات والمكتسبات الملاحظة لتمكين المتعلمين من التقدم نحو أهداف مشتركة، بتنويع السندات والدعم والمهام والتنظيم وطرق التعبير حين يسمح الهدف بذلك.
+sources[5]:
+  - id: TN_OFFICIAL_DEGREE_1
+    type: user_provided_official_curriculum
+    title: البرامج الرسمية للدرجة الأولى من التعليم الأساسي
+    document: official_program_degree_1.pdf
+    note_fr: "Programme fourni : notamment choix de situations adaptées à la maturité et au rythme en mathématiques, page PDF 52 / imprimée 53; objectifs et critères issus des fichiers curriculum."
+  - id: IRIS_DI
+    type: university_teaching_resource
+    organization: "Vanderbilt University, IRIS Center"
+    title: "Differentiated Instruction: Differentiate Instructional Elements"
+    url: "https://iris.peabody.vanderbilt.edu/module/di/cresource/q2/p04/"
+    note_fr: "Repères sur contenu, processus, produit et environnement."
+  - id: IRIS_DI_WRAP
+    type: university_teaching_resource
+    organization: "Vanderbilt University, IRIS Center"
+    title: "Differentiated Instruction: Wrap Up"
+    url: "https://iris.peabody.vanderbilt.edu/module/di/cwrap/"
+    note_fr: "Différenciation, évaluation continue et groupes flexibles."
+  - id: EEF_GROUPING
+    type: evidence_synthesis
+    organization: Education Endowment Foundation
+    title: Within class attainment grouping
+    url: "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/within-class-attainment-grouping"
+    note_fr: Groupes flexibles et soutien ciblé; éviter des regroupements figés.
+  - id: EEF_SCAFFOLDING
+    type: practice_guidance
+    organization: Education Endowment Foundation
+    title: Supporting high-quality teaching for pupils with SEND
+    url: "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/supporting-high-quality-teaching-for-pupils-with-SEND/"
+    note_fr: Appuis temporaires et ajustés; les stratégies générales ne constituent pas un diagnostic ni une prescription individuelle.
+local_refs[5]{id,path}:
+  PEDAGOGY_BLOOM_REVISED_COGNITIVE,pedagogy/bloom_taxonomy/taxonomy.toon
+  PEDAGOGY_COMPETENCY_BASED,pedagogy/competency_based/framework.toon
+  TN_PRIMARY_G1_MATH,tunisia/primary/grade_1/mathematics/curriculum.toon
+  TN_PRIMARY_G1_SCIENCE,tunisia/primary/grade_1/science/curriculum.toon
+  TN_PRIMARY_G1_ARABIC,tunisia/primary/grade_1/arabic/curriculum.toon
+dimensions[4]{id,label_fr,label_ar,description_ar}:
+  CONTENT,Contenu et accès,المحتوى وطرق النفاذ إليه,تكييف عرض المحتوى أو مقدار التدريب مع احترام المحتويات المقررة للسنة.
+  PROCESS,Processus,سيرورة التعلم,تنويع خطوات النشاط والمناولة والمساعدة والوقت بحسب الصعوبة.
+  PRODUCT,Production,الإنتاج,تنويع طريقة إظهار المكتسب إذا لم تكن طريقة التعبير نفسها موضوع التقييم.
+  ENVIRONMENT,Environnement,المحيط التعلمي,تنظيم الفضاء والجماعات والوسائل بما يتيح المشاركة الآمنة والفعالة.
+profiles_note_fr: "Les profils représentent des besoins momentanés pour un objectif donné, jamais des catégories stables d'élèves. Sans données, proposer les trois variantes et laisser l'enseignant décider après observation."
+profiles[3]{id,label_fr,label_ar,trigger_ar,goal_ar}:
+  SUPPORT,Accompagnement renforcé,دعم موجه,تظهر صعوبة في المكتسبات السابقة أو فهم التعليمة أو إنجاز المهمة باستقلالية.,الوصول إلى الهدف المشترك بدعم تدريجي ثم التحقق من الإنجاز المستقل.
+  CORE,Parcours standard,مسار أساسي,يتوفر الحد الكافي من المكتسبات السابقة ويستطيع المتعلم البدء مع تعليمة واضحة.,تحقيق الهدف المشترك باستقلالية متنامية.
+  EXTEND,Approfondissement,توسيع وتعميق,تظهر شواهد نجاح مستقل في المهمة الأساسية.,توظيف المكتسب في مثال جديد أو تفسير التمشي دون تجاوز برنامج السنة.
+diagnostic_signals[6]{id,observable_ar,response_profile_id,response_ar}:
+  DIFF_SIGNAL_PREREQ,غياب مكتسب سابق ضروري,SUPPORT,نشاط قصير لاسترجاع المكتسب ثم العودة إلى الهدف المشترك.
+  DIFF_SIGNAL_INSTRUCTION,صعوبة في فهم التعليمة مع توفر المكتسب,SUPPORT,إعادة صياغة التعليمة دون إعطاء الحل، وعرض مثال غير مطابق لمهمة التقييم.
+  DIFF_SIGNAL_PARTIAL,إنجاز جزئي أو تردد مع فهم المطلوب,SUPPORT,تقديم تلميح موجه ثم سحبه والتحقق مرة أخرى.
+  DIFF_SIGNAL_READY,استعداد مناسب للبدء في المهمة,CORE,المهمة الأساسية مع مراقبة التقدم.
+  DIFF_SIGNAL_MASTERY,إنجاز مستقل يطابق معيار النجاح,EXTEND,وضعية مماثلة جديدة أو تعليل أعمق، لا مجرد زيادة عدد التمارين.
+  DIFF_SIGNAL_UNKNOWN,لا تتوافر شواهد كافية,UNDETERMINED,تقويم تشخيصي سريع وإتاحة البدائل دون تصنيف مسبق.
+strategies[10]:
+  - id: DIFF_SCAFFOLD
+    label_fr: Étayer progressivement
+    label_ar: الدعم التدريجي
+    dimensions[1]: PROCESS
+    when_ar: يتردد المتعلم أو ينجز جزءا من المهمة.
+    implementation_ar: تقسيم خطوات الإنجاز، طرح سؤال موجه أو عرض بداية مثال دون تقديم الإجابة.
+    adjustment_ar: سحب المساعدة خطوة خطوة عند تحسن الإنجاز.
+    check_ar: إعادة المحاولة بمساعدة أقل ثم بصورة مستقلة.
+  - id: DIFF_CONCRETE
+    label_fr: Manipuler avant de symboliser
+    label_ar: المناولة قبل التجريد
+    dimensions[2]: CONTENT,PROCESS
+    when_ar: يصعب فهم رمز أو علاقة مجردة.
+    implementation_ar: استعمال معدودات أو أدوات حقيقية ثم صور ثم رموز وفق الهدف.
+    adjustment_ar: الانتقال من المحسوس إلى التمثيل المناسب عندما يظهر الفهم.
+    check_ar: مهمة مماثلة بتمثيل أقل اعتمادا على المناولة إذا سمح الهدف.
+  - id: DIFF_VISUAL
+    label_fr: Supports visuels
+    label_ar: السندات البصرية
+    dimensions[1]: CONTENT
+    when_ar: تحتاج العلاقة أو التعليمة إلى توضيح.
+    implementation_ar: عرض صور أو مخطط بسيط مع تسمية العناصر المطلوبة.
+    adjustment_ar: إزالة الصور غير اللازمة، وعدم إظهار الإجابة داخل السند.
+    check_ar: يشرح المتعلم العلاقة أو ينفذ المهمة دون التباس.
+  - id: DIFF_INSTRUCTIONS
+    label_fr: Consignes accessibles
+    label_ar: تعليمات واضحة ومتدرجة
+    dimensions[1]: PROCESS
+    when_ar: يصعب فهم المطلوب بسبب طول التعليمة أو تركيبها.
+    implementation_ar: صياغة جملة قصيرة، عرض مهمة واحدة في كل مرة وطلب إعادة المطلوب.
+    adjustment_ar: العودة إلى التعليمة العادية تدريجيا حين تتحسن الاستقلالية.
+    check_ar: يعيد المتعلم المطلوب بطريقته ثم يبدأ العمل.
+  - id: DIFF_PACING
+    label_fr: Rythme et quantité
+    label_ar: النسق وكمية التدريب
+    dimensions[1]: PROCESS
+    when_ar: يحتاج المتعلم إلى وقت إضافي أو ينجز بسرعة.
+    implementation_ar: توفير وقت مرن أو تقليل التكرار غير الضروري دون حذف المهارة المستهدفة.
+    adjustment_ar: تعديل الوقت وفق الإنجاز والملاحظة مع الحفاظ على مدة الحصة.
+    check_ar: التحقق من نفس الهدف لا من سرعة الإنجاز إلا إذا كانت السرعة جزءا مقصودا من الهدف.
+  - id: DIFF_GROUPS
+    label_fr: Groupes flexibles
+    label_ar: مجموعات مرنة
+    dimensions[2]: ENVIRONMENT,PROCESS
+    when_ar: يظهر لدى بعض المتعلمين احتياج مشترك مؤقت.
+    implementation_ar: تشكيل مجموعة دعم قصيرة أو أزواج حسب المهمة مع أدوار واضحة.
+    adjustment_ar: إعادة توزيع المجموعات بعد التقويم وعدم اعتماد تصنيف دائم.
+    check_ar: رصد مشاركة كل متعلم والتحقق الفردي من المكتسب.
+  - id: DIFF_PEER
+    label_fr: Tutorat entre pairs
+    label_ar: مساندة الأقران
+    dimensions[2]: ENVIRONMENT,PROCESS
+    when_ar: تفيد مناقشة طريقة الحل أو التعاون في إنجاز المهمة.
+    implementation_ar: "عمل ثنائي بأدوار متبادلة: يشرح الأول تمشيه ويجرب الثاني دون أن يحل أحدهما مكان الآخر."
+    adjustment_ar: تبادل الأدوار ثم العودة إلى إنجاز فردي.
+    check_ar: كل متعلم يثبت تعلمه بمهمة أو إجابة فردية.
+  - id: DIFF_PRODUCT
+    label_fr: Modalités de réponse
+    label_ar: تنويع طريقة الإجابة
+    dimensions[1]: PRODUCT
+    when_ar: شكل الإنتاج يعيق إظهار الفهم مع أنه ليس الهدف المقصود.
+    implementation_ar: السماح بالإشارة أو الترتيب أو الرسم أو التعبير الشفهي عندما تكون مكافئة للهدف.
+    adjustment_ar: الحفاظ على شكل الإنجاز إذا كان هو موضوع التعلم مثل القراءة الجهرية أو الكتابة.
+    check_ar: استعمال معيار النجاح المشترك؛ تقييم المهارة المطلوبة مباشرة.
+  - id: DIFF_EXTENSION
+    label_fr: Défi et transfert
+    label_ar: تحد وتوظيف
+    dimensions[2]: CONTENT,PROCESS
+    when_ar: تحقق الهدف الأساسي باستقلالية.
+    implementation_ar: تقديم مثال جديد أو وضعية تطبيقية أخرى ضمن المحتوى المدروس أو طلب تعليل الحل.
+    adjustment_ar: تجنب مهام من برنامج سنة أعلى؛ العودة إلى التدريب الموجه إذا ظهرت صعوبة جديدة.
+    check_ar: تحقق من صحة التوظيف والتفسير، لا من زيادة كمية العمل.
+  - id: DIFF_FEEDBACK
+    label_fr: Feedback et nouvel essai
+    label_ar: تغذية راجعة ومحاولة جديدة
+    dimensions[1]: PROCESS
+    when_ar: يظهر خطأ محدد يمكن تصحيحه.
+    implementation_ar: وصف ما نجح، تحديد خطوة عملية واحدة للتحسين وإتاحة محاولة أخرى.
+    adjustment_ar: تقليل التلميحات تدريجيا وتسجيل نوع المساعدة.
+    check_ar: مقارنة المحاولة الجديدة بالمؤشر المستهدف.
+decision_workflow[6]{order,id,action_fr,action_ar}:
+  1,SELECT_OBJECTIVE,Identifier l'objectif officiel et le niveau Bloom cible.,تحديد الهدف الرسمي والعملية المعرفية المقصودة.
+  2,DIAGNOSE,"Repérer les prérequis, la difficulté et les traces disponibles.",رصد المكتسبات السابقة والصعوبة وشواهد الإنجاز.
+  3,GENERATE_VARIANTS,Proposer trois variantes ciblées avec critère commun et supports réalistes.,اقتراح ثلاثة مسارات وفق معيار مشترك وبوسائل متاحة.
+  4,IMPLEMENT,Ajuster l'étayage et les groupes pendant la tâche.,تعديل الدعم وتنظيم العمل أثناء النشاط.
+  5,REASSESS,Vérifier individuellement et noter le degré d'aide.,التحقق الفردي وتسجيل درجة المساندة.
+  6,ADJUST,Réviser le besoin observé et proposer remédiation ou transfert.,تحيين تقدير الحاجة واقتراح العلاج أو التوظيف.
+examples[3]:
+  - id: DIFF_G1_MATH_ADD
+    subject: mathematics
+    curriculum_id: TN_PRIMARY_G1_MATH
+    curriculum_unit_id: G1_MATH_ADDITION
+    official_objective_ar: إجراء عمليات جمع
+    objective_pdf_page: 58
+    objective_printed_page: 59
+    official_criterion_ar: صحة الحساب
+    criterion_printed_page: 63
+    bloom_level_id: BLOOM_APPLY
+    common_session_objective_ar: أن يحسب المتعلم مجموع عددين ضمن الأعداد المدروسة دون احتفاظ.
+    initial_diagnostic_ar: طلب تمثيل مجموعتين من 3 و2 قطع ثم عدها؛ التحقق من العد وفهم معنى المجموع.
+    common_success_criterion_ar: يعطي المتعلم مجموع 4 و3 بصورة صحيحة في مهمة تقويم مشتركة، ويفسر النتيجة أو يمثلها دون إعطائه الحل. تسجل المساعدة المستعملة.
+    variants[3]{profile_id,task_ar,support_ar,organization_ar,assessment_ar,next_action_ar}:
+      SUPPORT,يجمع 3 و2 باستعمال قطع محسوسة، ثم يمثل عملية مماثلة 4 + 3.,تلميح لتجميع القطع وعدها؛ يسحب التلميح قبل التقويم.,مجموعة دعم قصيرة ثم إنجاز فردي.,يجيب عن 4 + 3 بعد سحب التلميح؛ يسجل المعلم مستوى الدعم.,إذا استمر الخطأ مراجعة العد والتجميع قبل محاولة جديدة.
+      CORE,يمثل 3 + 2 برسم أو أعداد ثم ينجز 4 + 3.,تعليمة واضحة ومعدودات متاحة دون تلميح للحل.,فردي أو ثنائي في التدريب، وفردي في التقويم.,يحسب 4 + 3 ويبين المجموع الصحيح.,إذا نجح ينتقل إلى مثال جديد؛ إذا أخطأ يحدد سبب الخطأ.
+      EXTEND,ينجز المهمة المشتركة ويؤلف وضعية جمع أخرى ضمن الأعداد المدروسة.,بطاقات أعداد دون نموذج للحل.,عمل فردي ثم شرح قصير لزميل.,يحسب 4 + 3 ويعطي وضعية إضافية ذات معنى ومجموع صحيح.,يتحقق من صحة الوضعية ولا يشترط هدف الإثراء للحكم على الهدف المشترك.
+    provenance: pedagoai_original_example
+  - id: DIFF_G1_SCI_SENSES
+    subject: science
+    curriculum_id: TN_PRIMARY_G1_SCIENCE
+    curriculum_unit_id: G1_SCI_BODY
+    official_objective_ar: ربط عضو الحس بوظيفته
+    objective_pdf_page: 74
+    objective_printed_page: 75
+    official_criterion_ar: تعليل إجابة
+    criterion_printed_page: 81
+    bloom_level_id: BLOOM_UNDERSTAND
+    common_session_objective_ar: أن يربط المتعلم أعضاء الحس بوظائفها ويشرح علاقة واحدة على الأقل.
+    initial_diagnostic_ar: عرض صور العين والأذن والأنف وطلب ذكر وظيفة كل عضو.
+    common_success_criterion_ar: يربط ثلاث صور لأعضاء الحس بوظائفها الصحيحة ويشرح علاقة واحدة على الأقل؛ لا تفرض الكتابة إن كان الهدف علميا.
+    variants[3]{profile_id,task_ar,support_ar,organization_ar,assessment_ar,next_action_ar}:
+      SUPPORT,يطابق صور الأعضاء مع صور الأفعال بعد مثال تدريبي غير مطابق للاختبار.,صور واضحة، أسئلة قصيرة وتلميح غير مباشر، ثم سحبه.,مجموعة صغيرة ثم مطابقة فردية.,يطابق العين والأذن والأنف بوظائفها ويشرح علاقة دون تلميح للحل.,إعادة تدريب العضو الذي وقع فيه الالتباس.
+      CORE,يطابق بطاقات الأعضاء والوظائف ويشرح اختياراته.,صور وبطاقات متاحة دون نموذج شامل.,ثنائي في التدريب ثم فردي.,نفس المطابقة المشتركة والتعليل الفردي.,إذا نجح يعمم على عضو آخر من المحتوى المدروس.
+      EXTEND,ينجز المطابقة المشتركة ثم يقترح موقفا يوميا يظهر فيه استعمال عضو حس.,صور مألوفة أو تعبير شفهي دون فرض كتابة.,فردي مع تبادل التفسير.,المطابقة المشتركة مع تعليل؛ الموقف الإضافي إثراء.,إذا لم تتضح العلاقة يعود إلى المقارنة المصورة.
+    provenance: pedagoai_original_example
+  - id: DIFF_G1_AR_READING
+    subject: arabic
+    curriculum_id: TN_PRIMARY_G1_ARABIC
+    curriculum_unit_id: G1_AR_READING_GLOBAL
+    official_objective_ar: يعبر عن فهمه لمضمون جملة / نص
+    objective_pdf_page: 41
+    objective_printed_page: 42
+    official_criterion_ar: معالجة النص
+    criterion_printed_page: 47
+    bloom_level_id: BLOOM_UNDERSTAND
+    common_session_objective_ar: أن يبني المتعلم معنى جملة قصيرة من الرصيد المدروس ويربطها بالصورة المناسبة.
+    initial_diagnostic_ar: عرض جملة قصيرة سبق تعلم مفرداتها وصورتين؛ التمييز بين صعوبة قراءة الكلمات وصعوبة فهم المعنى.
+    common_success_criterion_ar: يطابق جملتين من ثلاث جمل مناسبة لمكتسباته بالصور الصحيحة ويبين معنى إحداها. إذا كان المطلوب فهم المقروء فلا يقرأ المعلم الجملة المقيسة بدلا عنه.
+    variants[3]{profile_id,task_ar,support_ar,organization_ar,assessment_ar,next_action_ar}:
+      SUPPORT,يتدرب على جمل قصيرة مألوفة، يحدد الكلمات التي يعرفها ثم يختار الصور.,بطاقات بخط واضح، صور منفصلة، دعم فك الرموز في التدريب فقط.,مجموعة دعم ثم قراءة فردية للتقويم.,ينجز اختبار المطابقة المشترك؛ يسجل دعم فك الرموز إن احتاج إليه.,التدريب على المقاطع أو المفردات المسببة للصعوبة حسب التشخيص.
+      CORE,يقرأ جملا قصيرة ويختار لكل منها الصورة الدالة على معناها.,بطاقات جمل وصور واضحة.,عمل فردي ثم مناقشة معنى جملة.,ينجز المطابقة المشتركة ويشرح معنى جملة بطريقته.,إذا أخطأ يراجع المعنى أو القراءة حسب الصعوبة.
+      EXTEND,ينجز المطابقة المشتركة ثم يختار صورة جديدة ويكون جملة ملائمة من الرصيد المكتسب.,صور إضافية وكلمات مألوفة.,عمل فردي ثم مشاركة اختيارية.,المطابقة والتفسير المشتركان؛ الجملة الجديدة إثراء لا شرط للنجاح.,يتحقق من ملاءمة الجملة دون تعقيد خارج البرنامج.
+    provenance: pedagoai_original_example
+agent_rules[11]{id,rule_fr,rule_ar}:
+  DIFF_RULE_01,Conserver la compétence et le critère communs quand c'est possible; documenter tout changement d'objectif.,الحفاظ على الكفاية ومعيار النجاح المشتركين قدر الإمكان وتوثيق أي تغيير للهدف.
+  DIFF_RULE_02,Ne pas attribuer de niveau définitif à un élève. Les trois parcours dépendent de la tâche et des observations récentes.,عدم إسناد مستوى ثابت للمتعلم؛ المسارات مرتبطة بالمهمة والملاحظات الحديثة.
+  DIFF_RULE_03,"Sans données individuelles, générer les variantes et proposer un diagnostic. Ne pas inventer des résultats ni des profils d'élèves.",عند غياب المعطيات الفردية تقترح البدائل والتشخيص دون اختلاق النتائج أو تصنيف التلاميذ.
+  DIFF_RULE_04,Ne pas classer les enfants en styles d'apprentissage fixes; varier les modalités en fonction de la tâche et du besoin constaté.,عدم تصنيف المتعلمين في أنماط تعلم ثابتة؛ تنويع الوسائط تبعا للمهمة والحاجة الملاحظة.
+  DIFF_RULE_05,Clarifier les consignes et fournir une aide temporaire sans réaliser le travail à la place de l'élève.,توضيح التعليمة وتقديم مساعدة مؤقتة دون إنجاز العمل نيابة عن المتعلم.
+  DIFF_RULE_06,Maintenir la compétence réellement évaluée; un support qui fournit la réponse ou remplace la lecture n'est pas une preuve équivalente.,الحفاظ على المهارة المقيسة؛ السند الذي يكشف الجواب أو يعوض القراءة لا يمثل شاهدا مكافئا.
+  DIFF_RULE_07,"Prévoir des groupes flexibles, non stigmatisants, et des vérifications individuelles.",اعتماد مجموعات مرنة غير وصمية مع التحقق الفردي من الإنجاز.
+  DIFF_RULE_08,"Utiliser des tâches d'enrichissement liées au programme de première année, sans présumer d'acquis de deuxième année.",تقديم أنشطة إثراء مرتبطة ببرنامج السنة الأولى دون افتراض مكتسبات السنة الثانية.
+  DIFF_RULE_09,Respecter le temps de séance et les ressources disponibles; préférer des variantes parallèles compatibles avec la classe entière.,احترام زمن الحصة والوسائل المتاحة وتفضيل أنشطة متوازية قابلة للتنفيذ في القسم كله.
+  DIFF_RULE_10,"Inscrire les critères, aides et suites proposées dans la fiche et laisser l'enseignant valider les choix.",إدراج المعايير وأشكال الدعم والخطوات اللاحقة في الفيشة وإتاحة المصادقة للمعلم.
+  DIFF_RULE_11,"Les besoins pédagogiques observés ne sont pas un diagnostic médical; ne pas inférer un handicap, une difficulté clinique ou une identité personnelle à partir des résultats.",الحاجة البيداغوجية الملاحظة ليست تشخيصا طبيا؛ يمنع استنتاج إعاقة أو اضطراب أو معطيات شخصية من النتائج.
+output_contract:
+  required_fields[9]: curriculum_unit_id,official_objective,common_session_objective,bloom_level_id,diagnostic_task,common_success_criterion,variants,formative_check,remediation_or_transfer
+  variant_fields[6]: profile_id,task,support,organization,assessment,next_action
+  note_fr: Champs proposés pour un futur schéma de génération; aucun changement imposé aux fichiers de curriculum.
+graph_relations[7]{from,type,to}:
+  ActivityVariant,VARIANT_OF,Activity
+  ActivityVariant,SUPPORTS,LearningObjective
+  ActivityVariant,USES_STRATEGY,DifferentiationStrategy
+  DifferentiationStrategy,ADDRESSES,ObservedDifficulty
+  ActivityVariant,USES_RESOURCE,LearningResource
+  AssessmentCriterion,MEASURES,LearningObjective
+  AssessmentEvidence,INFORMS,TemporaryLearningNeed
+provenance_note_fr: "Les principes sont adaptés des sources pédagogiques et du programme fourni. Les trois parcours, seuils illustratifs, variantes, règles et relations sont des choix de conception pour PedagoAI et non des prescriptions officielles tunisiennes. Les formulations officielles citées proviennent des fichiers curriculum déjà extraits."
+paths_note_fr: Liens .toon supposés après la conversion locale de l'utilisateur; les identifiants des unités ont été contrôlés contre les anciens JSON disponibles.

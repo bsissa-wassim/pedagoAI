@@ -1,0 +1,28 @@
+{
+  "language": "English",
+  "pdf_pages": 26,
+  "numbered_figures": 21,
+  "numbered_tables": 8,
+  "bibliography_entries": 14,
+  "equation_labels": 8,
+  "undefined_references": false,
+  "duplicate_labels": false,
+  "overfull_boxes": false,
+  "missing_glyphs": false,
+  "text_outside_checked_bounds": [],
+  "all_figures_vector": true,
+  "recorded_experiment_consistency": "passed",
+  "recorded_asset_integrity": "passed",
+  "new_application_experiment_run": false,
+  "application_code_modified": false,
+  "pdf_sha256": "5e4c488c5d33a18655edf545b65102f3e1a4dbd1751d917d99b20a68bb72aa35",
+  "evidence_sha256": {
+    "asset_ccca105968353807e93cd6fa.png": "74c4ee6ba6ee3df82db2f1148106edd133c033b2422dcff9f2f75463abc8422b",
+    "events.jsonl": "890a23adf20277a2f2ade791baba9035441923a67d2a990cb82c42a19d468efe",
+    "request.json": "1fec7db9625ea0b9d3b72d0823b76c4eb8f7cbbd05bffee4f92c044edb08e770",
+    "result.json": "684bcb54068ac7e8706c54805d6f6fc40690a7b6dcff37bcaa6de077ca905971",
+    "summary.json": "167609aa5a25345e904539fc64ec1c54e52aaba3fdf915e87e0316bbc488a3cc"
+  },
+  "visual_review": "passed: all 26 pages rendered and inspected in contact sheets; architecture, graph, execution, sequence and measurement figures also inspected at page scale",
+  "preview_directory": "tmp\\pdfs\\pedagoai-final"
+}

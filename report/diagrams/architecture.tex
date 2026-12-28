@@ -1,0 +1,19 @@
+\begin{tikzpicture}[node distance=10mm and 12mm]
+\node[box] (ui) {Teacher interface\\\footnotesize Request / SSE status};
+\node[dark,right=of ui] (api) {Starlette service\\\footnotesize Runs / retries / assets};
+\node[ai,right=of api] (lg) {LangGraph workflow\\\footnotesize Six specialist agents};
+\node[store,below=16mm of ui] (kb) {TOON corpus\\\footnotesize Sources + policy};
+\node[box,below=16mm of api] (rag) {Knowledge service\\\footnotesize BM25 + E5 + RRF};
+\node[ai,below=16mm of lg] (llm) {Local Ollama / Qwen\\\footnotesize JSON-schema outputs};
+\node[store,below=of kb] (idx) {Chroma vectors\\\footnotesize Curriculum / pedagogy};
+\node[store,below=of rag] (kg) {SQLite graph\\\footnotesize Typed edges + provenance};
+\node[box,below=of llm] (mcp) {Mermaid MCP process\\\footnotesize Node + local browser};
+\node[store,below=14mm of kg] (out) {Artifacts on disk\\\footnotesize Run JSON / checked media};
+\draw[arr] (ui)--(api);\draw[arr] (api)--(lg);
+\draw[arr] (lg.south west)--node[lab,sloped]{retrieval}(rag.north east);
+\draw[arr] (lg)--node[lab]{generation}(llm);
+\draw[arr] (kb)--node[lab]{offline indexing}(idx);
+\draw[arr] (idx)--(rag);\draw[arr] (kg)--(rag);
+\draw[arr] (kb)--(rag);\draw[arr] (lg.east)--++(.5,0)|-(mcp.east);
+\draw[arr] (mcp)--(out);\draw[arr] (api.south east)--++(.2,-.3)--++(0,-5.5)-|(out.west);
+\end{tikzpicture}
