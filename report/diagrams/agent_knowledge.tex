@@ -1,9 +1,0 @@
-\begin{tikzpicture}[node distance=7mm and 8mm]
-\node[box,text width=35mm] (i) {Request + scope};
-\node[ai,right=of i,text width=35mm] (a) {Local tool sequence};
-\node[ai,right=of a,text width=35mm] (b) {Hybrid retrieval + anchor};
-\node[dark,below=of b,text width=35mm] (o) {KnowledgeAgent\\Output};
-\node[box,left=of o,text width=35mm] (z) {Graph + context budget};
-\draw[arr] (i)--(a);\draw[arr] (a)--(b);
-\draw[arr] (b.south west)--(z.north east);\draw[arr] (z)--(o);
-\end{tikzpicture}

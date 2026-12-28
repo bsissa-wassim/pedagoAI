@@ -1,9 +1,0 @@
-\begin{tikzpicture}[node distance=7mm and 8mm]
-\node[box,text width=35mm] (i) {Course visual requests};
-\node[ai,right=of i,text width=35mm] (a) {Ollama visual plan};
-\node[ai,right=of a,text width=35mm] (b) {Preserve IDs + graph data};
-\node[dark,below=of b,text width=35mm] (o) {VisualOutput + real assets};
-\node[box,left=of o,text width=35mm] (z) {Local dispatch to MCP};
-\draw[arr] (i)--(a);\draw[arr] (a)--(b);
-\draw[arr] (b.south west)--(z.north east);\draw[arr] (z)--(o);
-\end{tikzpicture}

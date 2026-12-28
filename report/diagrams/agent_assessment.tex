@@ -1,9 +1,0 @@
-\begin{tikzpicture}[node distance=7mm and 8mm]
-\node[box,text width=35mm] (i) {Evidence + plan + course};
-\node[ai,right=of i,text width=35mm] (a) {Validate upstream inputs};
-\node[ai,right=of a,text width=35mm] (b) {Ollama assessment contract};
-\node[dark,below=of b,text width=35mm] (o) {AssessmentOutput};
-\node[box,left=of o,text width=35mm] (z) {Compute addition keys};
-\draw[arr] (i)--(a);\draw[arr] (a)--(b);
-\draw[arr] (b.south west)--(z.north east);\draw[arr] (z)--(o);
-\end{tikzpicture}

@@ -1,5 +1,7 @@
 # PedagoAI run commands
 
+For the project description, architecture, configuration and limitations, see [README.md](README.md).
+
 Use **Windows PowerShell**. These commands describe the original development machine's local Ollama setup with **WSL Ubuntu-24.04**. Run application commands from your repository root so relative MCP paths resolve correctly; replace `D:\PedagoAI` below with your checkout location.
 
 The existing workspace already contains the Python environment, Node dependencies, embedding model and knowledge indexes. Virtual-environment activation is not required.
@@ -59,7 +61,7 @@ These tests include local retrieval checks and require the existing corpus, embe
 
 ## 6. Run a real generation verification
 
-Keep Ollama and the application running. This command generates a real lesson and diagram. A new output folder preserves the original report experiment.
+Keep Ollama and the application running. This command generates a real lesson and diagram. A timestamped output folder keeps verification runs separate.
 
 ```powershell
 Set-Location 'D:\PedagoAI'
@@ -67,24 +69,7 @@ $verificationDirectory = Join-Path 'output/verification' (Get-Date -Format 'yyyy
 .\.venv\Scripts\python.exe -m tools.verify_mvp --output $verificationDirectory
 ```
 
-## 7. Build the academic report
-
-```powershell
-Set-Location 'D:\PedagoAI'
-.\.venv\Scripts\python.exe report/build.py
-```
-
-Output: `report/pedagoai_report.pdf`. The build reuses the installed Tectonic compiler and its local cache. It does not start the application or invoke Ollama.
-
-Optional report checks and page previews, after building:
-
-```powershell
-.\.venv\Scripts\python.exe report/verify_report.py
-```
-
-This writes `report/verification.json` and temporary previews under `tmp/pdfs/pedagoai-final`. Automated checks mark visual review as pending; inspect the previews separately.
-
-## 8. Rebuild knowledge indexes only after changing the corpus
+## 7. Rebuild knowledge indexes only after changing the corpus
 
 Stop the application first. These commands update generated indexes, so they are not part of normal startup. They require the configured local embedding model.
 
@@ -101,7 +86,7 @@ Only after ingestion reports success, rebuild the corresponding graph:
 
 Restart the application afterward.
 
-## 9. Fresh installation only
+## 8. Fresh installation only
 
 Skip this section for the current workspace. On a fresh machine, install Python 3.10+, Node.js 20+, WSL with the selected distribution and Ollama before running these commands.
 
@@ -139,3 +124,22 @@ These overrides apply to the current terminal and take precedence over `.env`. T
 ## Stop the project
 
 Press **Ctrl+C** in the application terminal. If you started a dedicated foreground Ollama server, press **Ctrl+C** in its terminal too. Do not stop a shared Ollama service merely to close PedagoAI.
+
+
+## Upload to GitHub
+
+Create an empty GitHub repository, replace the example URL with its URL, and review the staged files before committing:
+
+```powershell
+git add .
+git diff --cached --stat
+git commit -m "Initial commit"
+git remote add origin https://github.com/YOUR_USERNAME/PedagoAI.git
+git push -u origin main
+```
+
+Git may request your author name/email if they have not been configured. If Git reports the ownership mismatch caused by the sandbox-created repository, trust this specific checkout from your own terminal:
+
+```powershell
+git config --global --add safe.directory D:/PedagoAI
+```

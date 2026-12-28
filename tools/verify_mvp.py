@@ -12,7 +12,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="http://127.0.0.1:8000")
     parser.add_argument("--request", type=Path, default=Path("tests/fixtures/live_lesson.json"))
-    parser.add_argument("--output", type=Path, default=Path("report/experiment"))
+    parser.add_argument("--output", type=Path, default=Path("output/verification/local"))
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     payload = json.loads(args.request.read_text(encoding="utf-8"))
